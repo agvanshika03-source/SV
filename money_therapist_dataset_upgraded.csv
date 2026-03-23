@@ -1,0 +1,2001 @@
+Age_Group,Gender,Profession,Income,City_Tier,Savings_%,Impulse_Spending,Money_Anxiety,Confidence,Social_Media_Hours,Influenced_SM,Persona,Interested
+45+,Male,Government Job,1L-2L,Tier1,10-20,Medium,4,2,3,No,Anxious Earner,Yes
+28-35,Female,Business,1L-2L,Tier2,10-20,High,4,1,3,Yes,Impulse Spender,Yes
+36-45,Male,Student,1L-2L,Tier3,10-20,Medium,5,3,4,Yes,Anxious Earner,Yes
+28-35,Female,Freelancer,<25k,Tier1,40+,Low,1,4,2,No,Disciplined Planner,No
+23-27,Female,Student,2L+,Tier2,10-20,Medium,4,3,4,Yes,Clueless Beginner,No
+18-22,Female,Private Job,25k-50k,Tier2,0-10,High,3,3,4,Yes,Impulse Spender,Maybe
+36-45,Female,Freelancer,2L+,Tier1,0-10,Medium,4,2,2,Yes,Clueless Beginner,Maybe
+18-22,Male,Business,<25k,Tier1,10-20,Medium,4,3,4,No,Anxious Earner,Yes
+28-35,Male,Student,2L+,Tier3,10-20,High,4,1,6,Yes,Impulse Spender,Maybe
+23-27,Male,Business,50k-1L,Tier3,20-40,Low,1,4,2,No,Disciplined Planner,No
+18-22,Male,Private Job,1L-2L,Tier3,20-40,Low,1,4,2,No,Disciplined Planner,No
+28-35,Male,Student,1L-2L,Tier1,20-40,Medium,4,2,1,Yes,Anxious Earner,Maybe
+28-35,Male,Freelancer,25k-50k,Tier2,10-20,High,3,1,6,Yes,Impulse Spender,Maybe
+28-35,Female,Private Job,1L-2L,Tier3,0-10,High,4,1,3,Yes,Impulse Spender,Yes
+36-45,Male,Student,<25k,Tier3,10-20,Medium,4,3,1,Yes,Anxious Earner,Yes
+28-35,Female,Student,25k-50k,Tier1,10-20,Medium,5,3,3,No,Anxious Earner,Maybe
+18-22,Male,Student,25k-50k,Tier2,0-10,High,5,1,3,Yes,Impulse Spender,Maybe
+45+,Female,Private Job,50k-1L,Tier2,40+,Low,1,5,2,No,Disciplined Planner,No
+45+,Female,Private Job,50k-1L,Tier2,20-40,Medium,2,2,4,Yes,Clueless Beginner,Maybe
+36-45,Female,Government Job,25k-50k,Tier3,0-10,High,5,3,6,Yes,Impulse Spender,Maybe
+23-27,Female,Student,50k-1L,Tier3,10-20,Medium,4,2,2,No,Anxious Earner,Yes
+23-27,Female,Student,50k-1L,Tier1,20-40,Low,2,4,0,No,Disciplined Planner,Maybe
+18-22,Male,Government Job,1L-2L,Tier3,10-20,High,3,3,3,Yes,Impulse Spender,Yes
+36-45,Female,Government Job,<25k,Tier2,20-40,Low,2,3,2,No,Clueless Beginner,Yes
+18-22,Female,Student,50k-1L,Tier1,20-40,Low,2,5,2,No,Disciplined Planner,Maybe
+36-45,Male,Government Job,50k-1L,Tier2,10-20,Medium,5,3,1,Yes,Anxious Earner,Maybe
+23-27,Male,Student,50k-1L,Tier3,20-40,Low,1,5,2,No,Disciplined Planner,No
+18-22,Female,Freelancer,2L+,Tier2,40+,Low,1,5,0,No,Disciplined Planner,Maybe
+45+,Male,Government Job,25k-50k,Tier1,10-20,Medium,5,2,1,No,Anxious Earner,Yes
+23-27,Male,Private Job,1L-2L,Tier3,10-20,Medium,5,2,2,Yes,Anxious Earner,Yes
+23-27,Female,Student,25k-50k,Tier1,20-40,Medium,4,2,2,Yes,Anxious Earner,Yes
+45+,Female,Private Job,<25k,Tier3,0-10,High,3,2,6,Yes,Impulse Spender,Maybe
+23-27,Female,Government Job,25k-50k,Tier1,0-10,High,3,2,4,Yes,Impulse Spender,Maybe
+23-27,Female,Government Job,<25k,Tier1,10-20,High,3,3,6,Yes,Impulse Spender,Maybe
+28-35,Male,Freelancer,25k-50k,Tier1,0-10,High,4,3,3,Yes,Impulse Spender,Yes
+23-27,Male,Private Job,50k-1L,Tier1,10-20,Medium,4,2,4,Yes,Anxious Earner,Yes
+23-27,Female,Student,2L+,Tier1,0-10,Medium,2,2,5,No,Clueless Beginner,Yes
+23-27,Female,Government Job,<25k,Tier1,0-10,High,3,3,3,Yes,Impulse Spender,Yes
+45+,Female,Private Job,2L+,Tier2,20-40,Medium,2,3,5,Yes,Clueless Beginner,Maybe
+36-45,Female,Freelancer,25k-50k,Tier3,10-20,Low,3,3,1,No,Clueless Beginner,Yes
+23-27,Male,Freelancer,1L-2L,Tier3,0-10,High,4,3,6,Yes,Impulse Spender,Yes
+28-35,Male,Freelancer,<25k,Tier3,0-10,Medium,3,2,4,Yes,Clueless Beginner,Maybe
+23-27,Male,Government Job,50k-1L,Tier2,0-10,High,4,1,4,Yes,Impulse Spender,Maybe
+28-35,Male,Freelancer,1L-2L,Tier2,20-40,Medium,4,3,4,Yes,Anxious Earner,Maybe
+23-27,Male,Student,<25k,Tier3,10-20,High,4,1,7,Yes,Impulse Spender,Yes
+18-22,Male,Student,2L+,Tier2,40+,Low,2,4,1,No,Disciplined Planner,No
+36-45,Female,Business,50k-1L,Tier1,0-10,High,5,2,6,Yes,Impulse Spender,Yes
+45+,Male,Government Job,50k-1L,Tier1,20-40,Low,1,4,0,No,Disciplined Planner,No
+23-27,Male,Private Job,50k-1L,Tier1,20-40,Low,4,2,2,Yes,Clueless Beginner,Maybe
+36-45,Male,Business,25k-50k,Tier2,40+,Low,2,4,1,No,Disciplined Planner,Maybe
+45+,Male,Government Job,<25k,Tier1,10-20,High,3,3,3,Yes,Impulse Spender,Yes
+36-45,Male,Government Job,50k-1L,Tier1,20-40,Medium,5,3,3,Yes,Anxious Earner,Yes
+23-27,Female,Private Job,<25k,Tier1,10-20,High,5,1,6,Yes,Impulse Spender,Maybe
+18-22,Male,Student,50k-1L,Tier2,20-40,Medium,4,3,1,Yes,Anxious Earner,Yes
+45+,Male,Freelancer,1L-2L,Tier1,0-10,High,3,2,3,Yes,Impulse Spender,Yes
+18-22,Male,Government Job,<25k,Tier3,10-20,High,4,2,6,Yes,Impulse Spender,Yes
+23-27,Female,Freelancer,50k-1L,Tier2,10-20,Medium,5,3,1,Yes,Anxious Earner,Yes
+18-22,Male,Student,2L+,Tier1,20-40,Medium,4,2,2,Yes,Anxious Earner,Maybe
+45+,Male,Student,25k-50k,Tier2,10-20,Medium,4,2,5,Yes,Clueless Beginner,Maybe
+23-27,Female,Student,50k-1L,Tier3,20-40,Low,2,4,2,No,Disciplined Planner,No
+18-22,Male,Student,1L-2L,Tier1,10-20,High,5,1,5,Yes,Impulse Spender,Yes
+45+,Female,Private Job,50k-1L,Tier3,20-40,Low,2,4,2,No,Disciplined Planner,No
+18-22,Male,Private Job,25k-50k,Tier3,0-10,High,4,2,5,Yes,Impulse Spender,Yes
+36-45,Male,Government Job,<25k,Tier1,20-40,Low,4,2,5,Yes,Clueless Beginner,Yes
+36-45,Female,Private Job,25k-50k,Tier2,10-20,Low,4,2,2,No,Clueless Beginner,Yes
+36-45,Female,Private Job,1L-2L,Tier3,20-40,Medium,5,3,1,No,Anxious Earner,Maybe
+45+,Female,Business,2L+,Tier2,0-10,High,5,3,5,Yes,Impulse Spender,Yes
+28-35,Female,Freelancer,2L+,Tier1,10-20,Medium,4,3,2,Yes,Anxious Earner,Yes
+45+,Female,Freelancer,2L+,Tier2,0-10,High,4,1,7,Yes,Impulse Spender,Yes
+23-27,Male,Private Job,50k-1L,Tier1,0-10,High,3,3,3,Yes,Impulse Spender,Maybe
+28-35,Male,Business,50k-1L,Tier1,20-40,Medium,4,2,1,No,Anxious Earner,Yes
+23-27,Female,Private Job,25k-50k,Tier1,10-20,Medium,4,2,3,Yes,Anxious Earner,Maybe
+36-45,Male,Private Job,50k-1L,Tier2,20-40,Low,2,4,2,No,Disciplined Planner,No
+18-22,Male,Private Job,1L-2L,Tier2,0-10,High,3,1,6,Yes,Impulse Spender,Yes
+23-27,Male,Freelancer,1L-2L,Tier3,40+,Low,2,4,2,No,Disciplined Planner,No
+36-45,Female,Private Job,50k-1L,Tier3,20-40,Medium,4,2,1,Yes,Anxious Earner,Yes
+36-45,Female,Government Job,<25k,Tier2,0-10,High,5,3,7,Yes,Impulse Spender,Maybe
+23-27,Female,Freelancer,1L-2L,Tier3,0-10,High,4,1,5,Yes,Impulse Spender,Maybe
+28-35,Female,Private Job,1L-2L,Tier3,20-40,Low,2,5,2,No,Disciplined Planner,No
+36-45,Male,Student,1L-2L,Tier2,20-40,Low,2,4,2,No,Disciplined Planner,No
+18-22,Female,Private Job,1L-2L,Tier2,10-20,Medium,5,2,4,No,Anxious Earner,Yes
+18-22,Male,Student,50k-1L,Tier3,0-10,High,3,1,6,Yes,Impulse Spender,Maybe
+28-35,Male,Private Job,50k-1L,Tier3,10-20,High,4,1,5,Yes,Impulse Spender,Maybe
+28-35,Male,Business,50k-1L,Tier1,0-10,High,4,2,6,Yes,Impulse Spender,Yes
+23-27,Female,Government Job,50k-1L,Tier1,40+,Low,1,4,0,No,Disciplined Planner,No
+23-27,Female,Business,1L-2L,Tier3,10-20,Medium,4,2,3,No,Anxious Earner,Maybe
+45+,Male,Freelancer,50k-1L,Tier2,10-20,High,4,1,3,Yes,Impulse Spender,Maybe
+18-22,Female,Freelancer,1L-2L,Tier2,20-40,Low,2,4,1,No,Disciplined Planner,Maybe
+36-45,Male,Freelancer,2L+,Tier3,0-10,High,3,3,6,Yes,Impulse Spender,Maybe
+28-35,Male,Freelancer,50k-1L,Tier2,20-40,Low,1,5,1,No,Disciplined Planner,No
+23-27,Female,Government Job,2L+,Tier2,0-10,High,4,1,3,Yes,Impulse Spender,Yes
+36-45,Female,Freelancer,2L+,Tier1,20-40,Medium,2,3,2,Yes,Clueless Beginner,Maybe
+18-22,Female,Government Job,25k-50k,Tier3,20-40,Low,2,5,1,No,Disciplined Planner,Maybe
+28-35,Female,Business,25k-50k,Tier3,10-20,Medium,5,2,1,No,Anxious Earner,Yes
+18-22,Female,Government Job,50k-1L,Tier2,10-20,Medium,5,2,1,No,Anxious Earner,Yes
+28-35,Female,Student,50k-1L,Tier3,10-20,Medium,4,2,1,Yes,Anxious Earner,Yes
+23-27,Male,Student,<25k,Tier3,10-20,High,3,2,6,Yes,Impulse Spender,Yes
+18-22,Female,Business,50k-1L,Tier2,0-10,High,5,2,7,Yes,Impulse Spender,Maybe
+28-35,Female,Student,1L-2L,Tier2,10-20,Medium,5,3,1,No,Anxious Earner,Yes
+36-45,Male,Business,2L+,Tier3,20-40,Low,2,4,1,No,Disciplined Planner,No
+36-45,Female,Private Job,2L+,Tier3,0-10,Low,4,2,3,Yes,Clueless Beginner,Maybe
+45+,Male,Government Job,1L-2L,Tier1,0-10,High,4,3,5,Yes,Impulse Spender,Maybe
+45+,Female,Private Job,25k-50k,Tier3,20-40,Low,4,2,3,No,Clueless Beginner,Maybe
+36-45,Female,Private Job,1L-2L,Tier1,20-40,Low,2,4,1,No,Disciplined Planner,No
+36-45,Male,Business,<25k,Tier2,0-10,High,5,2,6,Yes,Impulse Spender,Yes
+28-35,Female,Student,50k-1L,Tier2,0-10,Medium,2,3,2,Yes,Clueless Beginner,Maybe
+28-35,Female,Freelancer,25k-50k,Tier2,10-20,High,4,3,7,Yes,Impulse Spender,Yes
+45+,Female,Freelancer,25k-50k,Tier1,0-10,Low,2,3,2,No,Clueless Beginner,Maybe
+45+,Male,Student,50k-1L,Tier3,0-10,High,3,1,7,Yes,Impulse Spender,Yes
+23-27,Male,Freelancer,25k-50k,Tier2,10-20,Medium,3,3,3,Yes,Clueless Beginner,Maybe
+23-27,Male,Business,50k-1L,Tier3,20-40,Low,1,4,2,No,Disciplined Planner,Maybe
+45+,Female,Student,1L-2L,Tier2,20-40,Medium,4,2,4,Yes,Clueless Beginner,No
+28-35,Female,Student,25k-50k,Tier2,0-10,Low,2,3,1,Yes,Clueless Beginner,Maybe
+23-27,Male,Government Job,25k-50k,Tier3,20-40,Low,1,5,1,No,Disciplined Planner,No
+36-45,Male,Government Job,25k-50k,Tier1,20-40,Medium,4,2,3,No,Anxious Earner,Yes
+45+,Male,Business,<25k,Tier2,10-20,Low,4,2,2,Yes,Clueless Beginner,No
+23-27,Female,Student,25k-50k,Tier3,0-10,High,4,3,7,Yes,Impulse Spender,Maybe
+23-27,Male,Business,1L-2L,Tier2,10-20,High,4,3,4,Yes,Impulse Spender,Maybe
+28-35,Female,Freelancer,25k-50k,Tier1,40+,Low,2,5,2,No,Disciplined Planner,No
+18-22,Female,Business,50k-1L,Tier2,40+,Low,2,4,1,No,Disciplined Planner,Maybe
+28-35,Female,Private Job,<25k,Tier2,10-20,Medium,5,3,4,Yes,Anxious Earner,Yes
+45+,Female,Student,2L+,Tier1,0-10,High,5,1,4,Yes,Impulse Spender,Yes
+36-45,Male,Student,<25k,Tier2,10-20,Medium,5,3,2,No,Anxious Earner,Maybe
+18-22,Male,Student,50k-1L,Tier3,40+,Low,2,4,1,No,Disciplined Planner,Maybe
+36-45,Female,Government Job,2L+,Tier2,10-20,High,5,3,6,Yes,Impulse Spender,Maybe
+28-35,Male,Private Job,25k-50k,Tier3,0-10,High,3,1,4,Yes,Impulse Spender,Maybe
+45+,Female,Student,2L+,Tier1,20-40,Medium,4,2,2,Yes,Anxious Earner,Maybe
+28-35,Female,Government Job,1L-2L,Tier2,40+,Low,1,4,1,No,Disciplined Planner,Maybe
+28-35,Male,Freelancer,2L+,Tier1,20-40,Medium,5,3,1,Yes,Anxious Earner,Maybe
+28-35,Female,Freelancer,<25k,Tier3,40+,Low,2,5,1,No,Disciplined Planner,No
+45+,Female,Business,<25k,Tier1,0-10,High,3,2,7,Yes,Impulse Spender,Maybe
+23-27,Female,Government Job,50k-1L,Tier1,40+,Low,1,5,0,No,Disciplined Planner,No
+45+,Male,Business,2L+,Tier1,0-10,High,5,3,6,Yes,Impulse Spender,Yes
+23-27,Male,Government Job,25k-50k,Tier3,10-20,Medium,4,2,2,No,Clueless Beginner,Yes
+36-45,Male,Private Job,1L-2L,Tier1,40+,Low,1,5,2,No,Disciplined Planner,No
+45+,Male,Government Job,25k-50k,Tier2,0-10,High,4,3,6,Yes,Impulse Spender,Maybe
+45+,Female,Freelancer,1L-2L,Tier2,20-40,Medium,2,3,1,No,Clueless Beginner,Maybe
+28-35,Female,Private Job,2L+,Tier2,0-10,High,5,3,6,Yes,Impulse Spender,Maybe
+28-35,Male,Government Job,25k-50k,Tier3,0-10,High,4,2,4,Yes,Impulse Spender,Maybe
+45+,Male,Business,50k-1L,Tier1,20-40,Medium,4,3,4,No,Anxious Earner,Yes
+36-45,Female,Freelancer,2L+,Tier1,20-40,Medium,2,2,4,No,Clueless Beginner,Yes
+28-35,Male,Private Job,50k-1L,Tier2,10-20,Medium,5,2,1,No,Anxious Earner,Yes
+28-35,Female,Freelancer,<25k,Tier2,0-10,Low,2,3,3,No,Clueless Beginner,Yes
+45+,Female,Freelancer,1L-2L,Tier1,10-20,High,4,3,3,Yes,Impulse Spender,Yes
+36-45,Female,Freelancer,50k-1L,Tier1,20-40,Low,1,5,1,No,Disciplined Planner,No
+28-35,Female,Business,<25k,Tier1,20-40,Low,2,5,1,No,Disciplined Planner,Maybe
+28-35,Male,Student,2L+,Tier1,40+,Low,1,5,2,No,Disciplined Planner,No
+18-22,Female,Freelancer,25k-50k,Tier1,10-20,High,4,1,4,Yes,Impulse Spender,Yes
+18-22,Male,Freelancer,25k-50k,Tier2,10-20,Low,3,3,2,No,Clueless Beginner,No
+36-45,Male,Government Job,50k-1L,Tier1,10-20,High,3,2,3,Yes,Impulse Spender,Yes
+23-27,Female,Private Job,1L-2L,Tier2,20-40,Medium,4,2,3,No,Anxious Earner,Yes
+23-27,Male,Government Job,50k-1L,Tier3,40+,Low,1,5,1,No,Disciplined Planner,No
+18-22,Male,Government Job,50k-1L,Tier2,20-40,Low,1,5,0,No,Disciplined Planner,Maybe
+28-35,Female,Private Job,1L-2L,Tier2,20-40,Low,2,5,0,No,Disciplined Planner,No
+28-35,Male,Business,<25k,Tier1,10-20,High,3,2,7,Yes,Impulse Spender,Maybe
+36-45,Male,Freelancer,2L+,Tier2,20-40,Low,1,4,0,No,Disciplined Planner,No
+36-45,Female,Private Job,1L-2L,Tier2,40+,Low,2,5,0,No,Disciplined Planner,No
+45+,Male,Student,1L-2L,Tier3,20-40,Low,2,4,1,No,Disciplined Planner,No
+45+,Male,Business,1L-2L,Tier1,0-10,Low,3,3,1,No,Clueless Beginner,Yes
+28-35,Male,Student,50k-1L,Tier2,0-10,High,5,1,6,Yes,Impulse Spender,Yes
+28-35,Female,Government Job,25k-50k,Tier2,0-10,Medium,3,2,1,Yes,Clueless Beginner,Maybe
+18-22,Male,Freelancer,1L-2L,Tier1,20-40,Low,2,4,0,No,Disciplined Planner,Maybe
+36-45,Male,Freelancer,2L+,Tier3,10-20,Medium,3,2,5,No,Clueless Beginner,Maybe
+28-35,Female,Business,25k-50k,Tier1,20-40,Low,1,5,1,No,Disciplined Planner,No
+28-35,Male,Private Job,1L-2L,Tier1,20-40,Medium,4,3,3,Yes,Anxious Earner,Yes
+36-45,Male,Business,50k-1L,Tier2,40+,Low,2,4,0,No,Disciplined Planner,Maybe
+45+,Male,Private Job,25k-50k,Tier1,0-10,High,4,2,4,Yes,Impulse Spender,Maybe
+18-22,Female,Government Job,1L-2L,Tier1,0-10,Low,4,2,5,No,Clueless Beginner,Yes
+36-45,Female,Private Job,<25k,Tier2,10-20,High,3,1,3,Yes,Impulse Spender,Yes
+28-35,Female,Private Job,1L-2L,Tier1,0-10,High,4,2,4,Yes,Impulse Spender,Maybe
+45+,Male,Student,1L-2L,Tier2,10-20,Medium,4,2,4,No,Anxious Earner,Yes
+36-45,Male,Student,50k-1L,Tier1,20-40,Low,2,5,1,No,Disciplined Planner,No
+23-27,Female,Student,2L+,Tier3,10-20,High,4,2,6,Yes,Impulse Spender,Yes
+36-45,Male,Private Job,50k-1L,Tier1,10-20,Medium,4,3,3,No,Anxious Earner,Maybe
+28-35,Male,Business,50k-1L,Tier3,40+,Low,1,5,2,No,Disciplined Planner,No
+36-45,Male,Business,50k-1L,Tier2,10-20,Medium,2,3,5,No,Clueless Beginner,Yes
+36-45,Male,Private Job,25k-50k,Tier2,10-20,Low,2,3,2,Yes,Clueless Beginner,Yes
+36-45,Female,Business,<25k,Tier3,0-10,High,4,2,3,Yes,Impulse Spender,Yes
+28-35,Male,Business,1L-2L,Tier2,20-40,Medium,4,3,4,No,Anxious Earner,Yes
+18-22,Female,Government Job,1L-2L,Tier1,10-20,Medium,4,3,4,Yes,Clueless Beginner,Yes
+36-45,Female,Student,25k-50k,Tier3,0-10,High,3,3,6,Yes,Impulse Spender,Maybe
+18-22,Female,Business,50k-1L,Tier3,0-10,High,5,2,3,Yes,Impulse Spender,Yes
+18-22,Female,Government Job,1L-2L,Tier3,20-40,Low,2,4,2,No,Disciplined Planner,Maybe
+36-45,Female,Government Job,25k-50k,Tier2,10-20,High,3,2,6,Yes,Impulse Spender,Yes
+28-35,Male,Student,<25k,Tier3,20-40,Medium,2,2,4,No,Clueless Beginner,Yes
+45+,Female,Private Job,1L-2L,Tier3,0-10,High,5,2,4,Yes,Impulse Spender,Maybe
+18-22,Male,Private Job,50k-1L,Tier3,20-40,Low,2,5,0,No,Disciplined Planner,No
+18-22,Male,Private Job,50k-1L,Tier2,40+,Low,2,4,2,No,Disciplined Planner,Maybe
+36-45,Male,Business,<25k,Tier1,0-10,High,4,2,4,Yes,Impulse Spender,Maybe
+45+,Female,Freelancer,1L-2L,Tier2,10-20,Low,3,3,1,Yes,Clueless Beginner,Maybe
+45+,Female,Government Job,1L-2L,Tier1,10-20,Medium,5,3,3,No,Anxious Earner,Maybe
+28-35,Female,Government Job,2L+,Tier3,20-40,Medium,5,3,3,Yes,Anxious Earner,Yes
+28-35,Female,Private Job,50k-1L,Tier2,20-40,Medium,3,2,5,Yes,Clueless Beginner,Maybe
+23-27,Female,Freelancer,1L-2L,Tier2,40+,Low,1,4,1,No,Disciplined Planner,No
+18-22,Female,Business,2L+,Tier3,40+,Low,1,4,1,No,Disciplined Planner,No
+18-22,Male,Freelancer,1L-2L,Tier1,10-20,High,3,3,6,Yes,Impulse Spender,Yes
+45+,Male,Private Job,50k-1L,Tier3,0-10,High,3,3,4,Yes,Impulse Spender,Yes
+28-35,Female,Business,<25k,Tier3,0-10,High,3,3,7,Yes,Impulse Spender,Yes
+28-35,Male,Freelancer,1L-2L,Tier1,20-40,Medium,4,2,3,No,Anxious Earner,Yes
+36-45,Female,Private Job,1L-2L,Tier3,20-40,Low,2,4,2,No,Disciplined Planner,No
+45+,Male,Business,50k-1L,Tier2,10-20,Medium,4,3,2,Yes,Anxious Earner,Yes
+45+,Male,Business,1L-2L,Tier1,40+,Low,1,5,0,No,Disciplined Planner,Maybe
+28-35,Male,Freelancer,1L-2L,Tier3,20-40,Medium,4,2,2,No,Anxious Earner,Yes
+36-45,Female,Government Job,1L-2L,Tier1,20-40,Medium,5,2,2,Yes,Anxious Earner,Yes
+18-22,Male,Student,1L-2L,Tier2,0-10,High,3,2,4,Yes,Impulse Spender,Yes
+45+,Female,Government Job,25k-50k,Tier3,20-40,Medium,2,2,1,No,Clueless Beginner,Maybe
+45+,Female,Freelancer,2L+,Tier1,0-10,Medium,2,2,3,Yes,Clueless Beginner,Maybe
+18-22,Male,Freelancer,25k-50k,Tier1,0-10,High,5,3,5,Yes,Impulse Spender,Maybe
+28-35,Female,Business,25k-50k,Tier1,0-10,High,3,3,3,Yes,Impulse Spender,Maybe
+28-35,Male,Freelancer,50k-1L,Tier2,20-40,Low,1,5,2,No,Disciplined Planner,No
+45+,Female,Freelancer,25k-50k,Tier3,10-20,Low,2,3,4,No,Clueless Beginner,Maybe
+23-27,Male,Student,50k-1L,Tier1,10-20,Medium,5,2,2,No,Anxious Earner,Yes
+36-45,Female,Government Job,<25k,Tier2,0-10,Low,3,3,1,No,Clueless Beginner,No
+45+,Female,Business,1L-2L,Tier2,0-10,High,4,2,5,Yes,Impulse Spender,Yes
+45+,Female,Private Job,1L-2L,Tier1,10-20,Medium,5,2,3,Yes,Anxious Earner,Yes
+28-35,Male,Business,1L-2L,Tier1,10-20,Medium,4,2,1,No,Anxious Earner,Maybe
+45+,Male,Private Job,<25k,Tier2,20-40,Low,1,4,0,No,Disciplined Planner,No
+23-27,Female,Government Job,25k-50k,Tier1,10-20,High,4,3,5,Yes,Impulse Spender,Yes
+45+,Male,Freelancer,2L+,Tier2,20-40,Medium,5,2,2,No,Anxious Earner,Maybe
+36-45,Male,Government Job,50k-1L,Tier3,40+,Low,1,5,2,No,Disciplined Planner,No
+28-35,Female,Business,50k-1L,Tier2,40+,Low,1,5,1,No,Disciplined Planner,No
+45+,Female,Student,1L-2L,Tier3,0-10,High,5,1,4,Yes,Impulse Spender,Yes
+23-27,Female,Private Job,50k-1L,Tier3,40+,Low,1,4,1,No,Disciplined Planner,No
+36-45,Female,Private Job,50k-1L,Tier2,40+,Low,1,5,0,No,Disciplined Planner,No
+18-22,Female,Freelancer,1L-2L,Tier1,20-40,Medium,4,2,4,No,Anxious Earner,Maybe
+36-45,Female,Government Job,50k-1L,Tier3,20-40,Medium,4,2,1,No,Anxious Earner,Yes
+45+,Female,Private Job,2L+,Tier3,10-20,High,4,2,7,Yes,Impulse Spender,Maybe
+28-35,Male,Government Job,50k-1L,Tier2,10-20,Medium,4,2,5,No,Clueless Beginner,Maybe
+23-27,Female,Business,25k-50k,Tier2,10-20,Low,4,3,3,Yes,Clueless Beginner,Yes
+18-22,Female,Freelancer,1L-2L,Tier1,0-10,High,3,2,6,Yes,Impulse Spender,Yes
+28-35,Male,Freelancer,25k-50k,Tier2,0-10,High,4,3,4,Yes,Impulse Spender,Maybe
+18-22,Male,Freelancer,1L-2L,Tier3,0-10,High,5,1,7,Yes,Impulse Spender,Yes
+23-27,Female,Government Job,2L+,Tier3,10-20,Medium,5,3,4,No,Anxious Earner,Maybe
+45+,Female,Business,1L-2L,Tier3,10-20,Medium,4,2,3,Yes,Anxious Earner,Maybe
+45+,Male,Student,2L+,Tier2,20-40,Medium,2,2,1,Yes,Clueless Beginner,No
+36-45,Female,Government Job,<25k,Tier1,0-10,High,4,2,4,Yes,Impulse Spender,Yes
+23-27,Female,Student,25k-50k,Tier2,0-10,High,5,1,6,Yes,Impulse Spender,Yes
+36-45,Male,Private Job,25k-50k,Tier3,20-40,Medium,5,3,3,Yes,Anxious Earner,Yes
+36-45,Female,Business,2L+,Tier3,20-40,Medium,4,2,1,No,Anxious Earner,Maybe
+23-27,Male,Government Job,50k-1L,Tier1,40+,Low,1,5,2,No,Disciplined Planner,Maybe
+28-35,Male,Government Job,50k-1L,Tier3,10-20,Medium,5,3,4,Yes,Anxious Earner,Yes
+18-22,Male,Private Job,50k-1L,Tier2,40+,Low,2,4,2,No,Disciplined Planner,No
+28-35,Female,Student,2L+,Tier1,20-40,Low,3,3,3,No,Clueless Beginner,Maybe
+18-22,Male,Business,25k-50k,Tier3,40+,Low,2,5,1,No,Disciplined Planner,Maybe
+28-35,Male,Student,50k-1L,Tier3,40+,Low,2,5,1,No,Disciplined Planner,No
+36-45,Male,Student,25k-50k,Tier2,10-20,Low,2,2,2,Yes,Clueless Beginner,Yes
+23-27,Female,Government Job,50k-1L,Tier2,20-40,Medium,5,3,2,Yes,Anxious Earner,Yes
+18-22,Male,Private Job,50k-1L,Tier2,0-10,High,4,1,7,Yes,Impulse Spender,Maybe
+28-35,Male,Student,25k-50k,Tier1,10-20,Low,4,2,1,No,Clueless Beginner,Maybe
+28-35,Female,Private Job,2L+,Tier1,20-40,Low,2,2,4,No,Clueless Beginner,No
+18-22,Male,Freelancer,25k-50k,Tier1,0-10,High,4,3,5,Yes,Impulse Spender,Yes
+36-45,Male,Government Job,50k-1L,Tier3,0-10,High,3,2,4,Yes,Impulse Spender,Maybe
+18-22,Male,Government Job,25k-50k,Tier3,0-10,High,3,3,3,Yes,Impulse Spender,Yes
+36-45,Male,Freelancer,2L+,Tier2,0-10,Medium,2,3,1,No,Clueless Beginner,Yes
+28-35,Male,Government Job,50k-1L,Tier1,10-20,High,3,3,6,Yes,Impulse Spender,Maybe
+45+,Female,Student,2L+,Tier3,10-20,Low,3,3,3,Yes,Clueless Beginner,No
+45+,Male,Freelancer,50k-1L,Tier1,0-10,Low,2,2,5,Yes,Clueless Beginner,Yes
+18-22,Female,Business,1L-2L,Tier3,10-20,Medium,3,2,1,Yes,Clueless Beginner,No
+45+,Male,Freelancer,1L-2L,Tier1,10-20,Medium,4,3,4,No,Anxious Earner,Yes
+36-45,Female,Private Job,1L-2L,Tier3,10-20,Medium,4,3,2,No,Anxious Earner,Yes
+36-45,Female,Private Job,25k-50k,Tier3,10-20,Medium,4,2,1,Yes,Anxious Earner,Yes
+28-35,Female,Business,2L+,Tier1,0-10,High,3,2,3,Yes,Impulse Spender,Yes
+36-45,Male,Private Job,2L+,Tier3,0-10,High,4,2,5,Yes,Impulse Spender,Yes
+45+,Male,Student,2L+,Tier1,0-10,High,5,3,3,Yes,Impulse Spender,Yes
+28-35,Male,Business,50k-1L,Tier3,20-40,Low,2,4,0,No,Disciplined Planner,Maybe
+18-22,Male,Private Job,2L+,Tier3,40+,Low,1,4,1,No,Disciplined Planner,No
+18-22,Male,Freelancer,25k-50k,Tier2,0-10,High,4,1,6,Yes,Impulse Spender,Yes
+36-45,Female,Freelancer,<25k,Tier1,0-10,High,5,3,3,Yes,Impulse Spender,Maybe
+18-22,Female,Private Job,50k-1L,Tier3,20-40,Low,2,4,1,No,Disciplined Planner,No
+28-35,Female,Government Job,25k-50k,Tier1,0-10,High,5,2,4,Yes,Impulse Spender,Yes
+28-35,Male,Student,1L-2L,Tier3,10-20,Medium,4,3,1,Yes,Anxious Earner,Yes
+18-22,Female,Freelancer,1L-2L,Tier1,20-40,Low,1,4,2,No,Disciplined Planner,No
+36-45,Female,Private Job,50k-1L,Tier3,20-40,Low,4,2,3,No,Clueless Beginner,Maybe
+36-45,Female,Student,1L-2L,Tier3,10-20,Medium,4,3,1,No,Anxious Earner,Maybe
+28-35,Male,Private Job,1L-2L,Tier2,20-40,Low,4,2,3,No,Clueless Beginner,Yes
+45+,Female,Private Job,<25k,Tier2,0-10,High,3,1,4,Yes,Impulse Spender,Yes
+28-35,Male,Government Job,1L-2L,Tier1,0-10,High,4,2,5,Yes,Impulse Spender,Yes
+23-27,Female,Government Job,2L+,Tier1,0-10,High,3,2,7,Yes,Impulse Spender,Yes
+28-35,Male,Freelancer,2L+,Tier2,20-40,Medium,4,2,3,No,Anxious Earner,Yes
+36-45,Male,Business,1L-2L,Tier1,10-20,Medium,5,2,3,Yes,Anxious Earner,Yes
+45+,Male,Private Job,1L-2L,Tier1,20-40,Medium,4,3,3,Yes,Anxious Earner,Yes
+45+,Male,Business,25k-50k,Tier3,0-10,High,5,1,3,Yes,Impulse Spender,Maybe
+18-22,Female,Private Job,50k-1L,Tier3,10-20,Medium,5,2,1,Yes,Anxious Earner,Yes
+28-35,Male,Private Job,2L+,Tier3,0-10,High,4,1,5,Yes,Impulse Spender,Yes
+36-45,Male,Private Job,<25k,Tier2,10-20,High,4,2,4,Yes,Impulse Spender,Yes
+28-35,Male,Student,1L-2L,Tier3,20-40,Medium,5,2,2,No,Anxious Earner,Maybe
+36-45,Male,Business,50k-1L,Tier3,20-40,Low,2,4,0,No,Disciplined Planner,Maybe
+28-35,Male,Government Job,2L+,Tier3,0-10,High,4,1,4,Yes,Impulse Spender,Yes
+28-35,Male,Private Job,1L-2L,Tier2,40+,Low,2,5,0,No,Disciplined Planner,No
+18-22,Female,Government Job,25k-50k,Tier3,0-10,High,3,3,5,Yes,Impulse Spender,Maybe
+18-22,Male,Business,2L+,Tier1,0-10,Low,2,3,3,No,Clueless Beginner,Maybe
+23-27,Female,Freelancer,<25k,Tier2,10-20,Medium,5,2,2,No,Anxious Earner,Yes
+45+,Male,Government Job,2L+,Tier3,40+,Low,1,4,1,No,Disciplined Planner,Maybe
+36-45,Female,Private Job,50k-1L,Tier2,20-40,Low,2,5,2,No,Disciplined Planner,No
+28-35,Female,Business,2L+,Tier3,10-20,High,3,1,7,Yes,Impulse Spender,Yes
+28-35,Male,Student,<25k,Tier2,10-20,High,4,2,4,Yes,Impulse Spender,Maybe
+36-45,Female,Private Job,50k-1L,Tier2,20-40,Low,1,5,2,No,Disciplined Planner,No
+45+,Male,Private Job,50k-1L,Tier3,20-40,Medium,5,3,3,Yes,Anxious Earner,Yes
+18-22,Male,Student,1L-2L,Tier2,20-40,Medium,5,3,1,Yes,Anxious Earner,Yes
+45+,Female,Student,2L+,Tier1,20-40,Medium,4,2,1,Yes,Anxious Earner,Maybe
+23-27,Male,Government Job,50k-1L,Tier1,20-40,Low,2,5,2,No,Disciplined Planner,No
+23-27,Male,Student,1L-2L,Tier3,40+,Low,1,4,0,No,Disciplined Planner,Maybe
+18-22,Female,Freelancer,2L+,Tier3,40+,Low,2,4,0,No,Disciplined Planner,No
+45+,Female,Student,50k-1L,Tier1,20-40,Low,2,4,2,No,Disciplined Planner,No
+28-35,Female,Student,<25k,Tier3,0-10,High,3,1,6,Yes,Impulse Spender,Maybe
+18-22,Female,Government Job,<25k,Tier2,10-20,High,5,1,7,Yes,Impulse Spender,Yes
+36-45,Female,Government Job,1L-2L,Tier2,0-10,High,4,2,3,Yes,Impulse Spender,Maybe
+28-35,Male,Student,25k-50k,Tier1,0-10,High,5,1,4,Yes,Impulse Spender,Yes
+23-27,Female,Student,50k-1L,Tier2,10-20,Medium,4,3,1,No,Anxious Earner,Yes
+28-35,Male,Freelancer,1L-2L,Tier2,0-10,High,3,3,6,Yes,Impulse Spender,Yes
+36-45,Female,Freelancer,2L+,Tier3,0-10,High,5,2,3,Yes,Impulse Spender,Yes
+45+,Male,Student,25k-50k,Tier3,0-10,High,3,2,6,Yes,Impulse Spender,Yes
+36-45,Male,Freelancer,50k-1L,Tier3,0-10,High,5,1,3,Yes,Impulse Spender,Yes
+28-35,Female,Government Job,<25k,Tier1,10-20,High,4,1,6,Yes,Impulse Spender,Yes
+23-27,Female,Student,2L+,Tier3,0-10,High,4,3,6,Yes,Impulse Spender,Maybe
+23-27,Female,Private Job,25k-50k,Tier1,10-20,High,5,1,5,Yes,Impulse Spender,Yes
+36-45,Male,Freelancer,50k-1L,Tier3,0-10,Low,4,3,4,Yes,Clueless Beginner,No
+23-27,Female,Student,<25k,Tier2,40+,Low,1,5,1,No,Disciplined Planner,No
+23-27,Male,Business,1L-2L,Tier2,10-20,Medium,5,3,2,No,Anxious Earner,Yes
+45+,Male,Government Job,2L+,Tier2,10-20,Medium,4,2,4,Yes,Anxious Earner,Yes
+23-27,Male,Freelancer,<25k,Tier2,20-40,Medium,4,3,1,No,Clueless Beginner,Maybe
+28-35,Male,Private Job,<25k,Tier2,20-40,Medium,4,2,1,No,Anxious Earner,Maybe
+23-27,Female,Business,1L-2L,Tier2,20-40,Medium,4,3,1,Yes,Anxious Earner,Maybe
+23-27,Female,Business,1L-2L,Tier2,0-10,High,4,1,6,Yes,Impulse Spender,Maybe
+28-35,Male,Private Job,50k-1L,Tier2,0-10,High,5,1,7,Yes,Impulse Spender,Yes
+23-27,Female,Student,50k-1L,Tier2,40+,Low,1,4,0,No,Disciplined Planner,Maybe
+36-45,Female,Business,2L+,Tier2,20-40,Medium,4,3,2,Yes,Anxious Earner,Maybe
+36-45,Male,Government Job,1L-2L,Tier2,10-20,High,3,2,4,Yes,Impulse Spender,Maybe
+23-27,Male,Government Job,<25k,Tier1,0-10,High,3,1,4,Yes,Impulse Spender,Maybe
+36-45,Male,Government Job,2L+,Tier3,0-10,High,4,3,5,Yes,Impulse Spender,Yes
+23-27,Female,Business,1L-2L,Tier1,20-40,Medium,5,2,2,No,Anxious Earner,Yes
+28-35,Female,Freelancer,<25k,Tier2,0-10,High,4,3,5,Yes,Impulse Spender,Yes
+28-35,Female,Business,1L-2L,Tier2,10-20,Medium,5,2,2,Yes,Anxious Earner,Yes
+36-45,Male,Business,2L+,Tier1,10-20,High,3,1,3,Yes,Impulse Spender,Yes
+18-22,Female,Business,50k-1L,Tier1,20-40,Medium,5,2,4,No,Anxious Earner,Yes
+36-45,Male,Student,1L-2L,Tier1,40+,Low,2,5,0,No,Disciplined Planner,Maybe
+18-22,Female,Government Job,1L-2L,Tier3,20-40,Medium,3,2,5,No,Clueless Beginner,Yes
+23-27,Female,Government Job,<25k,Tier2,0-10,High,4,2,3,Yes,Impulse Spender,Yes
+18-22,Male,Business,<25k,Tier1,0-10,Low,2,2,4,Yes,Clueless Beginner,No
+28-35,Female,Student,25k-50k,Tier3,20-40,Low,3,2,1,No,Clueless Beginner,No
+45+,Female,Freelancer,50k-1L,Tier1,0-10,High,3,3,7,Yes,Impulse Spender,Maybe
+28-35,Female,Freelancer,<25k,Tier2,20-40,Medium,4,3,2,No,Anxious Earner,Maybe
+36-45,Female,Government Job,50k-1L,Tier1,10-20,Low,2,2,3,Yes,Clueless Beginner,Yes
+45+,Female,Government Job,50k-1L,Tier3,20-40,Low,2,4,2,No,Disciplined Planner,No
+28-35,Male,Business,50k-1L,Tier3,10-20,High,5,3,5,Yes,Impulse Spender,Yes
+36-45,Male,Student,50k-1L,Tier2,20-40,Low,2,4,1,No,Disciplined Planner,No
+45+,Female,Government Job,50k-1L,Tier1,20-40,Low,1,5,0,No,Disciplined Planner,No
+36-45,Male,Business,50k-1L,Tier2,10-20,High,3,1,4,Yes,Impulse Spender,Maybe
+23-27,Female,Business,<25k,Tier2,10-20,Medium,3,2,4,No,Clueless Beginner,Yes
+36-45,Male,Student,<25k,Tier3,0-10,High,5,3,4,Yes,Impulse Spender,Yes
+23-27,Female,Private Job,2L+,Tier2,40+,Low,1,4,0,No,Disciplined Planner,Maybe
+18-22,Female,Freelancer,1L-2L,Tier3,0-10,High,4,2,7,Yes,Impulse Spender,Yes
+28-35,Female,Student,<25k,Tier1,20-40,Medium,4,3,2,Yes,Clueless Beginner,Maybe
+18-22,Female,Business,50k-1L,Tier3,10-20,High,3,3,6,Yes,Impulse Spender,Maybe
+36-45,Male,Student,50k-1L,Tier1,20-40,Low,2,4,0,No,Disciplined Planner,No
+23-27,Female,Student,<25k,Tier2,20-40,Low,1,5,2,No,Disciplined Planner,No
+36-45,Male,Government Job,50k-1L,Tier1,10-20,Low,2,2,1,Yes,Clueless Beginner,Maybe
+18-22,Male,Freelancer,<25k,Tier3,20-40,Low,2,4,2,No,Disciplined Planner,No
+45+,Female,Government Job,25k-50k,Tier2,0-10,High,4,2,4,Yes,Impulse Spender,Maybe
+36-45,Male,Business,50k-1L,Tier2,10-20,Medium,4,3,3,No,Anxious Earner,Yes
+18-22,Male,Business,1L-2L,Tier2,20-40,Low,2,5,0,No,Disciplined Planner,Maybe
+28-35,Male,Private Job,2L+,Tier1,40+,Low,2,5,1,No,Disciplined Planner,Maybe
+36-45,Female,Private Job,50k-1L,Tier3,10-20,Low,2,3,5,Yes,Clueless Beginner,Maybe
+18-22,Male,Government Job,25k-50k,Tier2,0-10,Low,3,3,5,No,Clueless Beginner,Yes
+36-45,Male,Private Job,1L-2L,Tier3,40+,Low,1,4,0,No,Disciplined Planner,No
+28-35,Female,Private Job,<25k,Tier3,0-10,Low,4,3,4,No,Clueless Beginner,Yes
+45+,Female,Private Job,1L-2L,Tier1,20-40,Medium,4,2,1,Yes,Anxious Earner,Yes
+28-35,Male,Student,1L-2L,Tier2,40+,Low,2,4,2,No,Disciplined Planner,No
+18-22,Male,Business,2L+,Tier3,10-20,High,5,3,7,Yes,Impulse Spender,Yes
+23-27,Male,Freelancer,<25k,Tier2,0-10,High,4,3,4,Yes,Impulse Spender,Maybe
+36-45,Male,Freelancer,<25k,Tier2,0-10,High,5,2,5,Yes,Impulse Spender,Yes
+28-35,Male,Student,1L-2L,Tier3,40+,Low,1,5,2,No,Disciplined Planner,Maybe
+23-27,Male,Business,<25k,Tier2,0-10,High,5,1,3,Yes,Impulse Spender,Yes
+23-27,Male,Business,25k-50k,Tier1,0-10,Low,4,3,1,Yes,Clueless Beginner,Maybe
+18-22,Male,Student,2L+,Tier3,0-10,High,3,1,5,Yes,Impulse Spender,Maybe
+18-22,Female,Freelancer,<25k,Tier1,0-10,High,4,1,5,Yes,Impulse Spender,Yes
+45+,Male,Government Job,<25k,Tier2,10-20,High,5,3,7,Yes,Impulse Spender,Yes
+23-27,Male,Private Job,50k-1L,Tier2,20-40,Low,2,5,2,No,Disciplined Planner,No
+45+,Female,Private Job,1L-2L,Tier1,20-40,Low,2,4,2,No,Disciplined Planner,No
+28-35,Female,Government Job,50k-1L,Tier3,10-20,Medium,5,2,2,Yes,Anxious Earner,Maybe
+28-35,Female,Student,1L-2L,Tier1,0-10,High,4,1,3,Yes,Impulse Spender,Yes
+23-27,Male,Business,2L+,Tier2,10-20,Medium,4,2,1,Yes,Anxious Earner,Maybe
+36-45,Male,Freelancer,1L-2L,Tier2,40+,Low,1,4,2,No,Disciplined Planner,No
+23-27,Male,Business,1L-2L,Tier2,20-40,Low,1,4,2,No,Disciplined Planner,No
+28-35,Male,Business,25k-50k,Tier3,0-10,High,4,3,3,Yes,Impulse Spender,Yes
+28-35,Female,Private Job,<25k,Tier2,0-10,High,4,1,5,Yes,Impulse Spender,Maybe
+18-22,Female,Business,1L-2L,Tier1,20-40,Low,2,4,1,No,Disciplined Planner,No
+36-45,Female,Freelancer,1L-2L,Tier2,20-40,Low,2,5,0,No,Disciplined Planner,No
+45+,Male,Government Job,2L+,Tier3,0-10,High,4,2,3,Yes,Impulse Spender,Maybe
+45+,Male,Business,25k-50k,Tier2,10-20,Medium,4,2,5,No,Clueless Beginner,No
+36-45,Male,Business,50k-1L,Tier3,0-10,Medium,4,2,3,Yes,Clueless Beginner,Yes
+45+,Male,Government Job,50k-1L,Tier3,20-40,Medium,4,3,3,No,Anxious Earner,Maybe
+23-27,Male,Freelancer,50k-1L,Tier3,0-10,High,5,1,7,Yes,Impulse Spender,Yes
+36-45,Male,Business,1L-2L,Tier3,20-40,Medium,4,2,1,No,Anxious Earner,Yes
+28-35,Female,Private Job,1L-2L,Tier3,0-10,Low,4,2,3,Yes,Clueless Beginner,No
+18-22,Female,Freelancer,50k-1L,Tier2,20-40,Low,1,4,1,No,Disciplined Planner,No
+28-35,Male,Freelancer,<25k,Tier1,20-40,Low,2,2,2,No,Clueless Beginner,Maybe
+36-45,Male,Freelancer,50k-1L,Tier2,40+,Low,1,5,1,No,Disciplined Planner,No
+18-22,Male,Government Job,50k-1L,Tier3,20-40,Low,2,5,1,No,Disciplined Planner,No
+45+,Male,Private Job,2L+,Tier1,20-40,Medium,5,3,3,No,Anxious Earner,Yes
+36-45,Female,Business,25k-50k,Tier2,40+,Low,2,4,1,No,Disciplined Planner,Maybe
+45+,Male,Government Job,<25k,Tier1,10-20,High,3,2,3,Yes,Impulse Spender,Maybe
+45+,Female,Freelancer,2L+,Tier3,20-40,Medium,2,2,2,No,Clueless Beginner,Maybe
+23-27,Female,Freelancer,50k-1L,Tier2,20-40,Low,2,5,1,No,Disciplined Planner,No
+36-45,Male,Business,50k-1L,Tier2,10-20,Medium,5,3,3,No,Anxious Earner,Yes
+45+,Female,Freelancer,50k-1L,Tier2,20-40,Low,1,4,0,No,Disciplined Planner,No
+23-27,Female,Private Job,50k-1L,Tier3,10-20,Medium,3,2,2,No,Clueless Beginner,Maybe
+36-45,Female,Freelancer,2L+,Tier2,10-20,Medium,4,2,2,Yes,Anxious Earner,Maybe
+23-27,Male,Business,25k-50k,Tier1,0-10,High,3,3,4,Yes,Impulse Spender,Yes
+45+,Male,Student,50k-1L,Tier2,10-20,Medium,5,2,3,No,Anxious Earner,Yes
+18-22,Male,Private Job,1L-2L,Tier3,20-40,Low,3,3,5,Yes,Clueless Beginner,No
+28-35,Male,Student,1L-2L,Tier2,10-20,High,3,1,5,Yes,Impulse Spender,Yes
+36-45,Male,Government Job,25k-50k,Tier3,40+,Low,2,5,0,No,Disciplined Planner,No
+18-22,Female,Government Job,50k-1L,Tier2,20-40,Low,1,4,2,No,Disciplined Planner,No
+36-45,Male,Student,50k-1L,Tier3,20-40,Medium,4,2,2,No,Anxious Earner,Yes
+23-27,Male,Freelancer,<25k,Tier1,10-20,Medium,2,2,5,Yes,Clueless Beginner,Maybe
+28-35,Male,Government Job,50k-1L,Tier2,0-10,High,3,1,6,Yes,Impulse Spender,Maybe
+23-27,Female,Private Job,<25k,Tier3,10-20,High,3,2,7,Yes,Impulse Spender,Maybe
+28-35,Male,Business,1L-2L,Tier3,10-20,Medium,4,2,4,No,Anxious Earner,Maybe
+36-45,Female,Student,1L-2L,Tier1,10-20,High,5,1,6,Yes,Impulse Spender,Yes
+18-22,Female,Freelancer,1L-2L,Tier1,20-40,Medium,5,3,3,No,Anxious Earner,Maybe
+23-27,Female,Government Job,50k-1L,Tier3,40+,Low,1,5,1,No,Disciplined Planner,Maybe
+23-27,Female,Business,1L-2L,Tier1,40+,Low,1,4,2,No,Disciplined Planner,No
+45+,Male,Private Job,50k-1L,Tier3,0-10,High,5,1,5,Yes,Impulse Spender,Yes
+45+,Male,Freelancer,25k-50k,Tier2,10-20,High,4,1,6,Yes,Impulse Spender,Maybe
+36-45,Male,Freelancer,1L-2L,Tier2,10-20,Medium,5,3,4,Yes,Anxious Earner,Maybe
+18-22,Male,Freelancer,1L-2L,Tier2,0-10,High,5,1,6,Yes,Impulse Spender,Yes
+45+,Male,Private Job,50k-1L,Tier3,10-20,Medium,5,2,2,No,Anxious Earner,Maybe
+28-35,Female,Business,1L-2L,Tier3,20-40,Low,1,4,0,No,Disciplined Planner,Maybe
+23-27,Male,Private Job,50k-1L,Tier3,10-20,Medium,5,2,2,Yes,Anxious Earner,Maybe
+45+,Male,Freelancer,1L-2L,Tier1,10-20,Low,3,2,1,No,Clueless Beginner,Maybe
+23-27,Female,Freelancer,50k-1L,Tier3,10-20,Medium,4,3,1,No,Anxious Earner,Maybe
+36-45,Male,Private Job,2L+,Tier1,10-20,Medium,4,3,3,No,Anxious Earner,Yes
+18-22,Female,Government Job,1L-2L,Tier1,10-20,Medium,4,2,1,No,Anxious Earner,Yes
+45+,Male,Government Job,1L-2L,Tier2,20-40,Low,2,4,2,No,Disciplined Planner,No
+45+,Male,Freelancer,1L-2L,Tier2,20-40,Low,2,4,2,No,Disciplined Planner,No
+18-22,Female,Student,2L+,Tier3,0-10,High,3,1,4,Yes,Impulse Spender,Yes
+18-22,Female,Government Job,<25k,Tier1,0-10,Medium,3,2,1,No,Clueless Beginner,Maybe
+28-35,Female,Business,2L+,Tier3,10-20,Medium,4,2,1,No,Anxious Earner,Maybe
+23-27,Male,Student,25k-50k,Tier2,10-20,High,4,2,5,Yes,Impulse Spender,Maybe
+18-22,Male,Business,1L-2L,Tier3,20-40,Low,4,2,3,Yes,Clueless Beginner,Yes
+28-35,Female,Freelancer,25k-50k,Tier3,10-20,High,3,1,3,Yes,Impulse Spender,Maybe
+28-35,Female,Freelancer,25k-50k,Tier1,10-20,Low,4,2,4,No,Clueless Beginner,Maybe
+36-45,Male,Private Job,25k-50k,Tier1,20-40,Low,3,3,3,Yes,Clueless Beginner,No
+36-45,Male,Private Job,<25k,Tier1,0-10,High,4,2,4,Yes,Impulse Spender,Yes
+36-45,Female,Government Job,25k-50k,Tier2,40+,Low,2,5,1,No,Disciplined Planner,No
+45+,Male,Private Job,25k-50k,Tier2,0-10,High,3,2,6,Yes,Impulse Spender,Yes
+28-35,Female,Government Job,<25k,Tier3,20-40,Medium,2,2,3,Yes,Clueless Beginner,No
+28-35,Female,Student,50k-1L,Tier2,0-10,Low,3,2,1,No,Clueless Beginner,Maybe
+23-27,Male,Government Job,50k-1L,Tier1,10-20,Medium,4,2,1,Yes,Anxious Earner,Yes
+18-22,Female,Private Job,<25k,Tier1,10-20,Medium,3,2,2,No,Clueless Beginner,Maybe
+28-35,Female,Private Job,50k-1L,Tier2,0-10,High,3,1,7,Yes,Impulse Spender,Yes
+23-27,Female,Student,25k-50k,Tier2,0-10,High,5,1,5,Yes,Impulse Spender,Yes
+23-27,Female,Student,25k-50k,Tier3,0-10,High,3,3,4,Yes,Impulse Spender,Yes
+36-45,Female,Business,50k-1L,Tier2,10-20,Medium,4,3,4,Yes,Anxious Earner,Yes
+36-45,Female,Business,1L-2L,Tier3,0-10,High,5,2,4,Yes,Impulse Spender,Maybe
+45+,Male,Business,1L-2L,Tier3,20-40,Medium,4,2,2,Yes,Clueless Beginner,No
+36-45,Male,Freelancer,50k-1L,Tier1,20-40,Low,2,5,1,No,Disciplined Planner,No
+45+,Male,Private Job,50k-1L,Tier1,0-10,High,3,2,6,Yes,Impulse Spender,Maybe
+28-35,Male,Freelancer,<25k,Tier3,0-10,High,4,2,7,Yes,Impulse Spender,Yes
+45+,Female,Private Job,2L+,Tier1,20-40,Low,1,5,2,No,Disciplined Planner,Maybe
+28-35,Male,Business,50k-1L,Tier1,20-40,Low,3,2,4,No,Clueless Beginner,Maybe
+18-22,Female,Business,1L-2L,Tier3,20-40,Medium,4,2,4,Yes,Anxious Earner,Yes
+18-22,Male,Government Job,1L-2L,Tier1,0-10,Medium,4,3,2,No,Clueless Beginner,Yes
+28-35,Female,Private Job,50k-1L,Tier3,10-20,High,5,2,5,Yes,Impulse Spender,Yes
+23-27,Female,Freelancer,25k-50k,Tier2,20-40,Low,2,5,1,No,Disciplined Planner,No
+18-22,Female,Private Job,25k-50k,Tier3,20-40,Low,2,4,1,No,Disciplined Planner,No
+23-27,Female,Private Job,2L+,Tier1,20-40,Low,2,5,0,No,Disciplined Planner,Maybe
+36-45,Male,Freelancer,<25k,Tier2,20-40,Medium,3,2,2,Yes,Clueless Beginner,No
+36-45,Male,Freelancer,<25k,Tier1,10-20,Medium,5,3,1,No,Anxious Earner,Yes
+23-27,Female,Freelancer,1L-2L,Tier1,10-20,Medium,4,3,5,No,Clueless Beginner,Yes
+45+,Female,Freelancer,1L-2L,Tier2,10-20,Medium,4,2,4,Yes,Anxious Earner,Maybe
+28-35,Female,Freelancer,1L-2L,Tier1,10-20,Medium,4,3,4,Yes,Anxious Earner,Yes
+36-45,Female,Business,50k-1L,Tier1,20-40,Medium,4,3,3,Yes,Clueless Beginner,Maybe
+36-45,Male,Business,2L+,Tier3,20-40,Medium,4,3,3,Yes,Anxious Earner,Yes
+45+,Female,Government Job,50k-1L,Tier1,20-40,Low,2,4,2,No,Disciplined Planner,Maybe
+28-35,Male,Private Job,1L-2L,Tier3,10-20,Low,2,2,2,Yes,Clueless Beginner,Maybe
+45+,Female,Business,50k-1L,Tier3,20-40,Medium,4,2,4,No,Anxious Earner,Yes
+36-45,Male,Government Job,50k-1L,Tier2,0-10,High,3,1,6,Yes,Impulse Spender,Maybe
+45+,Male,Government Job,50k-1L,Tier3,10-20,Medium,5,3,3,No,Anxious Earner,Yes
+18-22,Female,Government Job,50k-1L,Tier3,0-10,High,5,3,5,Yes,Impulse Spender,Maybe
+23-27,Male,Government Job,1L-2L,Tier2,10-20,Low,3,3,1,Yes,Clueless Beginner,No
+28-35,Male,Business,1L-2L,Tier1,40+,Low,2,4,2,No,Disciplined Planner,Maybe
+18-22,Male,Student,<25k,Tier1,10-20,High,5,1,4,Yes,Impulse Spender,Yes
+45+,Male,Private Job,<25k,Tier3,10-20,Low,3,2,3,Yes,Clueless Beginner,Yes
+36-45,Male,Government Job,1L-2L,Tier2,0-10,High,5,2,3,Yes,Impulse Spender,Yes
+45+,Female,Freelancer,25k-50k,Tier2,20-40,Medium,5,2,2,Yes,Anxious Earner,Maybe
+23-27,Male,Business,50k-1L,Tier2,0-10,High,3,1,6,Yes,Impulse Spender,Yes
+28-35,Female,Private Job,<25k,Tier1,20-40,Low,1,4,0,No,Disciplined Planner,No
+36-45,Male,Government Job,<25k,Tier3,0-10,High,3,3,5,Yes,Impulse Spender,Yes
+18-22,Male,Private Job,50k-1L,Tier3,20-40,Low,2,4,1,No,Disciplined Planner,Maybe
+23-27,Female,Business,2L+,Tier3,0-10,Low,3,3,2,Yes,Clueless Beginner,Maybe
+28-35,Male,Private Job,2L+,Tier3,20-40,Low,2,4,1,No,Disciplined Planner,Maybe
+28-35,Male,Student,2L+,Tier2,20-40,Low,2,2,5,Yes,Clueless Beginner,Yes
+36-45,Female,Private Job,50k-1L,Tier3,0-10,High,4,1,4,Yes,Impulse Spender,Yes
+23-27,Male,Freelancer,25k-50k,Tier3,0-10,High,4,1,4,Yes,Impulse Spender,Maybe
+18-22,Male,Student,50k-1L,Tier1,40+,Low,2,4,2,No,Disciplined Planner,Maybe
+45+,Female,Business,1L-2L,Tier3,20-40,Low,1,5,2,No,Disciplined Planner,Maybe
+45+,Male,Government Job,25k-50k,Tier3,0-10,High,5,3,6,Yes,Impulse Spender,Yes
+28-35,Male,Private Job,1L-2L,Tier3,10-20,Medium,4,3,3,No,Anxious Earner,Yes
+36-45,Female,Business,<25k,Tier1,20-40,Low,4,3,2,Yes,Clueless Beginner,No
+36-45,Male,Private Job,1L-2L,Tier3,10-20,Medium,4,2,2,No,Anxious Earner,Maybe
+18-22,Female,Student,2L+,Tier3,40+,Low,1,4,1,No,Disciplined Planner,Maybe
+36-45,Female,Government Job,<25k,Tier3,0-10,High,5,3,3,Yes,Impulse Spender,Yes
+18-22,Female,Student,50k-1L,Tier2,10-20,High,4,3,7,Yes,Impulse Spender,Yes
+23-27,Male,Private Job,25k-50k,Tier2,0-10,High,4,3,6,Yes,Impulse Spender,Yes
+18-22,Male,Government Job,50k-1L,Tier3,0-10,High,4,2,7,Yes,Impulse Spender,Yes
+28-35,Male,Government Job,2L+,Tier2,10-20,Medium,5,2,1,Yes,Anxious Earner,Yes
+18-22,Male,Private Job,25k-50k,Tier3,0-10,High,4,1,6,Yes,Impulse Spender,Maybe
+28-35,Female,Business,1L-2L,Tier2,10-20,High,4,1,4,Yes,Impulse Spender,Maybe
+18-22,Female,Government Job,50k-1L,Tier3,20-40,Low,3,2,3,No,Clueless Beginner,Yes
+18-22,Male,Government Job,1L-2L,Tier1,0-10,High,5,3,5,Yes,Impulse Spender,Yes
+36-45,Male,Government Job,1L-2L,Tier1,20-40,Low,1,5,0,No,Disciplined Planner,No
+45+,Female,Business,1L-2L,Tier1,0-10,High,3,2,4,Yes,Impulse Spender,Yes
+45+,Female,Business,25k-50k,Tier3,20-40,Low,2,2,1,No,Clueless Beginner,Maybe
+36-45,Male,Business,2L+,Tier3,20-40,Low,1,4,1,No,Disciplined Planner,No
+23-27,Male,Government Job,50k-1L,Tier3,0-10,Medium,3,2,1,Yes,Clueless Beginner,Maybe
+36-45,Female,Private Job,<25k,Tier2,0-10,High,4,1,4,Yes,Impulse Spender,Yes
+28-35,Male,Private Job,<25k,Tier2,10-20,Medium,2,2,4,Yes,Clueless Beginner,No
+23-27,Female,Student,50k-1L,Tier3,20-40,Medium,4,2,4,Yes,Anxious Earner,Maybe
+45+,Female,Private Job,1L-2L,Tier1,20-40,Low,2,4,2,No,Disciplined Planner,No
+45+,Male,Government Job,2L+,Tier1,10-20,Low,2,3,5,No,Clueless Beginner,No
+23-27,Female,Freelancer,2L+,Tier3,10-20,High,4,2,5,Yes,Impulse Spender,Maybe
+23-27,Female,Freelancer,<25k,Tier3,0-10,High,3,1,4,Yes,Impulse Spender,Yes
+28-35,Female,Government Job,50k-1L,Tier2,0-10,High,3,3,5,Yes,Impulse Spender,Yes
+18-22,Female,Student,1L-2L,Tier3,10-20,Medium,4,3,4,Yes,Anxious Earner,Yes
+28-35,Female,Private Job,2L+,Tier3,20-40,Low,1,4,2,No,Disciplined Planner,Maybe
+23-27,Male,Business,<25k,Tier2,0-10,High,4,3,4,Yes,Impulse Spender,Yes
+36-45,Male,Government Job,<25k,Tier2,10-20,Medium,5,2,2,No,Anxious Earner,Yes
+28-35,Female,Government Job,<25k,Tier3,0-10,Low,2,2,4,Yes,Clueless Beginner,No
+28-35,Male,Government Job,1L-2L,Tier2,0-10,High,5,3,4,Yes,Impulse Spender,Yes
+36-45,Male,Student,<25k,Tier3,0-10,High,3,3,6,Yes,Impulse Spender,Maybe
+45+,Male,Student,1L-2L,Tier3,10-20,Medium,5,2,3,No,Anxious Earner,Yes
+28-35,Female,Business,25k-50k,Tier1,0-10,Medium,3,3,1,Yes,Clueless Beginner,No
+36-45,Female,Student,1L-2L,Tier1,10-20,Medium,4,2,3,No,Anxious Earner,Yes
+28-35,Female,Private Job,2L+,Tier1,0-10,High,4,1,6,Yes,Impulse Spender,Yes
+28-35,Male,Private Job,1L-2L,Tier2,20-40,Low,2,5,2,No,Disciplined Planner,Maybe
+23-27,Female,Student,2L+,Tier3,10-20,Medium,5,3,3,Yes,Anxious Earner,Yes
+23-27,Male,Private Job,1L-2L,Tier1,10-20,Medium,5,3,2,Yes,Anxious Earner,Maybe
+18-22,Female,Student,50k-1L,Tier3,20-40,Low,2,4,1,No,Disciplined Planner,No
+18-22,Female,Private Job,1L-2L,Tier1,40+,Low,2,5,1,No,Disciplined Planner,No
+18-22,Male,Private Job,2L+,Tier2,10-20,High,5,3,7,Yes,Impulse Spender,Yes
+28-35,Female,Private Job,25k-50k,Tier2,20-40,Low,3,3,2,Yes,Clueless Beginner,No
+23-27,Male,Business,1L-2L,Tier1,20-40,Medium,4,3,2,Yes,Anxious Earner,Yes
+36-45,Female,Government Job,<25k,Tier2,10-20,High,3,3,5,Yes,Impulse Spender,Yes
+36-45,Male,Business,50k-1L,Tier2,10-20,High,3,3,3,Yes,Impulse Spender,Yes
+23-27,Male,Private Job,<25k,Tier1,20-40,Medium,3,2,3,Yes,Clueless Beginner,Maybe
+45+,Male,Freelancer,2L+,Tier1,10-20,Low,2,2,1,Yes,Clueless Beginner,Yes
+28-35,Male,Private Job,1L-2L,Tier1,10-20,High,5,1,3,Yes,Impulse Spender,Maybe
+45+,Male,Freelancer,25k-50k,Tier3,10-20,Low,3,3,3,No,Clueless Beginner,Maybe
+45+,Female,Student,50k-1L,Tier1,10-20,Medium,5,2,2,No,Anxious Earner,Yes
+23-27,Male,Freelancer,25k-50k,Tier3,10-20,High,3,3,5,Yes,Impulse Spender,Maybe
+23-27,Male,Business,50k-1L,Tier2,0-10,High,5,1,4,Yes,Impulse Spender,Yes
+28-35,Female,Private Job,25k-50k,Tier3,10-20,Medium,5,3,4,No,Anxious Earner,Yes
+23-27,Female,Freelancer,1L-2L,Tier1,0-10,High,4,3,4,Yes,Impulse Spender,Yes
+18-22,Female,Government Job,50k-1L,Tier1,10-20,Medium,3,2,4,No,Clueless Beginner,No
+36-45,Female,Private Job,2L+,Tier1,20-40,Medium,5,2,1,No,Anxious Earner,Yes
+18-22,Male,Business,<25k,Tier1,10-20,Medium,5,3,1,No,Anxious Earner,Maybe
+23-27,Male,Business,25k-50k,Tier1,10-20,High,4,1,3,Yes,Impulse Spender,Yes
+45+,Male,Private Job,<25k,Tier1,10-20,High,3,3,6,Yes,Impulse Spender,Maybe
+28-35,Female,Student,50k-1L,Tier1,20-40,Low,1,4,2,No,Disciplined Planner,No
+23-27,Female,Freelancer,50k-1L,Tier1,10-20,Medium,5,2,2,Yes,Anxious Earner,Yes
+18-22,Female,Government Job,1L-2L,Tier3,40+,Low,2,5,0,No,Disciplined Planner,Maybe
+36-45,Female,Business,50k-1L,Tier2,10-20,Medium,5,3,4,No,Anxious Earner,Yes
+36-45,Female,Freelancer,1L-2L,Tier3,40+,Low,2,5,2,No,Disciplined Planner,No
+36-45,Male,Government Job,25k-50k,Tier1,10-20,High,4,2,3,Yes,Impulse Spender,Maybe
+45+,Female,Private Job,1L-2L,Tier2,10-20,Medium,5,3,2,Yes,Anxious Earner,Yes
+18-22,Female,Freelancer,50k-1L,Tier2,20-40,Medium,4,2,4,No,Anxious Earner,Maybe
+28-35,Female,Freelancer,2L+,Tier1,10-20,Medium,4,3,5,Yes,Clueless Beginner,Maybe
+28-35,Female,Freelancer,2L+,Tier3,20-40,Low,1,4,0,No,Disciplined Planner,No
+23-27,Male,Business,25k-50k,Tier1,10-20,Medium,5,2,2,Yes,Anxious Earner,Maybe
+23-27,Female,Business,25k-50k,Tier3,10-20,Medium,4,3,2,Yes,Clueless Beginner,No
+28-35,Female,Government Job,1L-2L,Tier1,0-10,High,4,1,4,Yes,Impulse Spender,Yes
+36-45,Female,Business,2L+,Tier3,40+,Low,2,5,0,No,Disciplined Planner,Maybe
+36-45,Male,Private Job,50k-1L,Tier2,40+,Low,2,4,0,No,Disciplined Planner,No
+23-27,Male,Business,25k-50k,Tier2,20-40,Medium,4,2,1,Yes,Anxious Earner,Maybe
+45+,Female,Freelancer,25k-50k,Tier2,10-20,Low,4,3,3,No,Clueless Beginner,Yes
+45+,Male,Student,1L-2L,Tier3,20-40,Medium,5,3,4,No,Anxious Earner,Yes
+18-22,Female,Private Job,25k-50k,Tier2,0-10,High,5,2,3,Yes,Impulse Spender,Yes
+45+,Male,Student,25k-50k,Tier1,10-20,Low,2,2,2,No,Clueless Beginner,Maybe
+23-27,Female,Business,50k-1L,Tier2,20-40,Low,2,4,2,No,Disciplined Planner,Maybe
+18-22,Male,Business,50k-1L,Tier1,40+,Low,1,5,2,No,Disciplined Planner,No
+18-22,Female,Private Job,<25k,Tier1,0-10,High,3,1,4,Yes,Impulse Spender,Yes
+45+,Male,Private Job,25k-50k,Tier3,0-10,High,4,3,6,Yes,Impulse Spender,Maybe
+36-45,Female,Business,2L+,Tier3,10-20,Medium,5,2,4,No,Anxious Earner,Maybe
+45+,Male,Business,2L+,Tier3,20-40,Medium,4,3,2,Yes,Anxious Earner,Yes
+36-45,Female,Government Job,1L-2L,Tier3,0-10,Medium,2,3,3,No,Clueless Beginner,Yes
+45+,Male,Business,<25k,Tier1,10-20,High,3,3,5,Yes,Impulse Spender,Yes
+36-45,Female,Business,<25k,Tier2,20-40,Low,1,5,0,No,Disciplined Planner,No
+36-45,Female,Freelancer,25k-50k,Tier3,20-40,Medium,4,2,2,Yes,Anxious Earner,Maybe
+23-27,Female,Freelancer,50k-1L,Tier1,20-40,Medium,5,2,4,Yes,Anxious Earner,Yes
+45+,Male,Government Job,50k-1L,Tier2,20-40,Low,2,4,1,No,Disciplined Planner,No
+36-45,Female,Freelancer,50k-1L,Tier1,20-40,Medium,5,2,3,No,Anxious Earner,Yes
+18-22,Female,Freelancer,1L-2L,Tier1,10-20,Medium,4,3,2,No,Anxious Earner,Yes
+23-27,Male,Private Job,50k-1L,Tier1,0-10,High,5,2,4,Yes,Impulse Spender,Maybe
+36-45,Male,Government Job,1L-2L,Tier1,0-10,High,4,1,5,Yes,Impulse Spender,Yes
+18-22,Female,Private Job,2L+,Tier1,20-40,Low,3,3,4,Yes,Clueless Beginner,Yes
+18-22,Female,Freelancer,1L-2L,Tier1,0-10,High,5,3,4,Yes,Impulse Spender,Maybe
+36-45,Female,Business,50k-1L,Tier1,20-40,Low,1,4,1,No,Disciplined Planner,Maybe
+36-45,Female,Freelancer,2L+,Tier3,0-10,High,3,1,6,Yes,Impulse Spender,Yes
+23-27,Female,Private Job,2L+,Tier1,20-40,Low,3,3,2,No,Clueless Beginner,Maybe
+45+,Female,Student,50k-1L,Tier1,20-40,Low,1,4,0,No,Disciplined Planner,No
+36-45,Male,Government Job,50k-1L,Tier3,10-20,High,3,1,3,Yes,Impulse Spender,Yes
+36-45,Female,Freelancer,50k-1L,Tier2,40+,Low,1,5,2,No,Disciplined Planner,Maybe
+36-45,Female,Student,2L+,Tier1,10-20,Low,3,2,5,Yes,Clueless Beginner,Maybe
+28-35,Female,Business,<25k,Tier3,20-40,Low,4,2,5,Yes,Clueless Beginner,Maybe
+23-27,Male,Government Job,2L+,Tier1,0-10,High,3,1,7,Yes,Impulse Spender,Maybe
+23-27,Female,Government Job,<25k,Tier1,20-40,Low,3,2,4,Yes,Clueless Beginner,Yes
+45+,Female,Government Job,<25k,Tier3,20-40,Medium,2,3,1,Yes,Clueless Beginner,Maybe
+45+,Male,Freelancer,2L+,Tier3,10-20,Medium,2,2,4,No,Clueless Beginner,Maybe
+28-35,Male,Student,50k-1L,Tier1,20-40,Low,1,5,0,No,Disciplined Planner,No
+45+,Female,Freelancer,25k-50k,Tier1,40+,Low,2,4,2,No,Disciplined Planner,No
+36-45,Female,Private Job,25k-50k,Tier2,40+,Low,1,4,0,No,Disciplined Planner,No
+23-27,Male,Freelancer,1L-2L,Tier2,10-20,Low,4,2,3,Yes,Clueless Beginner,Maybe
+28-35,Female,Business,1L-2L,Tier2,10-20,Medium,4,3,1,No,Clueless Beginner,Maybe
+36-45,Male,Freelancer,50k-1L,Tier3,10-20,Medium,4,2,4,No,Anxious Earner,Yes
+36-45,Female,Private Job,25k-50k,Tier2,0-10,High,4,1,6,Yes,Impulse Spender,Yes
+28-35,Female,Government Job,25k-50k,Tier3,0-10,High,4,1,4,Yes,Impulse Spender,Yes
+23-27,Male,Private Job,2L+,Tier3,20-40,Medium,4,2,1,No,Anxious Earner,Yes
+45+,Female,Private Job,<25k,Tier2,0-10,High,5,1,4,Yes,Impulse Spender,Yes
+45+,Female,Freelancer,50k-1L,Tier3,10-20,Medium,4,3,4,No,Anxious Earner,Yes
+18-22,Female,Business,2L+,Tier2,0-10,High,3,1,5,Yes,Impulse Spender,Maybe
+45+,Female,Private Job,50k-1L,Tier3,10-20,Medium,4,2,3,Yes,Clueless Beginner,No
+45+,Female,Business,<25k,Tier1,0-10,Low,2,3,2,Yes,Clueless Beginner,Maybe
+45+,Male,Government Job,1L-2L,Tier1,20-40,Medium,4,3,2,No,Anxious Earner,Maybe
+28-35,Male,Business,2L+,Tier2,10-20,Medium,5,2,2,No,Anxious Earner,Yes
+18-22,Male,Government Job,1L-2L,Tier2,20-40,Low,2,5,1,No,Disciplined Planner,Maybe
+36-45,Male,Business,1L-2L,Tier1,20-40,Low,2,4,0,No,Disciplined Planner,No
+45+,Male,Government Job,50k-1L,Tier3,20-40,Low,1,5,1,No,Disciplined Planner,No
+28-35,Female,Freelancer,2L+,Tier2,0-10,High,5,1,6,Yes,Impulse Spender,Maybe
+45+,Male,Private Job,50k-1L,Tier1,10-20,Medium,4,3,5,Yes,Clueless Beginner,Maybe
+23-27,Male,Private Job,50k-1L,Tier3,0-10,Medium,2,3,5,No,Clueless Beginner,Maybe
+28-35,Female,Business,<25k,Tier3,10-20,Medium,4,2,1,Yes,Clueless Beginner,Maybe
+23-27,Male,Freelancer,1L-2L,Tier3,20-40,Medium,4,2,3,Yes,Anxious Earner,Yes
+28-35,Female,Freelancer,50k-1L,Tier3,20-40,Low,2,5,0,No,Disciplined Planner,No
+23-27,Female,Freelancer,2L+,Tier2,10-20,High,4,2,7,Yes,Impulse Spender,Yes
+18-22,Male,Private Job,25k-50k,Tier1,0-10,Low,2,3,4,No,Clueless Beginner,Maybe
+28-35,Female,Student,50k-1L,Tier1,10-20,High,5,1,5,Yes,Impulse Spender,Yes
+23-27,Female,Government Job,1L-2L,Tier2,40+,Low,2,4,0,No,Disciplined Planner,Maybe
+28-35,Female,Business,1L-2L,Tier2,20-40,Medium,4,3,1,Yes,Anxious Earner,Maybe
+36-45,Female,Business,50k-1L,Tier2,40+,Low,1,5,0,No,Disciplined Planner,No
+45+,Male,Student,<25k,Tier1,0-10,High,3,2,7,Yes,Impulse Spender,Maybe
+36-45,Female,Business,2L+,Tier1,40+,Low,1,4,1,No,Disciplined Planner,No
+45+,Male,Student,1L-2L,Tier3,20-40,Low,2,4,2,No,Disciplined Planner,Maybe
+45+,Female,Private Job,1L-2L,Tier2,20-40,Medium,5,2,4,Yes,Anxious Earner,Maybe
+18-22,Male,Government Job,2L+,Tier1,0-10,High,4,1,5,Yes,Impulse Spender,Maybe
+36-45,Male,Private Job,<25k,Tier1,0-10,High,4,3,6,Yes,Impulse Spender,Yes
+28-35,Male,Government Job,<25k,Tier2,0-10,High,3,3,4,Yes,Impulse Spender,Yes
+28-35,Male,Private Job,50k-1L,Tier3,10-20,Medium,5,3,3,Yes,Anxious Earner,Yes
+18-22,Female,Student,25k-50k,Tier1,0-10,Low,4,3,4,No,Clueless Beginner,Maybe
+36-45,Male,Student,1L-2L,Tier3,0-10,Low,2,3,2,Yes,Clueless Beginner,Yes
+28-35,Male,Freelancer,2L+,Tier1,0-10,High,3,2,4,Yes,Impulse Spender,Yes
+23-27,Male,Freelancer,<25k,Tier3,10-20,Medium,5,2,1,No,Anxious Earner,Yes
+18-22,Male,Private Job,50k-1L,Tier2,0-10,High,4,3,4,Yes,Impulse Spender,Yes
+28-35,Male,Government Job,2L+,Tier3,20-40,Low,2,4,2,No,Disciplined Planner,No
+45+,Male,Private Job,25k-50k,Tier2,10-20,High,3,1,4,Yes,Impulse Spender,Maybe
+36-45,Female,Student,<25k,Tier2,0-10,High,4,2,3,Yes,Impulse Spender,Yes
+45+,Male,Business,50k-1L,Tier2,20-40,Low,1,5,2,No,Disciplined Planner,Maybe
+23-27,Female,Business,2L+,Tier2,10-20,Medium,5,3,1,Yes,Anxious Earner,Yes
+18-22,Female,Freelancer,1L-2L,Tier1,10-20,High,3,2,7,Yes,Impulse Spender,Maybe
+18-22,Female,Government Job,25k-50k,Tier2,0-10,Low,3,2,5,No,Clueless Beginner,Maybe
+28-35,Female,Freelancer,1L-2L,Tier1,20-40,Medium,4,2,3,Yes,Anxious Earner,Yes
+36-45,Female,Freelancer,25k-50k,Tier3,0-10,High,3,2,7,Yes,Impulse Spender,Yes
+28-35,Male,Student,1L-2L,Tier2,20-40,Low,2,5,2,No,Disciplined Planner,No
+18-22,Female,Business,50k-1L,Tier2,0-10,High,3,2,6,Yes,Impulse Spender,Yes
+23-27,Female,Private Job,1L-2L,Tier1,20-40,Low,2,5,0,No,Disciplined Planner,No
+45+,Female,Private Job,<25k,Tier1,0-10,High,3,3,7,Yes,Impulse Spender,Yes
+28-35,Male,Government Job,50k-1L,Tier2,0-10,High,4,2,7,Yes,Impulse Spender,Yes
+28-35,Male,Government Job,50k-1L,Tier1,40+,Low,2,5,0,No,Disciplined Planner,No
+18-22,Female,Business,2L+,Tier2,0-10,High,5,3,3,Yes,Impulse Spender,Yes
+23-27,Female,Business,<25k,Tier3,0-10,High,3,1,4,Yes,Impulse Spender,Maybe
+23-27,Female,Private Job,<25k,Tier3,10-20,Low,4,3,5,No,Clueless Beginner,No
+23-27,Male,Freelancer,1L-2L,Tier3,20-40,Medium,5,2,4,No,Anxious Earner,Maybe
+23-27,Male,Government Job,50k-1L,Tier1,10-20,Medium,4,3,3,No,Anxious Earner,Yes
+23-27,Female,Government Job,50k-1L,Tier2,20-40,Medium,4,2,2,Yes,Anxious Earner,Yes
+28-35,Male,Student,1L-2L,Tier2,0-10,Low,4,3,5,No,Clueless Beginner,Maybe
+45+,Male,Government Job,1L-2L,Tier2,20-40,Medium,5,2,3,No,Anxious Earner,Yes
+23-27,Male,Government Job,25k-50k,Tier2,20-40,Medium,4,3,4,Yes,Anxious Earner,Maybe
+23-27,Male,Government Job,<25k,Tier2,0-10,Low,4,3,2,No,Clueless Beginner,Maybe
+18-22,Male,Business,2L+,Tier3,20-40,Low,2,5,0,No,Disciplined Planner,Maybe
+23-27,Female,Government Job,1L-2L,Tier3,20-40,Low,2,4,1,No,Disciplined Planner,No
+45+,Male,Government Job,25k-50k,Tier1,20-40,Low,4,3,5,Yes,Clueless Beginner,No
+18-22,Female,Student,50k-1L,Tier3,0-10,High,3,1,4,Yes,Impulse Spender,Yes
+45+,Female,Business,1L-2L,Tier2,10-20,Medium,4,3,2,No,Anxious Earner,Yes
+18-22,Male,Business,50k-1L,Tier1,0-10,Low,4,2,4,No,Clueless Beginner,Maybe
+45+,Male,Government Job,2L+,Tier1,20-40,Low,2,5,0,No,Disciplined Planner,No
+36-45,Female,Private Job,2L+,Tier1,20-40,Medium,5,3,4,No,Anxious Earner,Yes
+18-22,Female,Private Job,25k-50k,Tier3,0-10,Medium,4,3,2,Yes,Clueless Beginner,Maybe
+18-22,Female,Private Job,50k-1L,Tier1,20-40,Low,1,5,2,No,Disciplined Planner,No
+23-27,Male,Business,<25k,Tier2,0-10,High,3,1,3,Yes,Impulse Spender,Yes
+45+,Female,Government Job,1L-2L,Tier1,10-20,Medium,4,3,2,Yes,Anxious Earner,Maybe
+18-22,Female,Business,1L-2L,Tier2,10-20,Medium,4,3,1,No,Anxious Earner,Yes
+23-27,Female,Business,50k-1L,Tier3,10-20,High,3,1,3,Yes,Impulse Spender,Yes
+23-27,Female,Freelancer,50k-1L,Tier3,20-40,Medium,5,3,1,No,Anxious Earner,Yes
+36-45,Male,Private Job,1L-2L,Tier1,10-20,Medium,4,3,2,Yes,Anxious Earner,Yes
+45+,Female,Business,1L-2L,Tier2,40+,Low,1,5,2,No,Disciplined Planner,Maybe
+45+,Female,Student,1L-2L,Tier2,10-20,Medium,5,3,1,Yes,Anxious Earner,Maybe
+36-45,Female,Private Job,1L-2L,Tier1,20-40,Medium,5,3,4,No,Anxious Earner,Maybe
+45+,Female,Government Job,50k-1L,Tier3,10-20,High,5,2,5,Yes,Impulse Spender,Yes
+45+,Male,Business,50k-1L,Tier2,0-10,High,4,3,6,Yes,Impulse Spender,Yes
+28-35,Female,Government Job,1L-2L,Tier3,10-20,Low,2,2,5,No,Clueless Beginner,Maybe
+23-27,Male,Student,50k-1L,Tier3,20-40,Medium,4,2,3,No,Anxious Earner,Yes
+18-22,Male,Private Job,2L+,Tier3,40+,Low,1,5,1,No,Disciplined Planner,Maybe
+36-45,Female,Student,50k-1L,Tier1,20-40,Low,2,3,2,Yes,Clueless Beginner,Maybe
+18-22,Male,Private Job,50k-1L,Tier2,10-20,High,3,2,4,Yes,Impulse Spender,Maybe
+36-45,Female,Freelancer,2L+,Tier2,20-40,Medium,4,3,2,Yes,Anxious Earner,Yes
+23-27,Female,Government Job,25k-50k,Tier2,20-40,Low,2,5,0,No,Disciplined Planner,Maybe
+45+,Female,Government Job,50k-1L,Tier2,40+,Low,2,5,2,No,Disciplined Planner,No
+23-27,Female,Business,50k-1L,Tier1,10-20,Medium,4,2,1,No,Anxious Earner,Yes
+23-27,Male,Business,50k-1L,Tier2,10-20,Medium,4,3,3,No,Anxious Earner,Yes
+36-45,Female,Private Job,1L-2L,Tier1,0-10,High,5,3,4,Yes,Impulse Spender,Maybe
+36-45,Male,Government Job,2L+,Tier3,0-10,High,4,2,5,Yes,Impulse Spender,Maybe
+23-27,Male,Business,<25k,Tier2,20-40,Low,1,4,2,No,Disciplined Planner,No
+23-27,Male,Freelancer,<25k,Tier3,20-40,Medium,4,2,2,Yes,Anxious Earner,Maybe
+28-35,Male,Student,2L+,Tier2,10-20,Medium,5,3,3,Yes,Anxious Earner,Yes
+23-27,Male,Private Job,50k-1L,Tier1,40+,Low,1,5,0,No,Disciplined Planner,Maybe
+36-45,Male,Business,50k-1L,Tier3,20-40,Low,2,4,1,No,Disciplined Planner,No
+18-22,Female,Private Job,50k-1L,Tier1,10-20,Low,4,2,4,No,Clueless Beginner,No
+23-27,Female,Government Job,1L-2L,Tier3,20-40,Medium,5,3,2,Yes,Anxious Earner,Yes
+36-45,Male,Student,1L-2L,Tier1,20-40,Medium,5,2,1,Yes,Anxious Earner,Maybe
+45+,Female,Business,<25k,Tier1,40+,Low,1,4,0,No,Disciplined Planner,No
+23-27,Male,Student,50k-1L,Tier1,10-20,Medium,4,2,1,Yes,Anxious Earner,Maybe
+45+,Female,Student,1L-2L,Tier2,10-20,Medium,5,2,1,No,Anxious Earner,Maybe
+36-45,Female,Business,<25k,Tier3,10-20,Low,4,2,4,Yes,Clueless Beginner,Maybe
+23-27,Female,Private Job,50k-1L,Tier1,40+,Low,1,4,0,No,Disciplined Planner,No
+45+,Male,Business,1L-2L,Tier2,10-20,High,5,3,3,Yes,Impulse Spender,Maybe
+18-22,Male,Government Job,<25k,Tier1,40+,Low,1,4,1,No,Disciplined Planner,Maybe
+36-45,Male,Student,50k-1L,Tier3,20-40,Low,2,5,2,No,Disciplined Planner,Maybe
+23-27,Female,Student,<25k,Tier3,0-10,High,4,2,5,Yes,Impulse Spender,Yes
+23-27,Male,Student,1L-2L,Tier3,10-20,Medium,5,2,4,Yes,Anxious Earner,Yes
+45+,Male,Student,1L-2L,Tier2,0-10,High,5,1,3,Yes,Impulse Spender,Yes
+18-22,Male,Private Job,25k-50k,Tier3,20-40,Medium,4,3,1,No,Clueless Beginner,Yes
+18-22,Female,Private Job,1L-2L,Tier2,10-20,Medium,4,3,1,No,Anxious Earner,Maybe
+18-22,Female,Government Job,50k-1L,Tier1,20-40,Low,2,5,2,No,Disciplined Planner,Maybe
+45+,Female,Private Job,<25k,Tier3,0-10,High,4,2,4,Yes,Impulse Spender,Maybe
+18-22,Male,Government Job,<25k,Tier3,10-20,Medium,5,3,4,No,Anxious Earner,Maybe
+36-45,Female,Private Job,1L-2L,Tier1,0-10,High,4,3,3,Yes,Impulse Spender,Maybe
+23-27,Male,Government Job,1L-2L,Tier1,40+,Low,1,4,1,No,Disciplined Planner,Maybe
+28-35,Female,Business,50k-1L,Tier3,40+,Low,2,5,1,No,Disciplined Planner,No
+18-22,Male,Freelancer,25k-50k,Tier1,20-40,Medium,4,2,1,No,Clueless Beginner,Maybe
+18-22,Male,Private Job,2L+,Tier1,10-20,Low,2,2,2,No,Clueless Beginner,Maybe
+36-45,Female,Freelancer,2L+,Tier1,10-20,High,4,1,3,Yes,Impulse Spender,Maybe
+45+,Female,Business,1L-2L,Tier3,40+,Low,1,5,2,No,Disciplined Planner,Maybe
+45+,Female,Business,2L+,Tier1,10-20,Medium,4,2,2,No,Anxious Earner,Maybe
+28-35,Female,Business,25k-50k,Tier2,20-40,Low,2,4,0,No,Disciplined Planner,No
+36-45,Female,Student,2L+,Tier1,20-40,Low,1,4,0,No,Disciplined Planner,Maybe
+23-27,Female,Freelancer,50k-1L,Tier3,40+,Low,2,4,2,No,Disciplined Planner,Maybe
+28-35,Male,Business,2L+,Tier1,40+,Low,1,4,1,No,Disciplined Planner,No
+36-45,Female,Freelancer,2L+,Tier1,0-10,High,5,1,4,Yes,Impulse Spender,Yes
+36-45,Male,Business,1L-2L,Tier2,0-10,High,5,1,5,Yes,Impulse Spender,Maybe
+36-45,Female,Private Job,50k-1L,Tier2,20-40,Low,1,4,1,No,Disciplined Planner,No
+28-35,Male,Government Job,1L-2L,Tier3,10-20,Medium,4,3,4,No,Anxious Earner,Maybe
+18-22,Male,Student,1L-2L,Tier3,20-40,Low,2,3,2,No,Clueless Beginner,Maybe
+36-45,Male,Government Job,1L-2L,Tier2,10-20,Medium,4,3,2,No,Anxious Earner,Maybe
+23-27,Female,Government Job,50k-1L,Tier2,20-40,Low,2,4,1,No,Disciplined Planner,No
+28-35,Female,Private Job,50k-1L,Tier2,20-40,Low,2,3,1,No,Clueless Beginner,Maybe
+45+,Male,Private Job,1L-2L,Tier2,20-40,Medium,4,3,3,No,Anxious Earner,Yes
+36-45,Female,Private Job,1L-2L,Tier2,20-40,Medium,4,2,2,No,Anxious Earner,Yes
+36-45,Female,Government Job,25k-50k,Tier2,10-20,High,3,2,3,Yes,Impulse Spender,Maybe
+45+,Male,Business,2L+,Tier3,10-20,Medium,4,3,2,Yes,Anxious Earner,Maybe
+28-35,Female,Freelancer,2L+,Tier3,0-10,Medium,3,3,2,No,Clueless Beginner,Maybe
+28-35,Male,Government Job,2L+,Tier3,0-10,Low,3,3,2,No,Clueless Beginner,Yes
+23-27,Male,Private Job,1L-2L,Tier2,0-10,High,4,2,4,Yes,Impulse Spender,Maybe
+23-27,Female,Private Job,1L-2L,Tier1,20-40,Medium,5,2,1,No,Anxious Earner,Yes
+18-22,Female,Business,1L-2L,Tier3,0-10,Medium,2,2,2,No,Clueless Beginner,Maybe
+28-35,Female,Business,50k-1L,Tier1,0-10,High,5,2,7,Yes,Impulse Spender,Yes
+45+,Male,Student,1L-2L,Tier2,20-40,Low,2,4,0,No,Disciplined Planner,No
+45+,Female,Business,2L+,Tier1,0-10,High,5,2,3,Yes,Impulse Spender,Maybe
+28-35,Male,Business,2L+,Tier2,40+,Low,2,4,2,No,Disciplined Planner,Maybe
+23-27,Female,Student,25k-50k,Tier3,20-40,Low,1,4,0,No,Disciplined Planner,No
+18-22,Female,Business,<25k,Tier1,20-40,Medium,3,2,2,Yes,Clueless Beginner,Yes
+36-45,Female,Business,50k-1L,Tier3,20-40,Low,1,5,1,No,Disciplined Planner,No
+28-35,Female,Private Job,50k-1L,Tier1,40+,Low,2,4,1,No,Disciplined Planner,No
+36-45,Female,Business,1L-2L,Tier2,40+,Low,2,5,0,No,Disciplined Planner,No
+36-45,Male,Business,2L+,Tier1,20-40,Low,4,2,5,Yes,Clueless Beginner,Maybe
+28-35,Female,Private Job,2L+,Tier3,0-10,High,5,1,3,Yes,Impulse Spender,Yes
+28-35,Female,Business,25k-50k,Tier2,10-20,Medium,5,3,1,No,Anxious Earner,Yes
+23-27,Male,Government Job,1L-2L,Tier1,0-10,High,5,2,4,Yes,Impulse Spender,Maybe
+23-27,Female,Freelancer,2L+,Tier1,0-10,High,4,1,7,Yes,Impulse Spender,Yes
+45+,Female,Government Job,50k-1L,Tier3,20-40,Low,4,3,4,Yes,Clueless Beginner,Yes
+23-27,Female,Student,25k-50k,Tier2,20-40,Low,2,4,0,No,Disciplined Planner,No
+18-22,Male,Business,<25k,Tier3,10-20,Low,2,2,1,No,Clueless Beginner,Yes
+18-22,Male,Private Job,1L-2L,Tier2,10-20,Medium,4,2,2,No,Anxious Earner,Yes
+28-35,Male,Business,2L+,Tier3,10-20,Medium,4,2,2,No,Clueless Beginner,Maybe
+36-45,Male,Student,50k-1L,Tier1,20-40,Low,1,5,1,No,Disciplined Planner,No
+36-45,Male,Student,25k-50k,Tier3,20-40,Low,2,2,5,No,Clueless Beginner,No
+18-22,Female,Private Job,1L-2L,Tier2,40+,Low,1,4,0,No,Disciplined Planner,No
+28-35,Male,Freelancer,<25k,Tier3,0-10,High,4,3,3,Yes,Impulse Spender,Yes
+45+,Female,Government Job,1L-2L,Tier3,10-20,Medium,5,3,4,Yes,Anxious Earner,Yes
+36-45,Female,Government Job,1L-2L,Tier1,0-10,High,5,1,7,Yes,Impulse Spender,Yes
+45+,Female,Private Job,1L-2L,Tier2,40+,Low,2,4,2,No,Disciplined Planner,No
+36-45,Male,Private Job,2L+,Tier2,10-20,High,3,2,7,Yes,Impulse Spender,Yes
+18-22,Male,Business,50k-1L,Tier2,10-20,High,4,1,5,Yes,Impulse Spender,Yes
+36-45,Female,Government Job,<25k,Tier1,10-20,High,5,1,5,Yes,Impulse Spender,Yes
+36-45,Male,Private Job,1L-2L,Tier3,10-20,Low,3,3,1,Yes,Clueless Beginner,Yes
+36-45,Female,Student,50k-1L,Tier2,10-20,Medium,5,2,4,No,Anxious Earner,Yes
+36-45,Male,Student,50k-1L,Tier2,20-40,Low,1,4,0,No,Disciplined Planner,No
+45+,Female,Business,<25k,Tier3,0-10,High,4,2,6,Yes,Impulse Spender,Yes
+28-35,Female,Student,1L-2L,Tier3,20-40,Low,1,4,0,No,Disciplined Planner,No
+45+,Male,Government Job,<25k,Tier3,20-40,Low,2,4,2,No,Disciplined Planner,No
+23-27,Female,Government Job,<25k,Tier1,10-20,High,5,3,6,Yes,Impulse Spender,Yes
+23-27,Male,Government Job,1L-2L,Tier1,20-40,Low,1,4,1,No,Disciplined Planner,Maybe
+28-35,Female,Student,1L-2L,Tier2,0-10,High,3,1,6,Yes,Impulse Spender,Maybe
+36-45,Female,Business,1L-2L,Tier3,0-10,Medium,2,2,3,No,Clueless Beginner,Maybe
+18-22,Male,Freelancer,<25k,Tier1,0-10,Low,4,3,5,Yes,Clueless Beginner,Maybe
+18-22,Female,Private Job,1L-2L,Tier1,10-20,Medium,5,3,1,No,Anxious Earner,Yes
+45+,Female,Government Job,25k-50k,Tier2,0-10,High,5,3,3,Yes,Impulse Spender,Yes
+45+,Female,Business,1L-2L,Tier1,0-10,High,3,1,4,Yes,Impulse Spender,Maybe
+36-45,Male,Business,1L-2L,Tier2,10-20,Medium,5,2,3,No,Anxious Earner,Yes
+36-45,Male,Freelancer,<25k,Tier1,0-10,High,4,3,7,Yes,Impulse Spender,Maybe
+18-22,Female,Freelancer,1L-2L,Tier1,10-20,High,4,3,4,Yes,Impulse Spender,Maybe
+45+,Male,Freelancer,50k-1L,Tier2,10-20,Medium,4,2,1,No,Anxious Earner,Maybe
+18-22,Male,Private Job,1L-2L,Tier1,20-40,Medium,4,3,4,No,Anxious Earner,Maybe
+18-22,Female,Student,50k-1L,Tier1,20-40,Medium,4,3,2,No,Anxious Earner,Maybe
+23-27,Male,Student,<25k,Tier1,10-20,High,3,1,4,Yes,Impulse Spender,Maybe
+36-45,Female,Student,2L+,Tier3,0-10,High,5,1,6,Yes,Impulse Spender,Maybe
+28-35,Male,Freelancer,2L+,Tier1,10-20,Medium,3,3,4,Yes,Clueless Beginner,Yes
+28-35,Male,Government Job,1L-2L,Tier2,20-40,Low,1,4,2,No,Disciplined Planner,Maybe
+28-35,Female,Government Job,2L+,Tier2,20-40,Medium,5,3,4,No,Anxious Earner,Yes
+45+,Male,Government Job,1L-2L,Tier1,10-20,Low,4,2,2,Yes,Clueless Beginner,Maybe
+28-35,Male,Student,<25k,Tier2,0-10,High,5,3,6,Yes,Impulse Spender,Yes
+23-27,Male,Private Job,50k-1L,Tier3,20-40,Low,1,4,1,No,Disciplined Planner,No
+28-35,Male,Freelancer,2L+,Tier2,20-40,Medium,4,3,1,No,Anxious Earner,Maybe
+28-35,Male,Business,25k-50k,Tier1,20-40,Low,1,4,2,No,Disciplined Planner,No
+45+,Female,Freelancer,<25k,Tier1,0-10,High,3,2,4,Yes,Impulse Spender,Yes
+36-45,Female,Student,1L-2L,Tier3,0-10,High,5,2,4,Yes,Impulse Spender,Maybe
+36-45,Female,Government Job,50k-1L,Tier1,20-40,Low,4,3,1,No,Clueless Beginner,Maybe
+28-35,Female,Government Job,50k-1L,Tier2,10-20,Medium,5,2,2,No,Anxious Earner,Maybe
+28-35,Female,Student,50k-1L,Tier2,20-40,Low,1,5,0,No,Disciplined Planner,No
+23-27,Male,Private Job,25k-50k,Tier2,10-20,Medium,5,3,1,No,Anxious Earner,Yes
+18-22,Male,Student,25k-50k,Tier2,20-40,Low,2,4,0,No,Disciplined Planner,No
+18-22,Female,Student,1L-2L,Tier3,10-20,Medium,5,3,2,Yes,Anxious Earner,Yes
+23-27,Female,Government Job,1L-2L,Tier1,20-40,Low,2,5,0,No,Disciplined Planner,No
+36-45,Male,Student,<25k,Tier1,20-40,Medium,4,2,1,No,Anxious Earner,Maybe
+23-27,Male,Student,1L-2L,Tier3,0-10,High,3,2,4,Yes,Impulse Spender,Yes
+36-45,Male,Student,50k-1L,Tier1,20-40,Medium,3,2,2,Yes,Clueless Beginner,Maybe
+18-22,Male,Business,50k-1L,Tier3,20-40,Low,2,5,2,No,Disciplined Planner,Maybe
+18-22,Male,Government Job,<25k,Tier2,0-10,High,4,3,3,Yes,Impulse Spender,Maybe
+28-35,Male,Business,<25k,Tier2,20-40,Low,2,4,1,No,Disciplined Planner,No
+18-22,Male,Private Job,1L-2L,Tier2,20-40,Low,2,4,2,No,Disciplined Planner,Maybe
+45+,Male,Student,1L-2L,Tier1,10-20,Medium,4,3,2,No,Anxious Earner,Yes
+45+,Male,Student,50k-1L,Tier3,10-20,Medium,4,2,3,Yes,Anxious Earner,Maybe
+23-27,Male,Private Job,1L-2L,Tier2,10-20,Medium,5,3,3,Yes,Anxious Earner,Yes
+45+,Female,Freelancer,25k-50k,Tier1,20-40,Low,1,5,1,No,Disciplined Planner,Maybe
+18-22,Male,Freelancer,1L-2L,Tier3,10-20,Medium,4,3,3,No,Anxious Earner,Yes
+18-22,Male,Private Job,50k-1L,Tier3,10-20,Medium,4,2,4,No,Anxious Earner,Maybe
+18-22,Female,Private Job,2L+,Tier3,0-10,High,3,3,7,Yes,Impulse Spender,Yes
+28-35,Female,Private Job,25k-50k,Tier3,0-10,High,3,2,5,Yes,Impulse Spender,Yes
+45+,Male,Business,<25k,Tier1,0-10,Low,3,3,4,Yes,Clueless Beginner,Maybe
+28-35,Male,Business,50k-1L,Tier1,40+,Low,1,4,0,No,Disciplined Planner,Maybe
+28-35,Male,Business,50k-1L,Tier3,20-40,Medium,5,2,2,Yes,Anxious Earner,Maybe
+18-22,Male,Government Job,1L-2L,Tier2,0-10,Low,3,2,4,Yes,Clueless Beginner,No
+18-22,Male,Business,50k-1L,Tier2,20-40,Low,2,5,0,No,Disciplined Planner,No
+23-27,Male,Business,25k-50k,Tier3,20-40,Low,1,5,2,No,Disciplined Planner,No
+18-22,Female,Student,2L+,Tier1,20-40,Medium,4,3,3,No,Anxious Earner,Maybe
+36-45,Female,Business,<25k,Tier3,10-20,High,3,3,6,Yes,Impulse Spender,Yes
+18-22,Male,Private Job,25k-50k,Tier2,0-10,Medium,4,3,2,Yes,Clueless Beginner,No
+45+,Male,Private Job,25k-50k,Tier3,10-20,Low,3,3,1,No,Clueless Beginner,Yes
+23-27,Male,Private Job,2L+,Tier3,20-40,Medium,4,2,2,Yes,Anxious Earner,Yes
+23-27,Male,Business,<25k,Tier3,20-40,Medium,4,2,5,Yes,Clueless Beginner,Maybe
+45+,Male,Student,<25k,Tier1,10-20,Low,3,3,2,Yes,Clueless Beginner,Maybe
+36-45,Male,Freelancer,1L-2L,Tier2,10-20,High,5,2,4,Yes,Impulse Spender,Yes
+18-22,Male,Business,<25k,Tier1,0-10,Low,2,3,2,No,Clueless Beginner,Yes
+18-22,Male,Business,2L+,Tier3,20-40,Low,2,5,1,No,Disciplined Planner,No
+18-22,Female,Freelancer,1L-2L,Tier3,0-10,Low,4,3,1,No,Clueless Beginner,Maybe
+18-22,Male,Government Job,50k-1L,Tier1,20-40,Low,2,5,0,No,Disciplined Planner,No
+18-22,Male,Business,25k-50k,Tier3,10-20,High,3,3,7,Yes,Impulse Spender,Yes
+23-27,Male,Government Job,25k-50k,Tier2,0-10,High,3,3,4,Yes,Impulse Spender,Maybe
+18-22,Male,Government Job,<25k,Tier1,10-20,Medium,4,3,4,Yes,Clueless Beginner,Maybe
+28-35,Male,Business,25k-50k,Tier1,40+,Low,1,4,1,No,Disciplined Planner,Maybe
+18-22,Female,Private Job,50k-1L,Tier1,0-10,Low,3,3,3,Yes,Clueless Beginner,Yes
+23-27,Male,Business,50k-1L,Tier3,0-10,High,3,1,3,Yes,Impulse Spender,Yes
+45+,Female,Student,1L-2L,Tier3,0-10,High,4,2,7,Yes,Impulse Spender,Maybe
+28-35,Male,Student,1L-2L,Tier1,20-40,Low,1,5,2,No,Disciplined Planner,Maybe
+45+,Male,Student,<25k,Tier2,20-40,Medium,2,3,2,No,Clueless Beginner,Maybe
+45+,Male,Government Job,50k-1L,Tier2,40+,Low,1,4,0,No,Disciplined Planner,No
+28-35,Male,Freelancer,50k-1L,Tier3,0-10,High,5,2,5,Yes,Impulse Spender,Yes
+18-22,Male,Private Job,25k-50k,Tier1,40+,Low,1,4,0,No,Disciplined Planner,Maybe
+23-27,Female,Freelancer,50k-1L,Tier1,20-40,Medium,4,3,3,Yes,Anxious Earner,Yes
+36-45,Male,Freelancer,50k-1L,Tier2,0-10,High,3,1,7,Yes,Impulse Spender,Yes
+23-27,Female,Business,50k-1L,Tier3,0-10,High,4,1,7,Yes,Impulse Spender,Maybe
+28-35,Male,Business,25k-50k,Tier2,20-40,Low,1,4,2,No,Disciplined Planner,No
+36-45,Male,Student,25k-50k,Tier2,20-40,Medium,2,2,2,Yes,Clueless Beginner,Yes
+36-45,Male,Private Job,50k-1L,Tier3,20-40,Low,1,5,0,No,Disciplined Planner,No
+23-27,Male,Freelancer,1L-2L,Tier1,0-10,High,3,3,6,Yes,Impulse Spender,Yes
+18-22,Male,Private Job,50k-1L,Tier2,20-40,Low,2,5,0,No,Disciplined Planner,No
+18-22,Male,Student,50k-1L,Tier2,20-40,Low,1,4,2,No,Disciplined Planner,No
+18-22,Male,Business,50k-1L,Tier2,20-40,Medium,4,2,2,Yes,Anxious Earner,Yes
+36-45,Male,Freelancer,50k-1L,Tier3,10-20,Medium,2,2,5,Yes,Clueless Beginner,Maybe
+18-22,Female,Private Job,50k-1L,Tier3,10-20,High,5,2,3,Yes,Impulse Spender,Yes
+45+,Male,Private Job,1L-2L,Tier1,0-10,High,5,2,4,Yes,Impulse Spender,Yes
+18-22,Male,Student,1L-2L,Tier3,0-10,High,3,3,7,Yes,Impulse Spender,Yes
+45+,Male,Government Job,50k-1L,Tier3,20-40,Low,1,4,1,No,Disciplined Planner,No
+36-45,Male,Government Job,1L-2L,Tier1,0-10,Medium,2,3,4,No,Clueless Beginner,No
+45+,Male,Student,2L+,Tier3,10-20,High,3,2,3,Yes,Impulse Spender,Yes
+28-35,Male,Private Job,2L+,Tier3,10-20,Medium,5,3,2,Yes,Anxious Earner,Maybe
+23-27,Male,Freelancer,50k-1L,Tier3,0-10,High,4,3,7,Yes,Impulse Spender,Maybe
+23-27,Male,Private Job,1L-2L,Tier1,0-10,Medium,3,3,2,No,Clueless Beginner,Maybe
+28-35,Male,Student,<25k,Tier3,0-10,High,4,1,4,Yes,Impulse Spender,Yes
+18-22,Female,Private Job,25k-50k,Tier3,0-10,High,5,3,7,Yes,Impulse Spender,Maybe
+28-35,Female,Business,<25k,Tier2,0-10,High,5,3,6,Yes,Impulse Spender,Maybe
+45+,Female,Student,50k-1L,Tier3,10-20,Medium,4,2,3,Yes,Anxious Earner,Maybe
+18-22,Male,Business,2L+,Tier1,10-20,Medium,5,2,4,No,Anxious Earner,Maybe
+18-22,Male,Student,50k-1L,Tier1,10-20,Medium,4,3,2,Yes,Anxious Earner,Yes
+36-45,Male,Government Job,1L-2L,Tier1,20-40,Low,3,2,5,Yes,Clueless Beginner,Maybe
+36-45,Male,Business,<25k,Tier3,0-10,High,5,1,7,Yes,Impulse Spender,Maybe
+23-27,Female,Student,<25k,Tier1,0-10,Low,2,3,4,No,Clueless Beginner,Yes
+23-27,Female,Government Job,25k-50k,Tier3,40+,Low,2,4,1,No,Disciplined Planner,No
+36-45,Male,Government Job,1L-2L,Tier2,40+,Low,2,5,2,No,Disciplined Planner,No
+45+,Male,Business,<25k,Tier2,20-40,Low,2,4,2,No,Disciplined Planner,No
+28-35,Male,Private Job,2L+,Tier3,0-10,High,3,1,3,Yes,Impulse Spender,Maybe
+45+,Male,Government Job,50k-1L,Tier3,20-40,Low,2,5,0,No,Disciplined Planner,Maybe
+45+,Male,Student,50k-1L,Tier2,10-20,Medium,5,3,1,No,Anxious Earner,Yes
+36-45,Male,Student,1L-2L,Tier2,10-20,High,4,2,5,Yes,Impulse Spender,Yes
+18-22,Male,Freelancer,25k-50k,Tier1,20-40,Low,3,2,4,Yes,Clueless Beginner,Yes
+23-27,Female,Private Job,25k-50k,Tier1,0-10,High,5,2,7,Yes,Impulse Spender,Yes
+23-27,Male,Freelancer,1L-2L,Tier1,40+,Low,1,5,1,No,Disciplined Planner,No
+18-22,Male,Business,1L-2L,Tier2,20-40,Low,2,5,2,No,Disciplined Planner,Maybe
+23-27,Female,Private Job,50k-1L,Tier3,0-10,Medium,2,2,3,Yes,Clueless Beginner,No
+18-22,Male,Student,1L-2L,Tier1,0-10,High,3,3,6,Yes,Impulse Spender,Maybe
+36-45,Female,Freelancer,50k-1L,Tier2,20-40,Medium,5,2,2,Yes,Anxious Earner,Yes
+36-45,Female,Private Job,25k-50k,Tier3,0-10,Medium,3,2,1,No,Clueless Beginner,Yes
+23-27,Male,Private Job,2L+,Tier1,20-40,Low,2,4,1,No,Disciplined Planner,No
+28-35,Male,Private Job,2L+,Tier2,20-40,Low,2,4,1,No,Disciplined Planner,No
+28-35,Female,Private Job,1L-2L,Tier1,10-20,Medium,5,2,2,No,Anxious Earner,Maybe
+28-35,Female,Freelancer,2L+,Tier3,10-20,Medium,5,3,2,Yes,Anxious Earner,Maybe
+28-35,Female,Student,1L-2L,Tier2,0-10,High,5,1,6,Yes,Impulse Spender,Maybe
+23-27,Male,Business,25k-50k,Tier1,40+,Low,1,4,1,No,Disciplined Planner,No
+45+,Female,Government Job,<25k,Tier2,10-20,Medium,2,3,5,No,Clueless Beginner,Yes
+36-45,Male,Student,50k-1L,Tier1,0-10,High,4,1,4,Yes,Impulse Spender,Yes
+18-22,Male,Private Job,50k-1L,Tier2,10-20,High,5,3,3,Yes,Impulse Spender,Yes
+36-45,Female,Government Job,25k-50k,Tier3,40+,Low,2,5,2,No,Disciplined Planner,Maybe
+28-35,Female,Student,1L-2L,Tier3,40+,Low,2,4,1,No,Disciplined Planner,No
+28-35,Male,Government Job,1L-2L,Tier1,40+,Low,2,4,2,No,Disciplined Planner,Maybe
+18-22,Female,Student,50k-1L,Tier3,0-10,Medium,2,2,1,Yes,Clueless Beginner,Maybe
+36-45,Male,Student,2L+,Tier1,10-20,Medium,3,2,4,No,Clueless Beginner,Maybe
+23-27,Male,Business,1L-2L,Tier1,10-20,Medium,5,3,3,Yes,Anxious Earner,Maybe
+23-27,Male,Private Job,<25k,Tier2,0-10,High,5,1,4,Yes,Impulse Spender,Maybe
+45+,Male,Freelancer,1L-2L,Tier1,10-20,Medium,4,3,4,Yes,Clueless Beginner,Yes
+23-27,Male,Business,<25k,Tier3,10-20,Low,2,3,3,Yes,Clueless Beginner,Yes
+36-45,Male,Business,1L-2L,Tier3,10-20,Medium,5,3,4,Yes,Anxious Earner,Maybe
+36-45,Female,Private Job,1L-2L,Tier3,40+,Low,2,5,0,No,Disciplined Planner,No
+28-35,Male,Business,<25k,Tier1,20-40,Low,1,5,1,No,Disciplined Planner,No
+18-22,Female,Private Job,2L+,Tier1,40+,Low,2,4,1,No,Disciplined Planner,No
+36-45,Male,Private Job,1L-2L,Tier3,20-40,Low,1,4,1,No,Disciplined Planner,Maybe
+45+,Female,Business,1L-2L,Tier1,10-20,Medium,5,2,1,Yes,Anxious Earner,Maybe
+18-22,Male,Government Job,25k-50k,Tier3,10-20,High,3,1,4,Yes,Impulse Spender,Maybe
+45+,Female,Freelancer,1L-2L,Tier2,0-10,Low,2,3,4,No,Clueless Beginner,Yes
+23-27,Female,Student,1L-2L,Tier1,20-40,Low,2,5,2,No,Disciplined Planner,No
+28-35,Male,Government Job,1L-2L,Tier3,40+,Low,2,4,1,No,Disciplined Planner,Maybe
+28-35,Male,Student,50k-1L,Tier3,10-20,Medium,5,2,1,No,Anxious Earner,Yes
+45+,Female,Business,1L-2L,Tier3,20-40,Medium,4,3,4,Yes,Anxious Earner,Yes
+45+,Female,Business,25k-50k,Tier1,10-20,High,5,3,3,Yes,Impulse Spender,Yes
+28-35,Female,Freelancer,25k-50k,Tier1,20-40,Low,1,4,2,No,Disciplined Planner,No
+23-27,Female,Business,2L+,Tier2,40+,Low,2,5,0,No,Disciplined Planner,No
+28-35,Male,Business,25k-50k,Tier1,10-20,Medium,5,3,1,No,Anxious Earner,Yes
+45+,Female,Private Job,2L+,Tier2,20-40,Medium,4,3,3,Yes,Anxious Earner,Yes
+18-22,Male,Private Job,50k-1L,Tier3,20-40,Low,1,4,2,No,Disciplined Planner,No
+45+,Male,Government Job,2L+,Tier3,10-20,Medium,5,3,4,No,Anxious Earner,Yes
+28-35,Female,Business,2L+,Tier2,40+,Low,1,4,2,No,Disciplined Planner,No
+45+,Female,Business,50k-1L,Tier1,20-40,Medium,4,3,2,Yes,Anxious Earner,Maybe
+45+,Male,Private Job,1L-2L,Tier3,10-20,Low,2,3,3,No,Clueless Beginner,Maybe
+36-45,Female,Freelancer,1L-2L,Tier3,10-20,Medium,5,2,3,No,Anxious Earner,Yes
+23-27,Male,Government Job,1L-2L,Tier2,0-10,High,5,1,7,Yes,Impulse Spender,Yes
+28-35,Male,Student,2L+,Tier2,0-10,High,5,3,6,Yes,Impulse Spender,Yes
+45+,Male,Student,25k-50k,Tier1,0-10,High,4,1,3,Yes,Impulse Spender,Maybe
+18-22,Male,Government Job,2L+,Tier3,40+,Low,1,4,1,No,Disciplined Planner,No
+45+,Male,Business,<25k,Tier3,10-20,Low,3,2,5,No,Clueless Beginner,Maybe
+28-35,Female,Student,25k-50k,Tier2,10-20,Medium,5,3,3,Yes,Anxious Earner,Maybe
+23-27,Male,Business,1L-2L,Tier2,10-20,Medium,5,2,4,Yes,Anxious Earner,Yes
+45+,Male,Private Job,<25k,Tier1,0-10,High,3,2,5,Yes,Impulse Spender,Yes
+45+,Male,Student,2L+,Tier1,10-20,Medium,4,3,4,No,Anxious Earner,Maybe
+45+,Male,Business,2L+,Tier2,40+,Low,1,5,2,No,Disciplined Planner,Maybe
+45+,Female,Business,50k-1L,Tier1,20-40,Low,1,4,0,No,Disciplined Planner,No
+45+,Male,Private Job,<25k,Tier2,10-20,Medium,5,2,3,Yes,Anxious Earner,Maybe
+45+,Male,Student,<25k,Tier3,0-10,Low,3,2,4,Yes,Clueless Beginner,Maybe
+23-27,Female,Student,50k-1L,Tier1,20-40,Medium,3,3,4,Yes,Clueless Beginner,Maybe
+36-45,Female,Business,50k-1L,Tier1,10-20,Medium,4,3,2,No,Anxious Earner,Yes
+36-45,Male,Business,50k-1L,Tier1,20-40,Medium,4,2,4,No,Anxious Earner,Yes
+23-27,Female,Business,50k-1L,Tier1,10-20,Medium,5,2,2,No,Anxious Earner,Yes
+28-35,Female,Business,50k-1L,Tier2,0-10,High,3,1,6,Yes,Impulse Spender,Yes
+28-35,Male,Freelancer,<25k,Tier3,10-20,High,5,3,4,Yes,Impulse Spender,Maybe
+28-35,Male,Freelancer,1L-2L,Tier3,20-40,Medium,4,2,1,Yes,Anxious Earner,Maybe
+18-22,Female,Student,25k-50k,Tier3,0-10,High,4,3,4,Yes,Impulse Spender,Maybe
+28-35,Male,Student,2L+,Tier2,10-20,Medium,4,2,1,No,Anxious Earner,Yes
+36-45,Female,Government Job,2L+,Tier1,0-10,High,5,1,5,Yes,Impulse Spender,Maybe
+23-27,Female,Business,1L-2L,Tier1,0-10,High,5,2,4,Yes,Impulse Spender,Yes
+45+,Female,Government Job,50k-1L,Tier3,10-20,High,5,3,5,Yes,Impulse Spender,Maybe
+45+,Female,Business,<25k,Tier1,0-10,Low,3,3,5,No,Clueless Beginner,Maybe
+36-45,Male,Government Job,2L+,Tier3,20-40,Low,2,5,0,No,Disciplined Planner,No
+23-27,Female,Private Job,1L-2L,Tier1,20-40,Medium,4,2,1,No,Anxious Earner,Maybe
+28-35,Female,Business,25k-50k,Tier3,10-20,Low,3,3,4,Yes,Clueless Beginner,Maybe
+23-27,Male,Freelancer,1L-2L,Tier1,0-10,High,5,1,7,Yes,Impulse Spender,Maybe
+18-22,Female,Private Job,1L-2L,Tier3,10-20,Medium,4,2,2,Yes,Clueless Beginner,Maybe
+36-45,Female,Government Job,<25k,Tier2,20-40,Low,1,5,2,No,Disciplined Planner,No
+18-22,Male,Freelancer,2L+,Tier1,20-40,Medium,5,3,3,No,Anxious Earner,Maybe
+23-27,Female,Business,2L+,Tier3,20-40,Medium,4,3,1,No,Anxious Earner,Maybe
+18-22,Female,Business,50k-1L,Tier2,10-20,Medium,5,3,4,Yes,Anxious Earner,Yes
+23-27,Female,Government Job,50k-1L,Tier1,10-20,High,3,3,6,Yes,Impulse Spender,Yes
+45+,Male,Freelancer,25k-50k,Tier3,10-20,High,3,3,7,Yes,Impulse Spender,Yes
+23-27,Female,Business,<25k,Tier2,0-10,High,5,2,4,Yes,Impulse Spender,Yes
+18-22,Female,Business,1L-2L,Tier2,20-40,Medium,5,2,2,Yes,Anxious Earner,Maybe
+18-22,Male,Business,50k-1L,Tier3,0-10,High,5,2,7,Yes,Impulse Spender,Yes
+36-45,Male,Private Job,1L-2L,Tier2,0-10,High,3,1,7,Yes,Impulse Spender,Yes
+45+,Female,Government Job,25k-50k,Tier3,20-40,Medium,4,3,1,No,Anxious Earner,Yes
+36-45,Female,Private Job,50k-1L,Tier3,20-40,Low,1,4,1,No,Disciplined Planner,No
+36-45,Female,Business,25k-50k,Tier1,0-10,Low,4,2,4,Yes,Clueless Beginner,Maybe
+36-45,Male,Government Job,2L+,Tier3,0-10,High,4,3,4,Yes,Impulse Spender,Yes
+45+,Female,Student,50k-1L,Tier1,10-20,Medium,4,3,2,No,Anxious Earner,Maybe
+45+,Male,Business,<25k,Tier1,0-10,High,4,2,7,Yes,Impulse Spender,Maybe
+23-27,Male,Government Job,25k-50k,Tier2,10-20,High,3,2,7,Yes,Impulse Spender,Yes
+18-22,Male,Freelancer,25k-50k,Tier2,10-20,Medium,4,2,4,No,Anxious Earner,Maybe
+23-27,Female,Freelancer,1L-2L,Tier2,20-40,Medium,5,2,4,Yes,Anxious Earner,Maybe
+45+,Female,Private Job,2L+,Tier1,40+,Low,1,4,2,No,Disciplined Planner,No
+45+,Female,Student,50k-1L,Tier1,10-20,Medium,5,2,4,No,Anxious Earner,Maybe
+36-45,Male,Freelancer,1L-2L,Tier2,40+,Low,2,5,2,No,Disciplined Planner,No
+18-22,Male,Business,50k-1L,Tier3,10-20,Medium,5,2,4,No,Anxious Earner,Yes
+45+,Female,Freelancer,25k-50k,Tier1,10-20,Medium,4,3,4,No,Anxious Earner,Maybe
+18-22,Male,Business,2L+,Tier1,0-10,High,3,3,5,Yes,Impulse Spender,Maybe
+28-35,Male,Private Job,<25k,Tier3,20-40,Medium,4,3,5,No,Clueless Beginner,Yes
+23-27,Female,Freelancer,<25k,Tier1,0-10,High,5,1,5,Yes,Impulse Spender,Yes
+45+,Male,Government Job,2L+,Tier2,20-40,Low,3,3,1,No,Clueless Beginner,Maybe
+23-27,Male,Business,1L-2L,Tier1,0-10,High,4,1,4,Yes,Impulse Spender,Yes
+28-35,Male,Government Job,2L+,Tier2,40+,Low,1,4,0,No,Disciplined Planner,Maybe
+28-35,Male,Student,1L-2L,Tier1,20-40,Low,1,5,0,No,Disciplined Planner,No
+45+,Male,Freelancer,1L-2L,Tier1,20-40,Medium,5,3,3,Yes,Anxious Earner,Yes
+28-35,Female,Private Job,50k-1L,Tier1,20-40,Low,1,5,0,No,Disciplined Planner,No
+36-45,Male,Business,2L+,Tier1,20-40,Low,2,5,0,No,Disciplined Planner,No
+18-22,Male,Private Job,<25k,Tier2,0-10,High,3,1,5,Yes,Impulse Spender,Yes
+18-22,Male,Government Job,2L+,Tier1,20-40,Low,2,4,1,No,Disciplined Planner,Maybe
+23-27,Male,Government Job,1L-2L,Tier3,0-10,High,5,2,5,Yes,Impulse Spender,Yes
+45+,Male,Private Job,50k-1L,Tier2,40+,Low,1,5,1,No,Disciplined Planner,Maybe
+18-22,Female,Business,<25k,Tier2,0-10,High,3,2,4,Yes,Impulse Spender,Yes
+28-35,Female,Private Job,1L-2L,Tier1,20-40,Medium,5,3,2,No,Anxious Earner,Yes
+18-22,Male,Private Job,50k-1L,Tier2,10-20,High,3,3,6,Yes,Impulse Spender,Maybe
+23-27,Female,Business,50k-1L,Tier3,0-10,High,4,1,5,Yes,Impulse Spender,Yes
+28-35,Female,Private Job,<25k,Tier3,0-10,High,5,2,7,Yes,Impulse Spender,Yes
+23-27,Male,Business,50k-1L,Tier1,40+,Low,2,4,0,No,Disciplined Planner,No
+45+,Female,Private Job,2L+,Tier3,10-20,High,3,3,6,Yes,Impulse Spender,Maybe
+28-35,Male,Private Job,25k-50k,Tier3,10-20,Medium,4,2,1,No,Anxious Earner,Yes
+23-27,Male,Freelancer,50k-1L,Tier3,20-40,Low,1,5,1,No,Disciplined Planner,No
+36-45,Male,Private Job,50k-1L,Tier1,40+,Low,1,5,0,No,Disciplined Planner,Maybe
+28-35,Female,Freelancer,50k-1L,Tier1,40+,Low,1,5,1,No,Disciplined Planner,Maybe
+23-27,Male,Private Job,50k-1L,Tier1,40+,Low,2,5,1,No,Disciplined Planner,Maybe
+28-35,Female,Student,50k-1L,Tier1,10-20,Medium,4,3,4,No,Anxious Earner,Yes
+45+,Female,Government Job,2L+,Tier1,20-40,Medium,4,3,1,No,Anxious Earner,Maybe
+28-35,Female,Student,1L-2L,Tier3,40+,Low,1,5,0,No,Disciplined Planner,No
+45+,Female,Freelancer,50k-1L,Tier2,0-10,High,5,1,4,Yes,Impulse Spender,Yes
+45+,Female,Government Job,<25k,Tier1,20-40,Low,3,3,1,No,Clueless Beginner,Yes
+28-35,Male,Business,2L+,Tier1,40+,Low,1,5,2,No,Disciplined Planner,Maybe
+28-35,Female,Freelancer,1L-2L,Tier2,20-40,Medium,2,3,4,No,Clueless Beginner,No
+18-22,Male,Private Job,1L-2L,Tier3,20-40,Medium,5,3,1,No,Anxious Earner,Maybe
+28-35,Male,Government Job,50k-1L,Tier2,10-20,High,4,1,6,Yes,Impulse Spender,Yes
+18-22,Male,Freelancer,50k-1L,Tier2,40+,Low,1,5,2,No,Disciplined Planner,Maybe
+28-35,Female,Freelancer,1L-2L,Tier3,20-40,Medium,4,3,2,No,Anxious Earner,Yes
+45+,Female,Private Job,2L+,Tier1,10-20,Medium,5,2,2,No,Anxious Earner,Yes
+45+,Male,Student,1L-2L,Tier3,0-10,High,5,3,6,Yes,Impulse Spender,Yes
+23-27,Female,Government Job,<25k,Tier3,10-20,Medium,4,2,3,Yes,Clueless Beginner,Maybe
+18-22,Female,Government Job,2L+,Tier3,10-20,High,4,2,4,Yes,Impulse Spender,Yes
+45+,Female,Student,<25k,Tier1,10-20,Medium,4,3,2,Yes,Anxious Earner,Maybe
+23-27,Male,Freelancer,1L-2L,Tier1,10-20,High,4,3,6,Yes,Impulse Spender,Maybe
+23-27,Male,Business,<25k,Tier3,0-10,Low,3,3,3,No,Clueless Beginner,Maybe
+18-22,Male,Business,50k-1L,Tier3,0-10,High,3,2,4,Yes,Impulse Spender,Yes
+28-35,Female,Business,50k-1L,Tier2,0-10,Low,3,3,5,Yes,Clueless Beginner,No
+28-35,Male,Government Job,1L-2L,Tier2,10-20,Medium,4,3,3,Yes,Anxious Earner,Yes
+28-35,Male,Private Job,<25k,Tier2,20-40,Low,2,3,1,Yes,Clueless Beginner,Maybe
+45+,Female,Private Job,50k-1L,Tier2,40+,Low,1,4,0,No,Disciplined Planner,No
+28-35,Male,Freelancer,50k-1L,Tier1,10-20,Medium,4,3,3,No,Anxious Earner,Yes
+23-27,Female,Business,<25k,Tier2,20-40,Medium,3,3,2,Yes,Clueless Beginner,Maybe
+18-22,Female,Business,25k-50k,Tier3,0-10,High,4,1,4,Yes,Impulse Spender,Yes
+23-27,Male,Business,50k-1L,Tier3,40+,Low,2,4,1,No,Disciplined Planner,No
+28-35,Male,Student,<25k,Tier3,0-10,High,5,3,5,Yes,Impulse Spender,Maybe
+45+,Male,Business,50k-1L,Tier3,20-40,Medium,5,2,1,No,Anxious Earner,Yes
+28-35,Female,Government Job,2L+,Tier3,10-20,Medium,4,3,1,No,Anxious Earner,Yes
+36-45,Male,Freelancer,<25k,Tier1,0-10,High,3,2,7,Yes,Impulse Spender,Maybe
+23-27,Female,Business,2L+,Tier3,40+,Low,1,5,0,No,Disciplined Planner,Maybe
+36-45,Male,Business,1L-2L,Tier2,10-20,High,4,3,5,Yes,Impulse Spender,Maybe
+18-22,Female,Business,2L+,Tier2,0-10,High,4,2,4,Yes,Impulse Spender,Maybe
+36-45,Male,Freelancer,25k-50k,Tier1,0-10,High,4,1,6,Yes,Impulse Spender,Maybe
+28-35,Female,Freelancer,1L-2L,Tier1,0-10,High,5,1,5,Yes,Impulse Spender,Maybe
+23-27,Female,Business,50k-1L,Tier1,10-20,Medium,4,2,2,Yes,Anxious Earner,Maybe
+45+,Male,Business,<25k,Tier2,0-10,High,4,3,7,Yes,Impulse Spender,Maybe
+18-22,Female,Business,50k-1L,Tier2,10-20,Low,2,3,3,No,Clueless Beginner,Yes
+36-45,Female,Business,1L-2L,Tier3,0-10,High,3,1,6,Yes,Impulse Spender,Maybe
+23-27,Male,Business,25k-50k,Tier1,20-40,Medium,5,3,1,Yes,Anxious Earner,Maybe
+23-27,Male,Government Job,1L-2L,Tier1,0-10,High,3,3,4,Yes,Impulse Spender,Maybe
+28-35,Female,Private Job,1L-2L,Tier1,40+,Low,2,5,1,No,Disciplined Planner,No
+28-35,Female,Business,1L-2L,Tier2,0-10,Medium,3,2,1,Yes,Clueless Beginner,Yes
+36-45,Male,Business,50k-1L,Tier3,0-10,Low,4,2,1,Yes,Clueless Beginner,Maybe
+36-45,Female,Freelancer,25k-50k,Tier2,0-10,High,3,3,4,Yes,Impulse Spender,Yes
+18-22,Male,Government Job,25k-50k,Tier2,10-20,Medium,3,2,5,Yes,Clueless Beginner,Maybe
+45+,Female,Business,2L+,Tier2,10-20,Medium,4,3,1,No,Anxious Earner,Yes
+18-22,Female,Private Job,2L+,Tier1,10-20,Medium,4,2,2,Yes,Anxious Earner,Yes
+23-27,Female,Student,25k-50k,Tier2,10-20,Medium,4,3,2,Yes,Anxious Earner,Yes
+23-27,Female,Freelancer,1L-2L,Tier3,0-10,High,3,2,4,Yes,Impulse Spender,Yes
+18-22,Female,Business,50k-1L,Tier3,20-40,Low,2,5,2,No,Disciplined Planner,No
+45+,Female,Private Job,2L+,Tier3,0-10,High,5,2,6,Yes,Impulse Spender,Yes
+23-27,Female,Student,2L+,Tier1,10-20,High,5,3,3,Yes,Impulse Spender,Maybe
+23-27,Male,Freelancer,50k-1L,Tier1,20-40,Low,1,4,0,No,Disciplined Planner,No
+18-22,Male,Freelancer,2L+,Tier1,20-40,Medium,5,2,2,Yes,Anxious Earner,Maybe
+45+,Male,Business,50k-1L,Tier2,10-20,High,5,1,4,Yes,Impulse Spender,Yes
+23-27,Male,Government Job,2L+,Tier1,10-20,Medium,4,2,1,No,Anxious Earner,Maybe
+45+,Female,Private Job,2L+,Tier3,10-20,Medium,5,2,2,No,Anxious Earner,Yes
+28-35,Male,Student,<25k,Tier2,10-20,High,3,3,3,Yes,Impulse Spender,Maybe
+28-35,Female,Business,50k-1L,Tier3,20-40,Low,1,5,1,No,Disciplined Planner,Maybe
+36-45,Female,Business,1L-2L,Tier1,0-10,High,3,3,4,Yes,Impulse Spender,Yes
+28-35,Male,Private Job,25k-50k,Tier1,20-40,Medium,4,3,2,Yes,Anxious Earner,Yes
+36-45,Female,Government Job,<25k,Tier3,20-40,Low,4,2,4,No,Clueless Beginner,Yes
+36-45,Male,Private Job,25k-50k,Tier1,10-20,Low,2,3,2,Yes,Clueless Beginner,Maybe
+28-35,Female,Freelancer,50k-1L,Tier1,10-20,High,3,1,4,Yes,Impulse Spender,Maybe
+45+,Female,Freelancer,50k-1L,Tier1,20-40,Low,2,5,2,No,Disciplined Planner,Maybe
+45+,Female,Government Job,1L-2L,Tier2,10-20,Medium,4,2,3,No,Anxious Earner,Maybe
+36-45,Female,Student,50k-1L,Tier1,20-40,Medium,5,3,3,Yes,Anxious Earner,Yes
+45+,Female,Freelancer,50k-1L,Tier2,10-20,Medium,4,3,4,Yes,Clueless Beginner,Maybe
+18-22,Male,Business,50k-1L,Tier1,20-40,Low,4,2,2,Yes,Clueless Beginner,Maybe
+45+,Female,Government Job,1L-2L,Tier2,20-40,Low,1,4,2,No,Disciplined Planner,No
+36-45,Male,Freelancer,25k-50k,Tier3,20-40,Medium,4,3,4,Yes,Anxious Earner,Yes
+18-22,Female,Business,<25k,Tier3,0-10,High,3,1,4,Yes,Impulse Spender,Yes
+36-45,Female,Freelancer,2L+,Tier1,10-20,Medium,4,3,1,No,Anxious Earner,Maybe
+23-27,Female,Student,25k-50k,Tier1,20-40,Low,4,3,5,No,Clueless Beginner,Maybe
+23-27,Female,Government Job,2L+,Tier2,0-10,High,3,3,4,Yes,Impulse Spender,Yes
+45+,Female,Business,1L-2L,Tier2,20-40,Medium,4,3,3,No,Anxious Earner,Yes
+18-22,Female,Private Job,2L+,Tier3,10-20,Medium,5,3,1,No,Anxious Earner,Yes
+18-22,Female,Government Job,25k-50k,Tier3,10-20,Medium,3,2,4,No,Clueless Beginner,Maybe
+28-35,Male,Private Job,<25k,Tier3,10-20,Medium,2,3,5,No,Clueless Beginner,Maybe
+45+,Male,Student,1L-2L,Tier1,20-40,Medium,5,3,3,Yes,Anxious Earner,Maybe
+45+,Male,Government Job,1L-2L,Tier2,10-20,Medium,5,3,2,No,Anxious Earner,Yes
+23-27,Male,Student,<25k,Tier2,10-20,High,4,3,7,Yes,Impulse Spender,Yes
+45+,Female,Freelancer,25k-50k,Tier3,20-40,Low,1,5,1,No,Disciplined Planner,Maybe
+23-27,Female,Freelancer,25k-50k,Tier1,0-10,Low,3,3,1,Yes,Clueless Beginner,Yes
+28-35,Female,Business,2L+,Tier2,10-20,Medium,5,2,2,No,Anxious Earner,Yes
+18-22,Female,Government Job,<25k,Tier2,0-10,High,4,2,6,Yes,Impulse Spender,Yes
+23-27,Female,Business,<25k,Tier1,0-10,High,3,1,4,Yes,Impulse Spender,Yes
+23-27,Male,Student,1L-2L,Tier1,20-40,Low,1,4,2,No,Disciplined Planner,No
+23-27,Female,Student,2L+,Tier1,0-10,High,3,1,6,Yes,Impulse Spender,Yes
+23-27,Female,Private Job,1L-2L,Tier2,20-40,Medium,4,2,2,No,Anxious Earner,Maybe
+28-35,Female,Private Job,2L+,Tier1,20-40,Medium,4,2,2,Yes,Anxious Earner,Maybe
+36-45,Female,Business,25k-50k,Tier1,20-40,Medium,2,3,5,No,Clueless Beginner,Maybe
+23-27,Male,Student,1L-2L,Tier1,10-20,Low,3,2,3,No,Clueless Beginner,Yes
+18-22,Male,Government Job,50k-1L,Tier3,20-40,Low,2,4,0,No,Disciplined Planner,No
+45+,Female,Freelancer,<25k,Tier1,10-20,Medium,2,3,1,Yes,Clueless Beginner,Maybe
+36-45,Female,Business,1L-2L,Tier2,40+,Low,2,4,1,No,Disciplined Planner,Maybe
+18-22,Male,Freelancer,2L+,Tier1,20-40,Low,1,4,2,No,Disciplined Planner,No
+45+,Male,Private Job,1L-2L,Tier2,40+,Low,2,5,2,No,Disciplined Planner,Maybe
+18-22,Male,Freelancer,<25k,Tier3,0-10,High,5,2,7,Yes,Impulse Spender,Maybe
+28-35,Male,Business,1L-2L,Tier1,10-20,Low,3,2,1,No,Clueless Beginner,Maybe
+28-35,Male,Business,1L-2L,Tier3,0-10,High,3,1,6,Yes,Impulse Spender,Maybe
+36-45,Female,Freelancer,50k-1L,Tier2,10-20,Medium,5,3,3,Yes,Anxious Earner,Yes
+45+,Female,Government Job,50k-1L,Tier3,20-40,Low,2,4,1,No,Disciplined Planner,Maybe
+45+,Male,Private Job,1L-2L,Tier2,10-20,Low,4,2,4,No,Clueless Beginner,Maybe
+18-22,Female,Private Job,1L-2L,Tier1,0-10,High,5,3,3,Yes,Impulse Spender,Yes
+18-22,Female,Freelancer,2L+,Tier1,40+,Low,1,5,2,No,Disciplined Planner,Maybe
+18-22,Female,Freelancer,25k-50k,Tier3,0-10,High,5,1,6,Yes,Impulse Spender,Yes
+18-22,Male,Government Job,<25k,Tier2,0-10,High,3,3,5,Yes,Impulse Spender,Maybe
+18-22,Female,Government Job,1L-2L,Tier1,0-10,High,3,3,5,Yes,Impulse Spender,Yes
+23-27,Female,Student,25k-50k,Tier3,0-10,Low,2,3,4,No,Clueless Beginner,Yes
+23-27,Male,Business,2L+,Tier1,10-20,Medium,3,2,1,No,Clueless Beginner,Maybe
+45+,Female,Freelancer,1L-2L,Tier1,10-20,Medium,4,2,1,Yes,Clueless Beginner,Maybe
+23-27,Female,Government Job,50k-1L,Tier2,20-40,Low,4,2,2,No,Clueless Beginner,No
+28-35,Male,Student,50k-1L,Tier1,10-20,Medium,4,2,2,Yes,Anxious Earner,Yes
+23-27,Male,Private Job,50k-1L,Tier1,40+,Low,2,4,2,No,Disciplined Planner,No
+18-22,Male,Business,2L+,Tier2,0-10,High,4,1,5,Yes,Impulse Spender,Maybe
+28-35,Male,Government Job,50k-1L,Tier2,20-40,Low,4,3,5,No,Clueless Beginner,Maybe
+45+,Male,Freelancer,2L+,Tier3,40+,Low,1,5,1,No,Disciplined Planner,Maybe
+45+,Male,Freelancer,1L-2L,Tier1,20-40,Low,2,4,0,No,Disciplined Planner,Maybe
+45+,Male,Private Job,<25k,Tier1,10-20,High,3,1,6,Yes,Impulse Spender,Yes
+28-35,Male,Government Job,1L-2L,Tier3,10-20,Medium,4,2,2,No,Anxious Earner,Maybe
+36-45,Female,Business,1L-2L,Tier3,0-10,High,5,2,3,Yes,Impulse Spender,Maybe
+45+,Male,Business,25k-50k,Tier1,0-10,High,3,1,6,Yes,Impulse Spender,Yes
+23-27,Male,Government Job,50k-1L,Tier3,0-10,Medium,2,2,1,Yes,Clueless Beginner,No
+28-35,Female,Business,25k-50k,Tier1,10-20,Medium,3,3,4,Yes,Clueless Beginner,Maybe
+45+,Male,Government Job,50k-1L,Tier2,0-10,Medium,2,2,4,No,Clueless Beginner,Maybe
+18-22,Female,Freelancer,25k-50k,Tier1,10-20,Medium,4,3,3,No,Anxious Earner,Maybe
+28-35,Male,Government Job,1L-2L,Tier1,0-10,High,3,3,6,Yes,Impulse Spender,Yes
+28-35,Female,Government Job,25k-50k,Tier2,0-10,High,4,1,4,Yes,Impulse Spender,Yes
+45+,Female,Freelancer,<25k,Tier2,10-20,High,3,1,5,Yes,Impulse Spender,Yes
+45+,Male,Student,50k-1L,Tier3,40+,Low,2,5,0,No,Disciplined Planner,Maybe
+23-27,Female,Student,1L-2L,Tier1,0-10,Medium,3,3,2,Yes,Clueless Beginner,Maybe
+36-45,Male,Student,2L+,Tier2,40+,Low,1,5,1,No,Disciplined Planner,No
+18-22,Female,Freelancer,50k-1L,Tier1,20-40,Low,2,5,1,No,Disciplined Planner,No
+18-22,Male,Freelancer,1L-2L,Tier3,10-20,Medium,4,2,1,No,Anxious Earner,Maybe
+36-45,Male,Government Job,1L-2L,Tier3,20-40,Low,2,5,1,No,Disciplined Planner,Maybe
+36-45,Male,Freelancer,2L+,Tier3,10-20,Medium,4,3,3,Yes,Anxious Earner,Yes
+45+,Female,Private Job,1L-2L,Tier3,0-10,High,5,2,3,Yes,Impulse Spender,Yes
+45+,Male,Business,2L+,Tier3,0-10,High,3,2,7,Yes,Impulse Spender,Yes
+23-27,Male,Student,<25k,Tier1,10-20,High,3,3,5,Yes,Impulse Spender,Maybe
+23-27,Male,Freelancer,<25k,Tier2,10-20,Medium,4,2,3,No,Anxious Earner,Maybe
+36-45,Female,Freelancer,25k-50k,Tier1,0-10,High,5,3,6,Yes,Impulse Spender,Yes
+28-35,Female,Private Job,2L+,Tier2,10-20,High,4,1,6,Yes,Impulse Spender,Maybe
+36-45,Male,Freelancer,2L+,Tier3,0-10,Medium,4,2,2,No,Clueless Beginner,Maybe
+23-27,Male,Freelancer,2L+,Tier3,0-10,High,4,3,4,Yes,Impulse Spender,Yes
+28-35,Male,Student,<25k,Tier3,0-10,High,5,3,7,Yes,Impulse Spender,Maybe
+23-27,Female,Business,50k-1L,Tier2,10-20,Medium,4,2,1,Yes,Anxious Earner,Yes
+28-35,Male,Student,50k-1L,Tier3,10-20,Medium,3,3,1,Yes,Clueless Beginner,Maybe
+23-27,Male,Freelancer,1L-2L,Tier3,10-20,Medium,4,2,3,Yes,Anxious Earner,Maybe
+18-22,Male,Private Job,1L-2L,Tier2,0-10,High,4,2,4,Yes,Impulse Spender,Yes
+45+,Male,Government Job,50k-1L,Tier3,40+,Low,2,5,2,No,Disciplined Planner,No
+28-35,Female,Student,1L-2L,Tier1,10-20,High,3,1,7,Yes,Impulse Spender,Maybe
+18-22,Female,Student,2L+,Tier3,0-10,High,5,1,3,Yes,Impulse Spender,Yes
+36-45,Male,Private Job,1L-2L,Tier3,40+,Low,1,4,1,No,Disciplined Planner,Maybe
+36-45,Male,Business,<25k,Tier2,40+,Low,2,5,2,No,Disciplined Planner,No
+36-45,Male,Student,25k-50k,Tier1,10-20,Medium,4,3,2,No,Anxious Earner,Maybe
+36-45,Male,Student,50k-1L,Tier2,40+,Low,1,4,1,No,Disciplined Planner,No
+36-45,Male,Government Job,1L-2L,Tier3,10-20,Medium,4,3,2,Yes,Anxious Earner,Yes
+36-45,Female,Government Job,25k-50k,Tier3,20-40,Medium,3,2,1,Yes,Clueless Beginner,Yes
+45+,Female,Private Job,2L+,Tier2,10-20,Medium,5,3,1,No,Anxious Earner,Maybe
+36-45,Female,Freelancer,<25k,Tier3,20-40,Medium,2,3,1,No,Clueless Beginner,Yes
+18-22,Male,Government Job,25k-50k,Tier3,20-40,Medium,4,2,3,No,Anxious Earner,Yes
+28-35,Female,Freelancer,1L-2L,Tier2,10-20,Medium,2,3,2,Yes,Clueless Beginner,Yes
+23-27,Male,Business,2L+,Tier3,20-40,Low,4,2,1,Yes,Clueless Beginner,Yes
+18-22,Female,Freelancer,<25k,Tier2,20-40,Medium,3,2,2,No,Clueless Beginner,Yes
+23-27,Male,Freelancer,2L+,Tier2,0-10,High,4,1,3,Yes,Impulse Spender,Maybe
+36-45,Male,Government Job,50k-1L,Tier1,20-40,Low,1,5,1,No,Disciplined Planner,No
+18-22,Female,Government Job,25k-50k,Tier1,10-20,High,5,2,5,Yes,Impulse Spender,Yes
+36-45,Male,Freelancer,25k-50k,Tier3,10-20,Low,3,3,2,No,Clueless Beginner,Maybe
+23-27,Female,Business,<25k,Tier3,20-40,Medium,3,3,1,No,Clueless Beginner,Maybe
+28-35,Female,Business,1L-2L,Tier1,20-40,Low,4,3,3,Yes,Clueless Beginner,Yes
+18-22,Male,Government Job,<25k,Tier1,0-10,High,4,2,3,Yes,Impulse Spender,Maybe
+36-45,Female,Freelancer,25k-50k,Tier2,10-20,Medium,5,2,1,Yes,Anxious Earner,Yes
+36-45,Female,Student,1L-2L,Tier2,0-10,High,3,1,7,Yes,Impulse Spender,Maybe
+28-35,Male,Private Job,50k-1L,Tier3,20-40,Medium,5,3,1,No,Anxious Earner,Yes
+18-22,Female,Freelancer,50k-1L,Tier3,20-40,Medium,5,2,2,Yes,Anxious Earner,Maybe
+23-27,Male,Freelancer,<25k,Tier3,0-10,High,5,1,7,Yes,Impulse Spender,Maybe
+23-27,Male,Student,2L+,Tier3,10-20,High,5,3,3,Yes,Impulse Spender,Yes
+36-45,Male,Private Job,50k-1L,Tier1,0-10,High,5,1,7,Yes,Impulse Spender,Yes
+23-27,Female,Freelancer,50k-1L,Tier1,20-40,Medium,5,2,1,No,Anxious Earner,Yes
+45+,Male,Student,<25k,Tier1,10-20,High,5,1,3,Yes,Impulse Spender,Yes
+23-27,Male,Student,2L+,Tier2,0-10,Low,4,3,5,No,Clueless Beginner,Maybe
+23-27,Female,Business,50k-1L,Tier3,10-20,Medium,5,3,2,No,Anxious Earner,Yes
+23-27,Female,Business,<25k,Tier3,0-10,Medium,2,3,3,Yes,Clueless Beginner,Maybe
+36-45,Female,Business,1L-2L,Tier1,10-20,Medium,5,3,3,No,Anxious Earner,Yes
+36-45,Male,Freelancer,50k-1L,Tier2,40+,Low,1,5,0,No,Disciplined Planner,No
+28-35,Female,Government Job,2L+,Tier3,0-10,Medium,3,3,4,No,Clueless Beginner,Maybe
+18-22,Female,Private Job,<25k,Tier2,0-10,High,5,1,3,Yes,Impulse Spender,Yes
+45+,Male,Government Job,2L+,Tier1,10-20,Medium,3,2,5,Yes,Clueless Beginner,Maybe
+18-22,Female,Private Job,50k-1L,Tier1,0-10,Medium,3,3,2,No,Clueless Beginner,No
+23-27,Male,Student,2L+,Tier2,0-10,High,3,1,5,Yes,Impulse Spender,Yes
+36-45,Male,Government Job,2L+,Tier2,20-40,Low,1,5,0,No,Disciplined Planner,No
+23-27,Male,Private Job,25k-50k,Tier1,10-20,Medium,4,2,4,No,Clueless Beginner,No
+28-35,Male,Freelancer,25k-50k,Tier3,20-40,Medium,4,3,1,Yes,Anxious Earner,Yes
+28-35,Female,Government Job,1L-2L,Tier3,20-40,Low,1,5,1,No,Disciplined Planner,Maybe
+28-35,Female,Freelancer,<25k,Tier1,0-10,High,4,3,3,Yes,Impulse Spender,Maybe
+23-27,Male,Freelancer,50k-1L,Tier2,20-40,Low,1,5,0,No,Disciplined Planner,Maybe
+28-35,Male,Freelancer,25k-50k,Tier1,0-10,High,4,2,6,Yes,Impulse Spender,Maybe
+23-27,Female,Private Job,1L-2L,Tier3,0-10,High,3,2,5,Yes,Impulse Spender,Maybe
+28-35,Male,Freelancer,1L-2L,Tier1,20-40,Low,4,3,5,Yes,Clueless Beginner,Maybe
+23-27,Female,Business,50k-1L,Tier2,20-40,Low,1,5,2,No,Disciplined Planner,No
+23-27,Male,Government Job,50k-1L,Tier2,40+,Low,2,5,0,No,Disciplined Planner,No
+28-35,Female,Student,2L+,Tier3,10-20,High,4,2,6,Yes,Impulse Spender,Maybe
+45+,Female,Private Job,2L+,Tier3,10-20,Medium,5,3,2,No,Anxious Earner,Yes
+18-22,Female,Government Job,25k-50k,Tier3,40+,Low,2,5,1,No,Disciplined Planner,Maybe
+36-45,Female,Private Job,1L-2L,Tier2,40+,Low,2,4,1,No,Disciplined Planner,No
+36-45,Male,Government Job,<25k,Tier2,0-10,High,4,1,5,Yes,Impulse Spender,Maybe
+36-45,Male,Student,50k-1L,Tier3,20-40,Low,4,2,3,Yes,Clueless Beginner,No
+28-35,Male,Government Job,25k-50k,Tier3,20-40,Medium,5,2,2,Yes,Anxious Earner,Yes
+23-27,Male,Private Job,1L-2L,Tier1,0-10,High,4,1,4,Yes,Impulse Spender,Yes
+18-22,Female,Government Job,<25k,Tier1,40+,Low,1,4,0,No,Disciplined Planner,Maybe
+18-22,Male,Government Job,25k-50k,Tier1,10-20,High,4,1,6,Yes,Impulse Spender,Yes
+36-45,Female,Freelancer,2L+,Tier3,40+,Low,2,4,0,No,Disciplined Planner,Maybe
+18-22,Male,Freelancer,50k-1L,Tier1,10-20,Medium,5,2,2,Yes,Anxious Earner,Yes
+23-27,Female,Private Job,50k-1L,Tier2,20-40,Low,2,4,1,No,Disciplined Planner,Maybe
+18-22,Female,Business,<25k,Tier2,40+,Low,2,4,0,No,Disciplined Planner,No
+28-35,Male,Business,2L+,Tier3,10-20,Medium,4,3,2,No,Anxious Earner,Yes
+45+,Male,Freelancer,50k-1L,Tier3,20-40,Low,1,4,2,No,Disciplined Planner,No
+28-35,Female,Government Job,1L-2L,Tier3,20-40,Medium,4,3,1,No,Anxious Earner,Yes
+28-35,Female,Freelancer,2L+,Tier2,20-40,Medium,4,3,2,No,Anxious Earner,Maybe
+18-22,Male,Government Job,50k-1L,Tier3,40+,Low,2,5,1,No,Disciplined Planner,Maybe
+23-27,Male,Freelancer,50k-1L,Tier3,40+,Low,1,5,0,No,Disciplined Planner,No
+45+,Female,Freelancer,50k-1L,Tier1,20-40,Low,2,4,0,No,Disciplined Planner,Maybe
+18-22,Male,Freelancer,50k-1L,Tier2,20-40,Low,2,5,2,No,Disciplined Planner,No
+36-45,Male,Private Job,2L+,Tier2,40+,Low,2,4,1,No,Disciplined Planner,No
+45+,Male,Student,<25k,Tier2,0-10,High,4,3,3,Yes,Impulse Spender,Yes
+36-45,Male,Private Job,1L-2L,Tier3,20-40,Low,1,4,0,No,Disciplined Planner,No
+36-45,Female,Freelancer,25k-50k,Tier3,10-20,Medium,3,2,1,Yes,Clueless Beginner,Maybe
+23-27,Male,Student,2L+,Tier3,40+,Low,2,5,0,No,Disciplined Planner,Maybe
+45+,Male,Government Job,<25k,Tier3,0-10,Low,3,3,3,Yes,Clueless Beginner,Yes
+18-22,Female,Private Job,1L-2L,Tier2,20-40,Medium,2,3,1,No,Clueless Beginner,Maybe
+28-35,Male,Private Job,25k-50k,Tier3,0-10,Low,3,2,2,No,Clueless Beginner,Maybe
+18-22,Male,Freelancer,25k-50k,Tier2,20-40,Medium,5,2,1,No,Anxious Earner,Maybe
+18-22,Female,Business,50k-1L,Tier2,0-10,High,4,2,4,Yes,Impulse Spender,Yes
+23-27,Male,Government Job,50k-1L,Tier2,20-40,Low,2,4,0,No,Disciplined Planner,Maybe
+45+,Male,Government Job,2L+,Tier3,20-40,Medium,4,3,2,No,Clueless Beginner,Maybe
+45+,Male,Freelancer,1L-2L,Tier3,0-10,High,3,2,5,Yes,Impulse Spender,Maybe
+18-22,Male,Student,1L-2L,Tier1,10-20,Medium,4,3,1,Yes,Anxious Earner,Yes
+45+,Female,Government Job,50k-1L,Tier1,20-40,Low,3,2,4,Yes,Clueless Beginner,Maybe
+45+,Female,Business,1L-2L,Tier2,20-40,Medium,4,2,3,Yes,Anxious Earner,Yes
+36-45,Male,Private Job,25k-50k,Tier2,0-10,High,4,1,4,Yes,Impulse Spender,Yes
+23-27,Male,Freelancer,50k-1L,Tier2,40+,Low,2,5,0,No,Disciplined Planner,Maybe
+18-22,Male,Student,<25k,Tier3,0-10,High,4,2,6,Yes,Impulse Spender,Yes
+36-45,Male,Private Job,1L-2L,Tier1,10-20,High,3,3,7,Yes,Impulse Spender,Yes
+18-22,Female,Government Job,1L-2L,Tier1,20-40,Low,2,2,1,No,Clueless Beginner,Yes
+45+,Female,Business,2L+,Tier1,20-40,Low,1,4,2,No,Disciplined Planner,Maybe
+28-35,Male,Business,<25k,Tier1,0-10,High,4,2,4,Yes,Impulse Spender,Yes
+28-35,Female,Private Job,1L-2L,Tier2,10-20,Medium,4,3,3,Yes,Clueless Beginner,Maybe
+18-22,Male,Business,1L-2L,Tier2,10-20,Medium,5,3,3,Yes,Anxious Earner,Maybe
+28-35,Male,Private Job,25k-50k,Tier3,0-10,High,5,3,5,Yes,Impulse Spender,Yes
+18-22,Female,Student,25k-50k,Tier1,20-40,Low,2,5,1,No,Disciplined Planner,Maybe
+36-45,Female,Student,1L-2L,Tier2,10-20,Medium,5,3,4,No,Anxious Earner,Yes
+23-27,Female,Government Job,50k-1L,Tier2,20-40,Low,2,4,1,No,Disciplined Planner,Maybe
+28-35,Male,Freelancer,1L-2L,Tier2,20-40,Medium,5,2,4,Yes,Anxious Earner,Maybe
+36-45,Male,Business,2L+,Tier1,20-40,Low,1,5,2,No,Disciplined Planner,Maybe
+45+,Male,Student,1L-2L,Tier3,20-40,Low,2,5,1,No,Disciplined Planner,No
+18-22,Male,Government Job,<25k,Tier3,0-10,High,4,1,5,Yes,Impulse Spender,Maybe
+28-35,Female,Private Job,<25k,Tier1,0-10,High,5,1,7,Yes,Impulse Spender,Yes
+18-22,Male,Business,2L+,Tier2,20-40,Medium,5,2,3,No,Anxious Earner,Yes
+28-35,Female,Government Job,25k-50k,Tier1,20-40,Low,2,3,3,Yes,Clueless Beginner,Maybe
+45+,Female,Business,1L-2L,Tier2,20-40,Low,1,5,1,No,Disciplined Planner,No
+36-45,Female,Business,25k-50k,Tier3,10-20,Medium,5,2,4,Yes,Anxious Earner,Yes
+45+,Male,Business,25k-50k,Tier3,10-20,Medium,4,3,4,Yes,Clueless Beginner,Maybe
+36-45,Male,Private Job,<25k,Tier1,20-40,Medium,3,2,4,Yes,Clueless Beginner,Yes
+45+,Male,Freelancer,1L-2L,Tier3,10-20,Medium,5,2,4,Yes,Anxious Earner,Maybe
+18-22,Female,Business,50k-1L,Tier3,40+,Low,1,4,0,No,Disciplined Planner,No
+45+,Male,Student,50k-1L,Tier3,10-20,Medium,4,3,2,No,Anxious Earner,Yes
+23-27,Male,Government Job,50k-1L,Tier3,20-40,Medium,3,3,3,Yes,Clueless Beginner,Yes
+36-45,Male,Business,50k-1L,Tier1,40+,Low,2,5,2,No,Disciplined Planner,No
+23-27,Female,Government Job,2L+,Tier3,20-40,Low,2,5,1,No,Disciplined Planner,Maybe
+28-35,Female,Private Job,1L-2L,Tier2,10-20,High,5,2,3,Yes,Impulse Spender,Yes
+36-45,Male,Freelancer,<25k,Tier2,0-10,Low,3,3,1,Yes,Clueless Beginner,Maybe
+45+,Female,Student,50k-1L,Tier3,20-40,Low,2,5,2,No,Disciplined Planner,No
+45+,Female,Freelancer,50k-1L,Tier3,10-20,Medium,5,2,3,Yes,Anxious Earner,Maybe
+18-22,Female,Government Job,1L-2L,Tier3,10-20,High,5,2,3,Yes,Impulse Spender,Maybe
+28-35,Female,Private Job,<25k,Tier2,20-40,Low,1,4,1,No,Disciplined Planner,Maybe
+45+,Female,Government Job,2L+,Tier1,10-20,Medium,4,2,1,No,Anxious Earner,Maybe
+23-27,Male,Business,<25k,Tier3,10-20,High,4,3,7,Yes,Impulse Spender,Maybe
+28-35,Female,Government Job,50k-1L,Tier2,40+,Low,2,5,0,No,Disciplined Planner,Maybe
+23-27,Female,Student,25k-50k,Tier3,20-40,Medium,5,2,2,Yes,Anxious Earner,Yes
+18-22,Female,Freelancer,25k-50k,Tier2,0-10,High,5,2,3,Yes,Impulse Spender,Yes
+18-22,Female,Freelancer,25k-50k,Tier1,0-10,Low,3,3,3,No,Clueless Beginner,Maybe
+23-27,Female,Student,50k-1L,Tier2,0-10,High,5,2,7,Yes,Impulse Spender,Yes
+36-45,Male,Private Job,<25k,Tier1,10-20,High,3,1,6,Yes,Impulse Spender,Maybe
+28-35,Female,Student,2L+,Tier2,10-20,Medium,4,3,4,Yes,Clueless Beginner,Yes
+18-22,Male,Student,<25k,Tier3,10-20,High,4,2,5,Yes,Impulse Spender,Maybe
+18-22,Male,Private Job,50k-1L,Tier2,10-20,Medium,5,2,1,Yes,Anxious Earner,Yes
+18-22,Male,Freelancer,<25k,Tier2,0-10,High,3,2,6,Yes,Impulse Spender,Yes
+28-35,Female,Government Job,25k-50k,Tier3,10-20,Medium,4,2,2,No,Anxious Earner,Yes
+23-27,Male,Freelancer,<25k,Tier2,0-10,High,5,1,6,Yes,Impulse Spender,Maybe
+18-22,Male,Student,25k-50k,Tier1,20-40,Medium,4,2,4,No,Anxious Earner,Yes
+28-35,Female,Private Job,2L+,Tier2,20-40,Low,2,2,3,No,Clueless Beginner,Maybe
+36-45,Male,Business,2L+,Tier1,10-20,High,5,1,4,Yes,Impulse Spender,Maybe
+45+,Female,Government Job,<25k,Tier3,0-10,Medium,4,3,1,No,Clueless Beginner,Maybe
+23-27,Male,Student,1L-2L,Tier1,10-20,High,3,3,3,Yes,Impulse Spender,Yes
+23-27,Male,Freelancer,50k-1L,Tier1,0-10,Low,4,3,1,No,Clueless Beginner,Yes
+28-35,Male,Freelancer,50k-1L,Tier1,40+,Low,2,5,1,No,Disciplined Planner,No
+23-27,Female,Business,25k-50k,Tier1,10-20,Medium,4,3,5,Yes,Clueless Beginner,No
+36-45,Male,Business,1L-2L,Tier1,40+,Low,2,5,0,No,Disciplined Planner,Maybe
+28-35,Male,Government Job,<25k,Tier3,10-20,High,5,3,4,Yes,Impulse Spender,Maybe
+18-22,Male,Freelancer,2L+,Tier2,10-20,Low,2,2,3,Yes,Clueless Beginner,Yes
+28-35,Male,Freelancer,50k-1L,Tier3,40+,Low,1,4,0,No,Disciplined Planner,Maybe
+36-45,Female,Business,50k-1L,Tier1,20-40,Low,1,5,2,No,Disciplined Planner,Maybe
+23-27,Female,Private Job,25k-50k,Tier2,0-10,High,4,3,7,Yes,Impulse Spender,Maybe
+18-22,Female,Private Job,<25k,Tier1,10-20,High,5,3,5,Yes,Impulse Spender,Maybe
+45+,Female,Freelancer,25k-50k,Tier3,0-10,Medium,3,3,3,No,Clueless Beginner,Maybe
+18-22,Male,Private Job,50k-1L,Tier2,40+,Low,2,5,2,No,Disciplined Planner,No
+23-27,Male,Private Job,<25k,Tier3,0-10,High,3,3,6,Yes,Impulse Spender,Yes
+18-22,Female,Student,<25k,Tier2,0-10,Medium,4,3,3,Yes,Clueless Beginner,Maybe
+36-45,Male,Private Job,50k-1L,Tier2,0-10,High,5,3,3,Yes,Impulse Spender,Yes
+36-45,Male,Government Job,1L-2L,Tier3,10-20,Medium,5,2,2,Yes,Anxious Earner,Maybe
+28-35,Male,Government Job,50k-1L,Tier2,10-20,Medium,5,3,1,Yes,Anxious Earner,Maybe
+23-27,Female,Freelancer,50k-1L,Tier3,0-10,Medium,4,3,2,No,Clueless Beginner,No
+18-22,Female,Freelancer,2L+,Tier2,10-20,High,3,2,4,Yes,Impulse Spender,Maybe
+45+,Female,Government Job,1L-2L,Tier1,20-40,Low,1,5,1,No,Disciplined Planner,Maybe
+28-35,Male,Business,1L-2L,Tier1,0-10,High,3,3,7,Yes,Impulse Spender,Yes
+23-27,Female,Business,50k-1L,Tier3,10-20,High,5,2,7,Yes,Impulse Spender,Yes
+23-27,Female,Government Job,1L-2L,Tier1,20-40,Low,2,4,0,No,Disciplined Planner,No
+18-22,Male,Private Job,<25k,Tier1,10-20,Medium,4,2,1,No,Clueless Beginner,No
+23-27,Female,Student,1L-2L,Tier1,20-40,Medium,5,2,3,No,Anxious Earner,Yes
+45+,Male,Freelancer,50k-1L,Tier3,20-40,Low,1,5,2,No,Disciplined Planner,No
+23-27,Male,Private Job,<25k,Tier2,0-10,High,5,3,7,Yes,Impulse Spender,Maybe
+18-22,Male,Private Job,1L-2L,Tier2,0-10,High,5,1,5,Yes,Impulse Spender,Maybe
+23-27,Female,Student,50k-1L,Tier1,0-10,Medium,4,2,5,No,Clueless Beginner,No
+23-27,Female,Business,50k-1L,Tier1,10-20,Medium,5,3,2,No,Anxious Earner,Yes
+23-27,Male,Student,<25k,Tier2,40+,Low,1,4,1,No,Disciplined Planner,No
+28-35,Female,Private Job,25k-50k,Tier3,0-10,High,5,3,5,Yes,Impulse Spender,Yes
+28-35,Female,Student,1L-2L,Tier3,20-40,Low,1,5,1,No,Disciplined Planner,No
+36-45,Male,Government Job,1L-2L,Tier1,10-20,Low,3,3,2,No,Clueless Beginner,Yes
+18-22,Male,Government Job,50k-1L,Tier1,20-40,Low,2,5,1,No,Disciplined Planner,Maybe
+45+,Male,Government Job,50k-1L,Tier3,0-10,Low,4,3,4,No,Clueless Beginner,Yes
+45+,Female,Private Job,1L-2L,Tier1,10-20,Medium,5,3,2,Yes,Anxious Earner,Yes
+45+,Male,Private Job,50k-1L,Tier1,20-40,Low,2,4,0,No,Disciplined Planner,No
+45+,Male,Business,50k-1L,Tier1,40+,Low,2,4,0,No,Disciplined Planner,No
+23-27,Male,Freelancer,1L-2L,Tier2,10-20,High,5,1,4,Yes,Impulse Spender,Yes
+36-45,Male,Student,2L+,Tier2,0-10,High,5,2,5,Yes,Impulse Spender,Maybe
+45+,Female,Student,25k-50k,Tier3,10-20,High,4,3,7,Yes,Impulse Spender,Yes
+23-27,Female,Freelancer,25k-50k,Tier1,0-10,High,3,3,5,Yes,Impulse Spender,Yes
+45+,Male,Private Job,<25k,Tier3,0-10,High,4,2,4,Yes,Impulse Spender,Yes
+45+,Male,Private Job,1L-2L,Tier1,20-40,Medium,5,2,4,Yes,Anxious Earner,Maybe
+28-35,Female,Student,25k-50k,Tier3,0-10,High,4,2,4,Yes,Impulse Spender,Yes
+28-35,Female,Freelancer,50k-1L,Tier2,20-40,Medium,5,3,1,No,Anxious Earner,Yes
+18-22,Female,Government Job,50k-1L,Tier1,10-20,Medium,4,2,1,No,Anxious Earner,Yes
+28-35,Male,Private Job,<25k,Tier1,20-40,Low,2,2,1,Yes,Clueless Beginner,Yes
+18-22,Female,Student,1L-2L,Tier2,10-20,Medium,5,3,4,Yes,Anxious Earner,Yes
+23-27,Male,Student,2L+,Tier1,0-10,High,3,1,7,Yes,Impulse Spender,Maybe
+28-35,Female,Student,25k-50k,Tier3,20-40,Low,4,3,1,No,Clueless Beginner,Maybe
+23-27,Male,Student,25k-50k,Tier2,10-20,Medium,5,2,2,No,Anxious Earner,Maybe
+36-45,Male,Student,50k-1L,Tier1,20-40,Medium,4,2,4,Yes,Anxious Earner,Yes
+36-45,Female,Business,1L-2L,Tier1,10-20,Medium,4,3,4,No,Anxious Earner,Maybe
+45+,Male,Student,<25k,Tier3,0-10,High,5,1,5,Yes,Impulse Spender,Maybe
+45+,Female,Student,50k-1L,Tier2,40+,Low,1,4,0,No,Disciplined Planner,Maybe
+23-27,Male,Freelancer,50k-1L,Tier1,10-20,Medium,5,2,2,Yes,Anxious Earner,Yes
+23-27,Male,Business,1L-2L,Tier3,20-40,Low,3,3,1,Yes,Clueless Beginner,Yes
+28-35,Female,Government Job,2L+,Tier2,20-40,Low,2,5,1,No,Disciplined Planner,No
+28-35,Male,Government Job,25k-50k,Tier2,0-10,High,4,2,5,Yes,Impulse Spender,Maybe
+28-35,Female,Government Job,2L+,Tier3,20-40,Low,1,5,1,No,Disciplined Planner,No
+36-45,Female,Government Job,50k-1L,Tier1,40+,Low,2,5,1,No,Disciplined Planner,Maybe
+45+,Female,Business,50k-1L,Tier3,10-20,Medium,4,2,2,Yes,Anxious Earner,Maybe
+36-45,Female,Government Job,25k-50k,Tier3,10-20,Low,2,2,1,No,Clueless Beginner,Maybe
+18-22,Male,Government Job,25k-50k,Tier1,10-20,High,5,1,3,Yes,Impulse Spender,Yes
+18-22,Male,Government Job,<25k,Tier2,20-40,Medium,2,2,4,Yes,Clueless Beginner,No
+28-35,Female,Student,25k-50k,Tier2,20-40,Low,3,2,2,Yes,Clueless Beginner,Maybe
+28-35,Male,Freelancer,25k-50k,Tier3,20-40,Low,2,5,0,No,Disciplined Planner,No
+28-35,Male,Business,50k-1L,Tier1,0-10,High,3,1,4,Yes,Impulse Spender,Yes
+18-22,Male,Private Job,25k-50k,Tier2,20-40,Low,2,5,0,No,Disciplined Planner,No
+36-45,Female,Student,50k-1L,Tier2,20-40,Low,2,3,4,Yes,Clueless Beginner,No
+18-22,Male,Private Job,1L-2L,Tier1,20-40,Medium,4,3,2,No,Anxious Earner,Yes
+23-27,Male,Government Job,2L+,Tier3,0-10,High,5,3,6,Yes,Impulse Spender,Yes
+23-27,Male,Government Job,25k-50k,Tier3,0-10,Low,3,2,5,Yes,Clueless Beginner,Yes
+45+,Female,Government Job,<25k,Tier2,10-20,Low,2,2,2,No,Clueless Beginner,Yes
+23-27,Male,Freelancer,25k-50k,Tier1,0-10,Low,4,2,4,No,Clueless Beginner,No
+45+,Female,Freelancer,1L-2L,Tier2,10-20,Medium,4,3,1,No,Anxious Earner,Yes
+45+,Male,Private Job,1L-2L,Tier2,20-40,Medium,3,3,5,No,Clueless Beginner,Maybe
+18-22,Male,Private Job,50k-1L,Tier2,10-20,High,5,1,5,Yes,Impulse Spender,Maybe
+23-27,Female,Student,50k-1L,Tier3,40+,Low,1,4,1,No,Disciplined Planner,Maybe
+23-27,Male,Government Job,1L-2L,Tier2,0-10,High,5,3,4,Yes,Impulse Spender,Yes
+23-27,Female,Freelancer,50k-1L,Tier3,10-20,Medium,4,3,1,Yes,Anxious Earner,Maybe
+36-45,Female,Private Job,1L-2L,Tier2,10-20,Low,2,2,4,Yes,Clueless Beginner,No
+36-45,Female,Business,25k-50k,Tier3,10-20,Medium,4,3,3,Yes,Clueless Beginner,Maybe
+23-27,Female,Government Job,2L+,Tier2,0-10,High,3,3,5,Yes,Impulse Spender,Yes
+23-27,Male,Freelancer,25k-50k,Tier1,20-40,Medium,4,2,1,No,Anxious Earner,Yes
+45+,Male,Student,1L-2L,Tier1,20-40,Low,2,5,0,No,Disciplined Planner,No
+45+,Male,Freelancer,50k-1L,Tier1,0-10,High,4,2,4,Yes,Impulse Spender,Yes
+18-22,Male,Freelancer,50k-1L,Tier3,20-40,Low,1,4,0,No,Disciplined Planner,Maybe
+23-27,Male,Business,1L-2L,Tier1,10-20,Medium,4,3,2,Yes,Anxious Earner,Yes
+28-35,Female,Freelancer,1L-2L,Tier2,20-40,Low,1,5,1,No,Disciplined Planner,Maybe
+28-35,Female,Business,50k-1L,Tier1,10-20,Medium,5,2,2,Yes,Anxious Earner,Yes
+36-45,Female,Freelancer,50k-1L,Tier2,0-10,High,3,2,5,Yes,Impulse Spender,Maybe
+28-35,Female,Business,50k-1L,Tier3,20-40,Low,1,4,1,No,Disciplined Planner,No
+36-45,Male,Government Job,50k-1L,Tier3,20-40,Low,2,4,2,No,Disciplined Planner,Maybe
+36-45,Male,Government Job,<25k,Tier3,10-20,Low,2,3,1,No,Clueless Beginner,Yes
+36-45,Female,Private Job,1L-2L,Tier1,20-40,Medium,3,3,1,No,Clueless Beginner,No
+28-35,Female,Private Job,50k-1L,Tier3,20-40,Low,1,5,0,No,Disciplined Planner,No
+45+,Female,Business,50k-1L,Tier1,40+,Low,2,5,0,No,Disciplined Planner,No
+45+,Female,Private Job,2L+,Tier2,0-10,High,4,1,7,Yes,Impulse Spender,Yes
+28-35,Female,Government Job,2L+,Tier1,0-10,High,5,2,5,Yes,Impulse Spender,Maybe
+45+,Female,Government Job,1L-2L,Tier1,10-20,Low,4,2,5,No,Clueless Beginner,Maybe
+23-27,Female,Student,1L-2L,Tier1,0-10,High,5,2,7,Yes,Impulse Spender,Yes
+28-35,Female,Business,<25k,Tier2,10-20,High,5,2,5,Yes,Impulse Spender,Maybe
+28-35,Female,Freelancer,1L-2L,Tier2,20-40,Medium,5,3,1,Yes,Anxious Earner,Yes
+23-27,Female,Government Job,<25k,Tier3,20-40,Medium,2,3,2,Yes,Clueless Beginner,No
+28-35,Male,Freelancer,25k-50k,Tier2,0-10,High,3,2,3,Yes,Impulse Spender,Maybe
+36-45,Male,Private Job,2L+,Tier1,0-10,High,3,1,5,Yes,Impulse Spender,Maybe
+18-22,Female,Private Job,50k-1L,Tier2,0-10,High,5,3,4,Yes,Impulse Spender,Maybe
+28-35,Female,Business,2L+,Tier3,20-40,Low,4,3,5,Yes,Clueless Beginner,Maybe
+23-27,Female,Freelancer,<25k,Tier1,20-40,Low,4,2,5,Yes,Clueless Beginner,Yes
+23-27,Male,Private Job,25k-50k,Tier1,40+,Low,1,4,0,No,Disciplined Planner,No
+28-35,Female,Freelancer,<25k,Tier1,0-10,High,5,3,3,Yes,Impulse Spender,Maybe
+28-35,Male,Private Job,25k-50k,Tier2,10-20,High,5,3,7,Yes,Impulse Spender,Yes
+45+,Female,Freelancer,2L+,Tier1,0-10,High,3,3,5,Yes,Impulse Spender,Yes
+45+,Male,Business,2L+,Tier2,10-20,Medium,4,3,1,Yes,Anxious Earner,Yes
+28-35,Female,Student,25k-50k,Tier1,40+,Low,1,5,1,No,Disciplined Planner,Maybe
+28-35,Female,Government Job,2L+,Tier2,0-10,High,4,3,6,Yes,Impulse Spender,Yes
+36-45,Male,Business,1L-2L,Tier2,0-10,High,5,2,3,Yes,Impulse Spender,Yes
+36-45,Female,Private Job,25k-50k,Tier2,10-20,Medium,4,3,4,Yes,Clueless Beginner,Maybe
+36-45,Female,Government Job,1L-2L,Tier3,40+,Low,1,5,1,No,Disciplined Planner,Maybe
+18-22,Female,Government Job,2L+,Tier1,20-40,Low,1,5,1,No,Disciplined Planner,No
+36-45,Male,Government Job,50k-1L,Tier3,10-20,Medium,4,2,3,No,Anxious Earner,Yes
+45+,Female,Business,25k-50k,Tier1,0-10,High,3,1,5,Yes,Impulse Spender,Yes
+28-35,Female,Government Job,<25k,Tier1,0-10,Low,3,3,4,Yes,Clueless Beginner,Maybe
+36-45,Male,Private Job,50k-1L,Tier2,40+,Low,2,4,2,No,Disciplined Planner,No
+23-27,Male,Private Job,25k-50k,Tier1,10-20,High,5,1,5,Yes,Impulse Spender,Yes
+36-45,Female,Freelancer,25k-50k,Tier3,10-20,Medium,5,2,3,No,Anxious Earner,Yes
+23-27,Female,Student,2L+,Tier3,0-10,Medium,3,2,2,No,Clueless Beginner,Yes
+36-45,Male,Private Job,1L-2L,Tier2,10-20,Medium,4,3,3,Yes,Anxious Earner,Yes
+45+,Male,Business,2L+,Tier2,10-20,Low,3,3,4,No,Clueless Beginner,Maybe
+28-35,Female,Student,1L-2L,Tier1,0-10,High,4,3,7,Yes,Impulse Spender,Yes
+45+,Female,Freelancer,1L-2L,Tier1,0-10,High,4,3,6,Yes,Impulse Spender,Yes
+36-45,Male,Business,1L-2L,Tier3,10-20,Medium,5,2,4,No,Anxious Earner,Yes
+18-22,Female,Freelancer,<25k,Tier2,0-10,High,3,1,4,Yes,Impulse Spender,Maybe
+28-35,Female,Business,<25k,Tier3,0-10,High,4,1,6,Yes,Impulse Spender,Maybe
+18-22,Male,Student,50k-1L,Tier3,40+,Low,1,5,2,No,Disciplined Planner,No
+18-22,Male,Freelancer,<25k,Tier2,0-10,Low,4,3,3,No,Clueless Beginner,Maybe
+36-45,Male,Private Job,25k-50k,Tier3,10-20,High,3,2,3,Yes,Impulse Spender,Maybe
+36-45,Female,Private Job,25k-50k,Tier2,10-20,High,5,3,3,Yes,Impulse Spender,Yes
+45+,Male,Freelancer,2L+,Tier2,0-10,High,3,1,5,Yes,Impulse Spender,Maybe
+36-45,Female,Business,25k-50k,Tier2,10-20,High,5,2,6,Yes,Impulse Spender,Yes
+36-45,Female,Private Job,<25k,Tier2,0-10,High,3,1,3,Yes,Impulse Spender,Yes
+28-35,Female,Business,<25k,Tier2,0-10,High,5,1,7,Yes,Impulse Spender,Maybe
+18-22,Female,Private Job,2L+,Tier2,10-20,High,5,3,5,Yes,Impulse Spender,Yes
+36-45,Female,Freelancer,50k-1L,Tier3,10-20,High,3,2,4,Yes,Impulse Spender,Yes
+18-22,Female,Business,50k-1L,Tier2,0-10,High,3,1,3,Yes,Impulse Spender,Yes
+23-27,Female,Private Job,25k-50k,Tier1,10-20,Medium,4,3,4,Yes,Clueless Beginner,Maybe
+36-45,Female,Business,50k-1L,Tier3,0-10,High,4,2,3,Yes,Impulse Spender,Yes
+36-45,Male,Government Job,2L+,Tier3,0-10,High,4,1,7,Yes,Impulse Spender,Yes
+28-35,Male,Freelancer,50k-1L,Tier2,10-20,Medium,4,2,4,Yes,Anxious Earner,Maybe
+28-35,Male,Business,<25k,Tier1,10-20,Medium,5,2,2,No,Anxious Earner,Yes
+36-45,Male,Freelancer,2L+,Tier2,20-40,Low,1,4,1,No,Disciplined Planner,Maybe
+18-22,Female,Freelancer,25k-50k,Tier2,20-40,Medium,4,2,2,No,Clueless Beginner,Yes
+18-22,Female,Freelancer,50k-1L,Tier2,20-40,Medium,4,2,4,Yes,Anxious Earner,Yes
+28-35,Male,Freelancer,1L-2L,Tier2,10-20,Medium,5,2,4,Yes,Anxious Earner,Maybe
+36-45,Male,Student,25k-50k,Tier3,10-20,Medium,4,3,4,Yes,Clueless Beginner,Maybe
+28-35,Female,Student,2L+,Tier1,10-20,Medium,5,2,2,No,Anxious Earner,Yes
+28-35,Male,Government Job,1L-2L,Tier1,20-40,Low,2,5,0,No,Disciplined Planner,Maybe
+45+,Female,Student,2L+,Tier1,40+,Low,1,4,1,No,Disciplined Planner,No
+28-35,Male,Student,1L-2L,Tier2,0-10,Medium,2,2,4,Yes,Clueless Beginner,Yes
+45+,Male,Business,25k-50k,Tier1,10-20,Medium,4,3,3,Yes,Anxious Earner,Yes
+28-35,Male,Business,50k-1L,Tier2,0-10,High,3,2,4,Yes,Impulse Spender,Yes
+28-35,Female,Private Job,50k-1L,Tier3,10-20,Medium,5,3,2,No,Anxious Earner,Maybe
+28-35,Male,Freelancer,50k-1L,Tier3,10-20,Medium,5,3,1,No,Anxious Earner,Yes
+28-35,Female,Private Job,50k-1L,Tier1,20-40,Low,2,4,0,No,Disciplined Planner,No
+18-22,Female,Business,2L+,Tier3,0-10,High,3,2,5,Yes,Impulse Spender,Yes
+28-35,Male,Private Job,2L+,Tier2,20-40,Medium,4,3,2,No,Anxious Earner,Yes
+28-35,Male,Private Job,1L-2L,Tier1,0-10,High,5,3,5,Yes,Impulse Spender,Yes
+36-45,Female,Student,1L-2L,Tier3,20-40,Medium,4,2,2,No,Anxious Earner,Maybe
+45+,Female,Government Job,25k-50k,Tier1,20-40,Medium,4,3,2,Yes,Anxious Earner,Maybe
+28-35,Male,Private Job,50k-1L,Tier2,20-40,Medium,4,3,2,Yes,Clueless Beginner,Maybe
+23-27,Male,Private Job,<25k,Tier1,10-20,Medium,2,2,4,No,Clueless Beginner,Maybe
+36-45,Male,Business,50k-1L,Tier1,20-40,Medium,5,3,4,Yes,Anxious Earner,Yes
+45+,Female,Student,50k-1L,Tier2,10-20,Medium,4,3,4,No,Anxious Earner,Yes
+18-22,Male,Private Job,1L-2L,Tier2,20-40,Medium,4,3,2,Yes,Anxious Earner,Yes
+45+,Female,Business,25k-50k,Tier1,10-20,Low,3,2,1,No,Clueless Beginner,Maybe
+36-45,Female,Government Job,50k-1L,Tier1,10-20,Medium,2,3,4,No,Clueless Beginner,Yes
+28-35,Male,Business,<25k,Tier1,20-40,Medium,5,2,3,No,Anxious Earner,Maybe
+28-35,Female,Business,1L-2L,Tier1,10-20,High,3,1,4,Yes,Impulse Spender,Maybe
+45+,Female,Freelancer,<25k,Tier2,20-40,Medium,5,3,3,Yes,Anxious Earner,Maybe
+45+,Male,Business,25k-50k,Tier1,10-20,Medium,3,3,3,No,Clueless Beginner,Maybe
+36-45,Female,Private Job,2L+,Tier3,10-20,Medium,4,2,1,No,Clueless Beginner,Maybe
+23-27,Male,Private Job,<25k,Tier3,0-10,High,5,3,6,Yes,Impulse Spender,Yes
+23-27,Female,Student,1L-2L,Tier2,20-40,Medium,5,2,1,No,Anxious Earner,Yes
+45+,Male,Student,2L+,Tier1,0-10,High,3,3,5,Yes,Impulse Spender,Maybe
+45+,Male,Business,2L+,Tier1,20-40,Medium,4,3,1,No,Anxious Earner,Yes
+18-22,Female,Student,50k-1L,Tier3,40+,Low,2,5,0,No,Disciplined Planner,No
+18-22,Male,Government Job,1L-2L,Tier2,20-40,Medium,5,3,4,No,Anxious Earner,Maybe
+23-27,Female,Business,1L-2L,Tier3,20-40,Medium,5,2,3,No,Anxious Earner,Maybe
+36-45,Male,Government Job,2L+,Tier3,0-10,High,5,2,7,Yes,Impulse Spender,Maybe
+23-27,Female,Freelancer,50k-1L,Tier1,40+,Low,1,4,2,No,Disciplined Planner,No
+18-22,Male,Business,2L+,Tier1,10-20,Medium,5,2,2,No,Anxious Earner,Yes
+28-35,Female,Student,50k-1L,Tier2,10-20,Medium,4,2,5,No,Clueless Beginner,Maybe
+18-22,Female,Student,2L+,Tier1,10-20,Medium,4,2,4,Yes,Anxious Earner,Yes
+28-35,Female,Private Job,2L+,Tier2,40+,Low,1,5,1,No,Disciplined Planner,No
+36-45,Male,Government Job,1L-2L,Tier1,10-20,High,4,1,5,Yes,Impulse Spender,Yes
+23-27,Female,Freelancer,50k-1L,Tier3,10-20,Medium,3,2,1,Yes,Clueless Beginner,No
+28-35,Female,Freelancer,1L-2L,Tier3,10-20,Low,2,3,1,No,Clueless Beginner,No
+45+,Male,Private Job,2L+,Tier3,10-20,Low,3,3,1,No,Clueless Beginner,No
+18-22,Male,Private Job,1L-2L,Tier3,0-10,High,5,1,5,Yes,Impulse Spender,Maybe
+45+,Male,Freelancer,1L-2L,Tier2,20-40,Medium,4,2,1,No,Anxious Earner,Yes
+36-45,Female,Private Job,50k-1L,Tier1,40+,Low,2,5,2,No,Disciplined Planner,Maybe
+36-45,Female,Government Job,50k-1L,Tier2,20-40,Low,4,2,4,Yes,Clueless Beginner,Yes
+23-27,Female,Freelancer,25k-50k,Tier1,10-20,High,4,2,4,Yes,Impulse Spender,Yes
+18-22,Female,Government Job,1L-2L,Tier3,20-40,Medium,3,2,1,Yes,Clueless Beginner,Maybe
+28-35,Female,Business,25k-50k,Tier3,40+,Low,1,5,0,No,Disciplined Planner,Maybe
+18-22,Male,Business,2L+,Tier3,0-10,High,4,3,3,Yes,Impulse Spender,Maybe
+28-35,Male,Private Job,1L-2L,Tier1,0-10,High,3,1,7,Yes,Impulse Spender,Yes
+18-22,Male,Government Job,1L-2L,Tier2,0-10,High,5,3,4,Yes,Impulse Spender,Maybe
+36-45,Male,Student,2L+,Tier3,10-20,High,5,1,4,Yes,Impulse Spender,Yes
+28-35,Male,Business,50k-1L,Tier3,0-10,High,4,2,6,Yes,Impulse Spender,Maybe
+36-45,Female,Business,50k-1L,Tier2,10-20,Medium,5,3,4,Yes,Anxious Earner,Maybe
+28-35,Male,Government Job,50k-1L,Tier3,20-40,Medium,5,3,2,No,Anxious Earner,Maybe
+18-22,Male,Business,50k-1L,Tier1,10-20,Medium,4,3,1,No,Anxious Earner,Maybe
+23-27,Female,Business,50k-1L,Tier2,20-40,Low,1,4,1,No,Disciplined Planner,Maybe
+45+,Female,Private Job,1L-2L,Tier1,10-20,Medium,4,2,1,No,Anxious Earner,Yes
+23-27,Female,Government Job,<25k,Tier3,0-10,Low,2,2,4,Yes,Clueless Beginner,Yes
+28-35,Female,Private Job,2L+,Tier3,40+,Low,1,5,1,No,Disciplined Planner,No
+36-45,Female,Business,<25k,Tier1,0-10,High,5,3,6,Yes,Impulse Spender,Yes
+23-27,Male,Business,1L-2L,Tier1,10-20,High,4,3,7,Yes,Impulse Spender,Maybe
+18-22,Female,Student,50k-1L,Tier1,0-10,High,3,2,4,Yes,Impulse Spender,Yes
+23-27,Male,Private Job,2L+,Tier3,20-40,Low,2,2,2,No,Clueless Beginner,No
+36-45,Female,Government Job,50k-1L,Tier2,40+,Low,2,4,2,No,Disciplined Planner,No
+36-45,Male,Government Job,50k-1L,Tier2,20-40,Low,1,4,0,No,Disciplined Planner,No
+23-27,Female,Business,1L-2L,Tier2,10-20,Medium,4,2,4,No,Anxious Earner,Maybe
+28-35,Male,Private Job,<25k,Tier1,20-40,Low,3,2,3,No,Clueless Beginner,Maybe
+23-27,Female,Student,1L-2L,Tier1,10-20,Medium,4,2,3,Yes,Anxious Earner,Yes
+36-45,Male,Private Job,1L-2L,Tier3,0-10,High,4,2,4,Yes,Impulse Spender,Maybe
+18-22,Female,Freelancer,<25k,Tier2,10-20,Low,3,2,5,No,Clueless Beginner,Maybe
+28-35,Female,Government Job,<25k,Tier2,0-10,High,4,2,6,Yes,Impulse Spender,Yes
+23-27,Male,Freelancer,1L-2L,Tier1,10-20,High,3,3,4,Yes,Impulse Spender,Yes
+36-45,Male,Freelancer,<25k,Tier2,0-10,High,3,1,3,Yes,Impulse Spender,Yes
+28-35,Male,Government Job,50k-1L,Tier1,0-10,High,5,3,3,Yes,Impulse Spender,Yes
+45+,Female,Business,<25k,Tier3,10-20,High,3,3,5,Yes,Impulse Spender,Maybe
+28-35,Male,Student,50k-1L,Tier1,0-10,High,5,3,5,Yes,Impulse Spender,Maybe
+23-27,Female,Government Job,2L+,Tier3,0-10,Low,3,3,3,No,Clueless Beginner,Maybe
+45+,Male,Government Job,25k-50k,Tier1,10-20,Medium,5,2,4,No,Anxious Earner,Maybe
+36-45,Female,Freelancer,25k-50k,Tier3,10-20,Medium,5,3,4,Yes,Anxious Earner,Yes
+23-27,Male,Student,50k-1L,Tier2,10-20,High,4,1,5,Yes,Impulse Spender,Yes
+23-27,Male,Student,50k-1L,Tier1,0-10,High,3,1,6,Yes,Impulse Spender,Yes
+18-22,Female,Government Job,50k-1L,Tier2,20-40,Medium,5,2,3,No,Anxious Earner,Maybe
+45+,Female,Freelancer,1L-2L,Tier1,20-40,Medium,5,2,4,No,Anxious Earner,Yes
+23-27,Male,Private Job,2L+,Tier2,0-10,High,3,3,4,Yes,Impulse Spender,Maybe
+23-27,Female,Student,25k-50k,Tier3,0-10,High,5,1,6,Yes,Impulse Spender,Yes
+28-35,Male,Government Job,50k-1L,Tier2,0-10,Low,3,2,2,No,Clueless Beginner,Maybe
+23-27,Male,Freelancer,50k-1L,Tier1,20-40,Low,4,3,1,Yes,Clueless Beginner,Yes
+18-22,Male,Business,2L+,Tier1,0-10,High,5,3,3,Yes,Impulse Spender,Maybe
+36-45,Female,Student,1L-2L,Tier2,20-40,Low,3,2,5,Yes,Clueless Beginner,Maybe
+23-27,Male,Freelancer,<25k,Tier2,20-40,Medium,3,3,1,Yes,Clueless Beginner,Maybe
+23-27,Male,Business,25k-50k,Tier3,0-10,High,5,3,3,Yes,Impulse Spender,Yes
+36-45,Female,Government Job,1L-2L,Tier3,0-10,High,5,1,4,Yes,Impulse Spender,Yes
+36-45,Female,Private Job,50k-1L,Tier3,10-20,Medium,5,3,1,No,Anxious Earner,Yes
+45+,Male,Freelancer,25k-50k,Tier3,0-10,Low,4,3,1,Yes,Clueless Beginner,Yes
+18-22,Male,Government Job,25k-50k,Tier3,0-10,High,4,2,7,Yes,Impulse Spender,Yes
+36-45,Female,Business,1L-2L,Tier2,20-40,Low,1,5,0,No,Disciplined Planner,No
+28-35,Female,Private Job,1L-2L,Tier1,20-40,Medium,5,2,3,No,Anxious Earner,Yes
+18-22,Female,Business,<25k,Tier2,10-20,High,3,2,5,Yes,Impulse Spender,Yes
+36-45,Male,Business,<25k,Tier2,0-10,High,3,1,3,Yes,Impulse Spender,Yes
+45+,Female,Student,25k-50k,Tier1,10-20,High,4,2,6,Yes,Impulse Spender,Yes
+45+,Male,Private Job,50k-1L,Tier3,20-40,Medium,5,3,4,Yes,Anxious Earner,Yes
+45+,Female,Private Job,1L-2L,Tier1,10-20,Medium,4,3,3,No,Anxious Earner,Yes
+28-35,Female,Private Job,1L-2L,Tier2,0-10,High,3,1,6,Yes,Impulse Spender,Yes
+45+,Female,Student,1L-2L,Tier2,0-10,High,5,1,3,Yes,Impulse Spender,Yes
+45+,Female,Private Job,1L-2L,Tier2,10-20,Medium,4,3,3,No,Anxious Earner,Maybe
+36-45,Male,Freelancer,1L-2L,Tier1,0-10,High,4,1,5,Yes,Impulse Spender,Maybe
+28-35,Male,Private Job,50k-1L,Tier1,0-10,High,5,1,6,Yes,Impulse Spender,Maybe
+23-27,Male,Student,1L-2L,Tier3,20-40,Low,1,5,0,No,Disciplined Planner,No
+23-27,Female,Business,1L-2L,Tier2,10-20,High,4,2,4,Yes,Impulse Spender,Yes
+28-35,Male,Business,25k-50k,Tier3,10-20,Medium,4,2,1,Yes,Anxious Earner,Yes
+36-45,Female,Student,50k-1L,Tier3,0-10,High,5,3,3,Yes,Impulse Spender,Yes
+23-27,Male,Student,<25k,Tier2,0-10,High,3,3,3,Yes,Impulse Spender,Maybe
+45+,Female,Freelancer,50k-1L,Tier3,10-20,High,4,3,7,Yes,Impulse Spender,Yes
+18-22,Male,Freelancer,<25k,Tier3,10-20,Medium,3,2,4,Yes,Clueless Beginner,Maybe
+36-45,Male,Government Job,<25k,Tier3,10-20,Medium,4,3,3,Yes,Clueless Beginner,Maybe
+18-22,Female,Business,<25k,Tier1,0-10,High,4,3,4,Yes,Impulse Spender,Yes
+28-35,Female,Government Job,2L+,Tier1,0-10,High,5,2,5,Yes,Impulse Spender,Yes
+28-35,Female,Government Job,50k-1L,Tier2,20-40,Medium,2,2,5,No,Clueless Beginner,Yes
+18-22,Male,Government Job,50k-1L,Tier2,20-40,Low,4,2,2,No,Clueless Beginner,Yes
+28-35,Male,Student,50k-1L,Tier3,40+,Low,1,4,2,No,Disciplined Planner,No
+28-35,Female,Business,1L-2L,Tier3,10-20,High,4,1,5,Yes,Impulse Spender,Yes
+45+,Male,Private Job,50k-1L,Tier1,20-40,Medium,5,2,1,No,Anxious Earner,Maybe
+36-45,Female,Freelancer,25k-50k,Tier2,10-20,High,3,3,5,Yes,Impulse Spender,Yes
+28-35,Male,Government Job,1L-2L,Tier3,20-40,Low,1,5,1,No,Disciplined Planner,No
+45+,Female,Student,1L-2L,Tier1,10-20,Medium,4,3,3,No,Anxious Earner,Yes
+36-45,Male,Student,2L+,Tier1,0-10,High,4,3,3,Yes,Impulse Spender,Maybe
+28-35,Male,Private Job,1L-2L,Tier1,40+,Low,2,4,0,No,Disciplined Planner,Maybe
+45+,Male,Government Job,25k-50k,Tier2,20-40,Low,2,4,0,No,Disciplined Planner,Maybe
+23-27,Male,Student,1L-2L,Tier3,10-20,High,3,2,5,Yes,Impulse Spender,Maybe
+36-45,Female,Private Job,2L+,Tier1,10-20,Low,3,2,4,Yes,Clueless Beginner,No
+45+,Female,Private Job,25k-50k,Tier3,0-10,Medium,4,2,1,Yes,Clueless Beginner,Maybe
+18-22,Female,Private Job,1L-2L,Tier3,20-40,Medium,4,2,1,No,Clueless Beginner,Maybe
+23-27,Female,Business,25k-50k,Tier3,0-10,High,4,3,5,Yes,Impulse Spender,Yes
+45+,Female,Freelancer,<25k,Tier1,10-20,Medium,4,2,1,No,Anxious Earner,Yes
+18-22,Male,Government Job,1L-2L,Tier3,0-10,Low,3,2,3,No,Clueless Beginner,Maybe
+23-27,Female,Business,50k-1L,Tier2,20-40,Low,2,2,1,Yes,Clueless Beginner,Yes
+23-27,Female,Student,50k-1L,Tier3,10-20,High,4,1,5,Yes,Impulse Spender,Yes
+36-45,Male,Freelancer,2L+,Tier1,0-10,High,3,3,6,Yes,Impulse Spender,Maybe
+18-22,Female,Freelancer,50k-1L,Tier2,10-20,Medium,5,2,3,No,Anxious Earner,Maybe
+36-45,Male,Freelancer,50k-1L,Tier1,20-40,Medium,4,3,1,Yes,Anxious Earner,Maybe
+23-27,Male,Student,2L+,Tier1,10-20,Medium,3,2,5,No,Clueless Beginner,Yes
+36-45,Female,Business,1L-2L,Tier2,0-10,High,4,2,3,Yes,Impulse Spender,Yes
+28-35,Female,Government Job,1L-2L,Tier1,40+,Low,2,4,1,No,Disciplined Planner,No
+28-35,Female,Private Job,50k-1L,Tier3,10-20,High,3,1,3,Yes,Impulse Spender,Yes
+36-45,Male,Freelancer,2L+,Tier2,0-10,Medium,3,3,5,Yes,Clueless Beginner,No
+45+,Female,Government Job,2L+,Tier1,40+,Low,1,4,1,No,Disciplined Planner,No
+28-35,Female,Private Job,1L-2L,Tier2,10-20,Low,3,2,2,No,Clueless Beginner,No
+45+,Female,Student,25k-50k,Tier2,0-10,High,5,3,7,Yes,Impulse Spender,Yes
+18-22,Male,Business,1L-2L,Tier1,10-20,High,4,3,5,Yes,Impulse Spender,Maybe
+23-27,Male,Freelancer,50k-1L,Tier3,10-20,Medium,4,2,3,Yes,Anxious Earner,Maybe
+28-35,Male,Government Job,<25k,Tier3,0-10,Low,3,2,2,No,Clueless Beginner,Maybe
+18-22,Male,Government Job,1L-2L,Tier1,0-10,High,4,1,6,Yes,Impulse Spender,Maybe
+45+,Male,Freelancer,50k-1L,Tier1,0-10,High,4,3,5,Yes,Impulse Spender,Maybe
+18-22,Female,Student,50k-1L,Tier3,20-40,Medium,4,3,1,No,Anxious Earner,Yes
+23-27,Female,Government Job,1L-2L,Tier1,20-40,Medium,5,3,3,No,Anxious Earner,Maybe
+18-22,Male,Freelancer,25k-50k,Tier2,10-20,Medium,3,3,1,No,Clueless Beginner,Yes
+23-27,Male,Private Job,1L-2L,Tier2,0-10,High,3,1,3,Yes,Impulse Spender,Yes
+36-45,Male,Freelancer,<25k,Tier2,0-10,Low,3,3,5,No,Clueless Beginner,Maybe
+23-27,Male,Freelancer,<25k,Tier1,10-20,Medium,4,2,2,No,Anxious Earner,Maybe
+23-27,Male,Freelancer,50k-1L,Tier3,40+,Low,2,4,0,No,Disciplined Planner,No
+28-35,Male,Freelancer,<25k,Tier1,0-10,High,5,3,4,Yes,Impulse Spender,Maybe
+36-45,Female,Freelancer,<25k,Tier1,40+,Low,1,5,1,No,Disciplined Planner,No
+45+,Male,Business,50k-1L,Tier3,40+,Low,2,4,0,No,Disciplined Planner,No
+18-22,Female,Freelancer,25k-50k,Tier3,40+,Low,2,5,0,No,Disciplined Planner,No
+28-35,Female,Student,1L-2L,Tier1,20-40,Medium,5,3,2,No,Anxious Earner,Yes
+23-27,Male,Business,<25k,Tier3,10-20,Medium,4,3,5,Yes,Clueless Beginner,Maybe
+36-45,Male,Freelancer,<25k,Tier2,10-20,High,3,3,4,Yes,Impulse Spender,Yes
+36-45,Female,Government Job,25k-50k,Tier3,0-10,High,3,1,4,Yes,Impulse Spender,Maybe
+23-27,Female,Freelancer,25k-50k,Tier1,0-10,High,4,1,5,Yes,Impulse Spender,Yes
+28-35,Female,Freelancer,1L-2L,Tier3,40+,Low,2,4,1,No,Disciplined Planner,Maybe
+45+,Female,Business,25k-50k,Tier3,40+,Low,2,5,1,No,Disciplined Planner,No
+45+,Male,Student,1L-2L,Tier1,10-20,Medium,5,3,3,No,Anxious Earner,Yes
+28-35,Female,Business,25k-50k,Tier2,10-20,High,3,1,5,Yes,Impulse Spender,Yes
+45+,Female,Private Job,50k-1L,Tier2,20-40,Medium,4,3,2,Yes,Anxious Earner,Yes
+23-27,Male,Private Job,2L+,Tier1,0-10,Medium,2,2,5,No,Clueless Beginner,Yes
+23-27,Male,Student,2L+,Tier1,10-20,High,5,3,7,Yes,Impulse Spender,Maybe
+28-35,Male,Student,1L-2L,Tier3,10-20,Medium,3,2,2,Yes,Clueless Beginner,Maybe
+18-22,Male,Government Job,2L+,Tier2,10-20,High,5,1,7,Yes,Impulse Spender,Yes
+45+,Female,Student,1L-2L,Tier2,10-20,High,4,1,6,Yes,Impulse Spender,Maybe
+36-45,Female,Business,2L+,Tier2,40+,Low,1,5,2,No,Disciplined Planner,No
+45+,Female,Student,50k-1L,Tier2,0-10,Low,4,2,5,No,Clueless Beginner,Yes
+28-35,Male,Freelancer,50k-1L,Tier1,20-40,Low,1,5,2,No,Disciplined Planner,No
+28-35,Male,Government Job,2L+,Tier2,0-10,High,5,1,7,Yes,Impulse Spender,Yes
+28-35,Male,Private Job,50k-1L,Tier1,20-40,Low,2,5,2,No,Disciplined Planner,No
+18-22,Female,Freelancer,50k-1L,Tier1,10-20,Medium,5,3,4,No,Anxious Earner,Maybe
+45+,Male,Student,50k-1L,Tier2,40+,Low,1,5,0,No,Disciplined Planner,Maybe
+23-27,Male,Government Job,50k-1L,Tier2,10-20,Medium,4,3,4,Yes,Anxious Earner,Yes
+45+,Male,Business,50k-1L,Tier3,20-40,Low,1,4,2,No,Disciplined Planner,Maybe
+28-35,Female,Business,50k-1L,Tier1,10-20,Medium,5,2,1,Yes,Anxious Earner,Yes
+45+,Male,Private Job,50k-1L,Tier2,20-40,Medium,4,2,2,Yes,Anxious Earner,Maybe
+18-22,Male,Private Job,1L-2L,Tier1,10-20,High,3,3,7,Yes,Impulse Spender,Yes
+36-45,Female,Student,<25k,Tier1,0-10,Medium,2,2,2,Yes,Clueless Beginner,Maybe
+36-45,Male,Freelancer,<25k,Tier3,10-20,Low,2,3,3,No,Clueless Beginner,Maybe
+23-27,Male,Business,50k-1L,Tier2,10-20,Medium,5,3,1,Yes,Anxious Earner,Maybe
+23-27,Female,Student,2L+,Tier2,0-10,High,4,3,4,Yes,Impulse Spender,Maybe
+18-22,Male,Student,1L-2L,Tier1,20-40,Medium,5,2,4,Yes,Anxious Earner,Yes
+36-45,Male,Business,25k-50k,Tier2,0-10,High,4,3,7,Yes,Impulse Spender,Yes
+23-27,Female,Business,2L+,Tier3,40+,Low,1,4,2,No,Disciplined Planner,No
+18-22,Female,Freelancer,<25k,Tier1,0-10,High,3,2,7,Yes,Impulse Spender,Yes
+36-45,Male,Business,2L+,Tier3,10-20,High,5,1,5,Yes,Impulse Spender,Maybe
+23-27,Female,Freelancer,2L+,Tier3,40+,Low,1,4,1,No,Disciplined Planner,No
+28-35,Female,Business,2L+,Tier1,20-40,Medium,5,3,2,No,Anxious Earner,Maybe
+36-45,Male,Business,25k-50k,Tier2,20-40,Low,2,4,1,No,Disciplined Planner,Maybe
+18-22,Male,Freelancer,1L-2L,Tier1,20-40,Medium,4,3,1,Yes,Anxious Earner,Maybe
+28-35,Male,Student,2L+,Tier2,40+,Low,2,5,1,No,Disciplined Planner,Maybe
+36-45,Female,Business,1L-2L,Tier1,0-10,High,5,3,5,Yes,Impulse Spender,Yes
+18-22,Male,Student,1L-2L,Tier1,40+,Low,2,5,2,No,Disciplined Planner,Maybe
+28-35,Male,Government Job,<25k,Tier1,0-10,Medium,4,3,5,Yes,Clueless Beginner,Maybe
+36-45,Female,Student,50k-1L,Tier3,40+,Low,2,4,0,No,Disciplined Planner,Maybe
+28-35,Male,Freelancer,<25k,Tier2,20-40,Medium,2,3,1,Yes,Clueless Beginner,Maybe
+28-35,Male,Student,1L-2L,Tier2,20-40,Medium,4,2,3,No,Anxious Earner,Yes
+36-45,Male,Freelancer,25k-50k,Tier1,20-40,Medium,5,3,4,Yes,Anxious Earner,Yes
+23-27,Male,Private Job,50k-1L,Tier1,20-40,Medium,2,2,4,No,Clueless Beginner,No
+18-22,Female,Student,50k-1L,Tier1,20-40,Low,2,4,0,No,Disciplined Planner,Maybe
+23-27,Female,Freelancer,25k-50k,Tier2,0-10,High,3,1,3,Yes,Impulse Spender,Yes
+36-45,Female,Private Job,50k-1L,Tier2,10-20,Medium,5,3,3,Yes,Anxious Earner,Yes
+45+,Male,Government Job,1L-2L,Tier1,20-40,Low,1,4,2,No,Disciplined Planner,No
+45+,Female,Government Job,25k-50k,Tier1,0-10,High,5,1,5,Yes,Impulse Spender,Maybe
+28-35,Female,Private Job,2L+,Tier2,20-40,Low,1,5,1,No,Disciplined Planner,No
+45+,Female,Government Job,1L-2L,Tier2,20-40,Low,1,5,1,No,Disciplined Planner,Maybe
+18-22,Female,Student,25k-50k,Tier2,0-10,High,4,3,7,Yes,Impulse Spender,Maybe
+28-35,Female,Government Job,1L-2L,Tier2,20-40,Medium,4,3,1,No,Anxious Earner,Maybe
+45+,Female,Private Job,2L+,Tier2,10-20,Low,4,3,1,Yes,Clueless Beginner,Maybe
+18-22,Male,Student,50k-1L,Tier3,10-20,Medium,4,3,4,No,Anxious Earner,Yes
+23-27,Male,Business,<25k,Tier3,10-20,Medium,5,2,2,Yes,Anxious Earner,Yes
+23-27,Male,Private Job,2L+,Tier3,0-10,High,3,1,6,Yes,Impulse Spender,Maybe
+18-22,Male,Private Job,50k-1L,Tier3,20-40,Medium,4,2,3,Yes,Anxious Earner,Yes
+28-35,Female,Business,50k-1L,Tier1,40+,Low,2,4,2,No,Disciplined Planner,No
+36-45,Female,Government Job,50k-1L,Tier3,20-40,Low,1,4,2,No,Disciplined Planner,Maybe
+18-22,Female,Business,1L-2L,Tier3,10-20,High,3,2,7,Yes,Impulse Spender,Maybe
+23-27,Male,Freelancer,25k-50k,Tier2,10-20,High,4,1,3,Yes,Impulse Spender,Maybe
+36-45,Female,Business,50k-1L,Tier3,0-10,High,5,1,6,Yes,Impulse Spender,Yes
+23-27,Male,Private Job,<25k,Tier1,10-20,High,3,1,7,Yes,Impulse Spender,Yes
+18-22,Male,Business,50k-1L,Tier1,40+,Low,1,5,2,No,Disciplined Planner,No
+18-22,Male,Business,25k-50k,Tier2,0-10,High,5,3,4,Yes,Impulse Spender,Maybe
+45+,Female,Freelancer,50k-1L,Tier1,40+,Low,2,4,1,No,Disciplined Planner,No
+28-35,Female,Private Job,2L+,Tier3,40+,Low,2,4,1,No,Disciplined Planner,Maybe
+36-45,Male,Student,2L+,Tier2,10-20,High,5,1,5,Yes,Impulse Spender,Yes
+45+,Female,Student,2L+,Tier1,20-40,Medium,4,3,1,Yes,Anxious Earner,Maybe
+28-35,Female,Freelancer,25k-50k,Tier1,40+,Low,1,4,2,No,Disciplined Planner,Maybe
+18-22,Male,Student,1L-2L,Tier1,10-20,Medium,4,3,2,No,Anxious Earner,Maybe
+45+,Male,Government Job,50k-1L,Tier3,0-10,High,3,3,3,Yes,Impulse Spender,Yes
+18-22,Female,Student,25k-50k,Tier2,40+,Low,2,4,1,No,Disciplined Planner,No
+36-45,Male,Private Job,50k-1L,Tier3,20-40,Medium,4,2,3,Yes,Anxious Earner,Yes
+18-22,Male,Student,50k-1L,Tier3,10-20,Medium,5,3,3,Yes,Anxious Earner,Yes
+45+,Female,Private Job,50k-1L,Tier3,0-10,High,3,2,7,Yes,Impulse Spender,Yes
+18-22,Female,Private Job,50k-1L,Tier1,40+,Low,2,5,0,No,Disciplined Planner,No
+28-35,Female,Student,2L+,Tier2,10-20,Low,2,3,5,Yes,Clueless Beginner,Yes
+45+,Male,Student,1L-2L,Tier1,40+,Low,1,5,2,No,Disciplined Planner,Maybe
+18-22,Male,Student,2L+,Tier3,20-40,Medium,4,3,2,No,Anxious Earner,Yes
+18-22,Female,Business,25k-50k,Tier1,40+,Low,2,4,2,No,Disciplined Planner,No
+45+,Male,Government Job,50k-1L,Tier3,0-10,Medium,4,3,2,Yes,Clueless Beginner,No
+23-27,Male,Government Job,<25k,Tier2,0-10,High,5,2,5,Yes,Impulse Spender,Yes
+18-22,Female,Private Job,50k-1L,Tier2,0-10,High,4,1,6,Yes,Impulse Spender,Maybe
+36-45,Female,Freelancer,<25k,Tier2,0-10,High,4,3,7,Yes,Impulse Spender,Maybe
+18-22,Female,Government Job,1L-2L,Tier3,10-20,Medium,5,3,2,No,Anxious Earner,Yes
+18-22,Female,Government Job,2L+,Tier1,20-40,Low,1,5,1,No,Disciplined Planner,No
+18-22,Female,Private Job,25k-50k,Tier1,20-40,Low,1,5,0,No,Disciplined Planner,No
+18-22,Male,Business,25k-50k,Tier2,0-10,Low,4,2,4,Yes,Clueless Beginner,Yes
+23-27,Female,Student,2L+,Tier2,20-40,Low,2,4,0,No,Disciplined Planner,No
+18-22,Female,Student,1L-2L,Tier3,40+,Low,2,4,0,No,Disciplined Planner,No
+28-35,Male,Student,50k-1L,Tier1,10-20,Medium,5,3,3,Yes,Anxious Earner,Maybe
+45+,Male,Business,2L+,Tier3,10-20,Medium,5,2,3,No,Anxious Earner,Maybe
+23-27,Female,Student,1L-2L,Tier3,10-20,Medium,5,3,1,Yes,Anxious Earner,Maybe
+28-35,Male,Freelancer,50k-1L,Tier2,20-40,Low,2,4,0,No,Disciplined Planner,Maybe
+45+,Female,Government Job,25k-50k,Tier1,40+,Low,1,4,2,No,Disciplined Planner,Maybe
+36-45,Female,Student,50k-1L,Tier1,10-20,Medium,3,3,4,Yes,Clueless Beginner,Yes
+23-27,Female,Business,<25k,Tier2,20-40,Medium,4,2,1,Yes,Anxious Earner,Maybe
+23-27,Female,Private Job,2L+,Tier2,10-20,High,5,1,4,Yes,Impulse Spender,Yes
+45+,Male,Freelancer,1L-2L,Tier1,0-10,Low,3,3,5,Yes,Clueless Beginner,Maybe
+23-27,Female,Government Job,50k-1L,Tier1,10-20,High,4,3,7,Yes,Impulse Spender,Yes
+18-22,Female,Government Job,<25k,Tier1,20-40,Low,2,5,0,No,Disciplined Planner,No
+18-22,Male,Freelancer,2L+,Tier1,0-10,High,3,2,6,Yes,Impulse Spender,Maybe
+18-22,Male,Business,25k-50k,Tier1,20-40,Low,2,4,0,No,Disciplined Planner,No
+23-27,Female,Government Job,25k-50k,Tier2,20-40,Low,2,5,1,No,Disciplined Planner,No
+45+,Male,Government Job,2L+,Tier3,40+,Low,1,5,1,No,Disciplined Planner,No
+18-22,Female,Government Job,2L+,Tier3,20-40,Medium,3,2,1,No,Clueless Beginner,Maybe
+28-35,Male,Government Job,1L-2L,Tier1,0-10,Low,3,2,3,No,Clueless Beginner,Maybe
+36-45,Male,Business,1L-2L,Tier3,10-20,Medium,5,3,4,No,Anxious Earner,Yes
+36-45,Female,Freelancer,1L-2L,Tier1,10-20,Low,2,2,3,Yes,Clueless Beginner,Yes
+45+,Female,Student,<25k,Tier3,40+,Low,1,4,2,No,Disciplined Planner,Maybe
+45+,Male,Freelancer,<25k,Tier1,0-10,High,3,1,5,Yes,Impulse Spender,Yes
+18-22,Female,Freelancer,50k-1L,Tier3,20-40,Low,2,4,2,No,Disciplined Planner,Maybe
+18-22,Female,Student,2L+,Tier1,20-40,Medium,4,3,1,No,Anxious Earner,Maybe
+28-35,Male,Government Job,2L+,Tier2,10-20,Medium,4,2,3,No,Anxious Earner,Yes
+18-22,Male,Government Job,50k-1L,Tier2,20-40,Low,1,5,2,No,Disciplined Planner,Maybe
+18-22,Male,Government Job,25k-50k,Tier3,0-10,High,4,3,4,Yes,Impulse Spender,Yes
+28-35,Female,Government Job,1L-2L,Tier3,10-20,Medium,4,2,1,No,Anxious Earner,Maybe
+36-45,Male,Student,1L-2L,Tier2,0-10,High,4,3,4,Yes,Impulse Spender,Maybe
+18-22,Female,Government Job,1L-2L,Tier1,10-20,High,5,2,6,Yes,Impulse Spender,Maybe
+28-35,Female,Student,50k-1L,Tier2,20-40,Low,2,5,2,No,Disciplined Planner,Maybe
+23-27,Female,Freelancer,1L-2L,Tier3,10-20,Medium,4,2,1,Yes,Anxious Earner,Yes
+18-22,Male,Freelancer,<25k,Tier3,0-10,High,5,2,3,Yes,Impulse Spender,Maybe
+36-45,Male,Government Job,<25k,Tier2,20-40,Low,2,5,0,No,Disciplined Planner,No
+28-35,Female,Business,1L-2L,Tier1,0-10,High,4,3,4,Yes,Impulse Spender,Yes
+18-22,Male,Private Job,2L+,Tier3,10-20,Medium,3,3,1,Yes,Clueless Beginner,Yes
+28-35,Female,Private Job,2L+,Tier3,20-40,Medium,4,2,4,No,Anxious Earner,Maybe
+28-35,Female,Government Job,50k-1L,Tier2,0-10,High,3,1,4,Yes,Impulse Spender,Maybe
+28-35,Female,Freelancer,<25k,Tier3,0-10,High,3,2,7,Yes,Impulse Spender,Maybe
+18-22,Male,Private Job,2L+,Tier2,20-40,Low,1,5,1,No,Disciplined Planner,No
+36-45,Female,Business,1L-2L,Tier3,40+,Low,1,4,1,No,Disciplined Planner,No
+23-27,Female,Student,25k-50k,Tier1,40+,Low,1,4,2,No,Disciplined Planner,No
+28-35,Male,Freelancer,2L+,Tier2,10-20,Medium,5,2,3,Yes,Anxious Earner,Yes
+23-27,Male,Student,50k-1L,Tier2,20-40,Low,2,4,0,No,Disciplined Planner,Maybe
+28-35,Female,Business,2L+,Tier1,0-10,High,5,1,4,Yes,Impulse Spender,Yes
+18-22,Female,Freelancer,2L+,Tier2,10-20,Medium,4,3,4,No,Anxious Earner,Maybe
+36-45,Female,Government Job,25k-50k,Tier2,10-20,Medium,3,3,1,Yes,Clueless Beginner,Maybe
+18-22,Male,Freelancer,50k-1L,Tier1,0-10,High,4,1,7,Yes,Impulse Spender,Maybe
+18-22,Male,Business,1L-2L,Tier3,10-20,Medium,4,2,1,Yes,Anxious Earner,Maybe
+36-45,Female,Student,50k-1L,Tier3,10-20,Medium,5,3,2,No,Anxious Earner,Yes
+18-22,Female,Private Job,<25k,Tier3,0-10,High,4,3,6,Yes,Impulse Spender,Yes
+36-45,Male,Business,1L-2L,Tier3,20-40,Medium,4,3,4,Yes,Anxious Earner,Maybe
+45+,Male,Business,2L+,Tier1,0-10,High,4,3,3,Yes,Impulse Spender,Yes
+36-45,Female,Private Job,50k-1L,Tier2,0-10,High,3,1,4,Yes,Impulse Spender,Yes
+18-22,Female,Government Job,2L+,Tier3,0-10,High,4,2,4,Yes,Impulse Spender,Yes
+36-45,Male,Business,2L+,Tier3,0-10,High,3,3,3,Yes,Impulse Spender,Yes
+23-27,Female,Private Job,1L-2L,Tier2,0-10,Medium,2,2,2,No,Clueless Beginner,Maybe
+36-45,Male,Freelancer,<25k,Tier3,0-10,High,5,3,4,Yes,Impulse Spender,Yes
+45+,Female,Private Job,50k-1L,Tier1,10-20,Medium,5,3,2,No,Anxious Earner,Maybe
+18-22,Male,Student,1L-2L,Tier1,10-20,Medium,4,2,2,Yes,Anxious Earner,Maybe
+28-35,Male,Business,2L+,Tier2,20-40,Medium,5,3,3,Yes,Anxious Earner,Yes
+28-35,Female,Student,1L-2L,Tier3,20-40,Medium,3,2,5,Yes,Clueless Beginner,Maybe
+23-27,Female,Student,<25k,Tier3,0-10,High,3,2,3,Yes,Impulse Spender,Yes
+18-22,Female,Business,25k-50k,Tier1,10-20,Medium,3,2,3,No,Clueless Beginner,Yes
+28-35,Male,Business,2L+,Tier2,20-40,Low,2,5,0,No,Disciplined Planner,Maybe
+23-27,Female,Private Job,25k-50k,Tier3,20-40,Low,2,2,4,No,Clueless Beginner,Yes
+28-35,Male,Government Job,1L-2L,Tier3,10-20,High,4,2,4,Yes,Impulse Spender,Yes
+18-22,Female,Student,1L-2L,Tier1,20-40,Low,1,4,1,No,Disciplined Planner,No
+18-22,Female,Private Job,25k-50k,Tier2,10-20,Low,2,2,2,Yes,Clueless Beginner,No
+36-45,Female,Government Job,50k-1L,Tier3,0-10,High,4,3,6,Yes,Impulse Spender,Yes
+18-22,Male,Business,50k-1L,Tier2,20-40,Low,1,5,0,No,Disciplined Planner,Maybe
+45+,Male,Business,2L+,Tier2,40+,Low,2,5,1,No,Disciplined Planner,Maybe
+28-35,Female,Freelancer,50k-1L,Tier3,0-10,Low,4,2,4,Yes,Clueless Beginner,No
+18-22,Male,Business,50k-1L,Tier1,20-40,Low,2,5,2,No,Disciplined Planner,Maybe
+23-27,Male,Government Job,50k-1L,Tier1,20-40,Low,1,4,0,No,Disciplined Planner,No
+36-45,Male,Student,50k-1L,Tier3,0-10,High,5,1,3,Yes,Impulse Spender,Maybe
+23-27,Male,Government Job,2L+,Tier1,10-20,Medium,5,2,3,Yes,Anxious Earner,Yes
+18-22,Female,Government Job,50k-1L,Tier1,20-40,Low,1,5,2,No,Disciplined Planner,No
+18-22,Male,Government Job,25k-50k,Tier2,10-20,High,5,2,4,Yes,Impulse Spender,Maybe
+28-35,Male,Government Job,25k-50k,Tier1,20-40,Low,2,4,1,No,Disciplined Planner,Maybe
+36-45,Male,Private Job,2L+,Tier2,20-40,Medium,4,2,2,No,Anxious Earner,Maybe
+45+,Male,Student,2L+,Tier2,20-40,Medium,5,2,3,No,Anxious Earner,Yes
+18-22,Female,Government Job,50k-1L,Tier2,20-40,Low,1,5,0,No,Disciplined Planner,No
+23-27,Male,Student,50k-1L,Tier2,0-10,High,4,1,5,Yes,Impulse Spender,Maybe
+28-35,Male,Business,1L-2L,Tier1,20-40,Low,3,2,3,Yes,Clueless Beginner,No
+36-45,Male,Private Job,25k-50k,Tier1,0-10,High,4,1,3,Yes,Impulse Spender,Maybe
+28-35,Female,Freelancer,1L-2L,Tier2,0-10,High,4,2,3,Yes,Impulse Spender,Maybe
+18-22,Male,Student,2L+,Tier2,0-10,Medium,3,3,3,No,Clueless Beginner,Maybe
+23-27,Female,Freelancer,1L-2L,Tier1,10-20,Low,4,3,2,No,Clueless Beginner,Maybe
+23-27,Female,Student,1L-2L,Tier1,40+,Low,2,5,1,No,Disciplined Planner,No
+45+,Male,Private Job,50k-1L,Tier3,20-40,Low,1,5,0,No,Disciplined Planner,Maybe
+45+,Female,Government Job,50k-1L,Tier1,0-10,High,5,3,6,Yes,Impulse Spender,Maybe
+23-27,Female,Government Job,50k-1L,Tier2,20-40,Low,1,5,1,No,Disciplined Planner,No
+18-22,Male,Business,1L-2L,Tier3,20-40,Low,2,4,2,No,Disciplined Planner,Maybe
+36-45,Male,Business,50k-1L,Tier3,20-40,Low,1,5,0,No,Disciplined Planner,Maybe
+28-35,Male,Private Job,1L-2L,Tier2,40+,Low,2,4,0,No,Disciplined Planner,No
+28-35,Male,Private Job,50k-1L,Tier3,10-20,High,3,3,3,Yes,Impulse Spender,Maybe
+23-27,Female,Private Job,1L-2L,Tier1,40+,Low,2,5,2,No,Disciplined Planner,No
+45+,Female,Business,50k-1L,Tier2,0-10,High,5,3,6,Yes,Impulse Spender,Maybe
+36-45,Female,Student,2L+,Tier2,20-40,Medium,4,2,4,No,Clueless Beginner,Yes
+23-27,Male,Student,<25k,Tier2,0-10,Low,4,3,4,No,Clueless Beginner,No
+28-35,Male,Freelancer,50k-1L,Tier3,40+,Low,2,4,0,No,Disciplined Planner,No
+18-22,Female,Business,2L+,Tier3,10-20,Medium,5,3,4,No,Anxious Earner,Yes
+36-45,Male,Freelancer,50k-1L,Tier1,10-20,Medium,5,2,1,Yes,Anxious Earner,Yes
+36-45,Male,Business,50k-1L,Tier3,10-20,Medium,5,2,2,Yes,Anxious Earner,Yes
+45+,Female,Business,25k-50k,Tier3,10-20,Medium,5,2,3,No,Anxious Earner,Maybe
+36-45,Male,Freelancer,<25k,Tier3,0-10,High,4,3,4,Yes,Impulse Spender,Yes
+18-22,Male,Business,2L+,Tier2,20-40,Low,2,5,2,No,Disciplined Planner,Maybe
+36-45,Female,Business,2L+,Tier3,40+,Low,1,5,1,No,Disciplined Planner,No
+45+,Female,Private Job,50k-1L,Tier2,0-10,Low,3,2,1,Yes,Clueless Beginner,Yes
+18-22,Male,Student,50k-1L,Tier1,20-40,Low,2,4,1,No,Disciplined Planner,No
+28-35,Male,Freelancer,50k-1L,Tier1,40+,Low,1,4,0,No,Disciplined Planner,No
+23-27,Female,Freelancer,50k-1L,Tier2,20-40,Low,1,5,1,No,Disciplined Planner,No
+36-45,Male,Freelancer,25k-50k,Tier2,20-40,Low,1,5,0,No,Disciplined Planner,No
+36-45,Male,Government Job,<25k,Tier2,0-10,High,4,2,5,Yes,Impulse Spender,Yes
+45+,Female,Freelancer,2L+,Tier2,40+,Low,2,5,2,No,Disciplined Planner,Maybe
+36-45,Male,Private Job,25k-50k,Tier2,0-10,High,5,3,3,Yes,Impulse Spender,Yes
+23-27,Female,Private Job,1L-2L,Tier3,10-20,Medium,5,3,2,No,Anxious Earner,Maybe
+28-35,Female,Freelancer,2L+,Tier3,0-10,High,4,1,3,Yes,Impulse Spender,Yes
+28-35,Male,Student,1L-2L,Tier2,10-20,Medium,4,2,2,No,Anxious Earner,Yes
+36-45,Female,Freelancer,25k-50k,Tier3,0-10,High,4,3,6,Yes,Impulse Spender,Maybe
+23-27,Male,Government Job,1L-2L,Tier3,10-20,Medium,5,3,2,Yes,Anxious Earner,Yes
+45+,Male,Government Job,1L-2L,Tier3,0-10,High,3,2,6,Yes,Impulse Spender,Yes
+28-35,Female,Freelancer,<25k,Tier1,20-40,Medium,3,2,3,No,Clueless Beginner,Maybe
+23-27,Male,Freelancer,2L+,Tier2,20-40,Medium,2,3,4,No,Clueless Beginner,Maybe
+23-27,Male,Business,25k-50k,Tier2,10-20,Medium,4,2,1,No,Anxious Earner,Maybe
+28-35,Female,Student,1L-2L,Tier3,10-20,Medium,4,2,3,No,Clueless Beginner,Yes
+18-22,Female,Private Job,1L-2L,Tier3,20-40,Medium,5,2,4,No,Anxious Earner,Yes
+18-22,Male,Student,50k-1L,Tier2,10-20,Low,2,2,1,No,Clueless Beginner,Yes
+23-27,Male,Student,25k-50k,Tier1,20-40,Low,1,4,2,No,Disciplined Planner,No
+28-35,Female,Business,1L-2L,Tier1,10-20,Medium,4,3,4,Yes,Anxious Earner,Maybe
+45+,Female,Student,<25k,Tier3,20-40,Low,2,4,2,No,Disciplined Planner,No
+18-22,Male,Business,50k-1L,Tier3,40+,Low,2,4,0,No,Disciplined Planner,No
+23-27,Female,Business,25k-50k,Tier1,0-10,High,3,3,7,Yes,Impulse Spender,Maybe
+36-45,Male,Student,1L-2L,Tier1,20-40,Medium,5,2,4,Yes,Anxious Earner,Yes
+23-27,Male,Business,50k-1L,Tier3,20-40,Medium,4,3,4,Yes,Anxious Earner,Maybe
+36-45,Male,Private Job,50k-1L,Tier1,40+,Low,2,5,0,No,Disciplined Planner,No
+45+,Male,Business,2L+,Tier3,10-20,Medium,3,2,2,Yes,Clueless Beginner,Maybe
+28-35,Male,Government Job,25k-50k,Tier3,10-20,High,5,2,5,Yes,Impulse Spender,Yes
+23-27,Female,Private Job,50k-1L,Tier3,40+,Low,1,4,1,No,Disciplined Planner,Maybe
+28-35,Female,Private Job,1L-2L,Tier2,20-40,Low,1,4,2,No,Disciplined Planner,Maybe
+36-45,Male,Business,50k-1L,Tier3,40+,Low,1,4,1,No,Disciplined Planner,No
+36-45,Female,Freelancer,1L-2L,Tier3,40+,Low,1,5,1,No,Disciplined Planner,Maybe
+45+,Female,Student,50k-1L,Tier1,0-10,High,4,3,3,Yes,Impulse Spender,Maybe
+23-27,Female,Business,50k-1L,Tier3,10-20,Medium,5,3,3,Yes,Anxious Earner,Maybe
+28-35,Male,Government Job,1L-2L,Tier2,0-10,High,5,2,7,Yes,Impulse Spender,Maybe
+18-22,Female,Private Job,<25k,Tier2,0-10,High,3,1,7,Yes,Impulse Spender,Maybe
+45+,Female,Business,2L+,Tier1,10-20,Low,4,3,2,No,Clueless Beginner,No
+36-45,Male,Student,25k-50k,Tier3,10-20,High,3,1,5,Yes,Impulse Spender,Yes
+28-35,Male,Government Job,25k-50k,Tier3,20-40,Low,2,2,5,No,Clueless Beginner,No
+18-22,Male,Business,50k-1L,Tier1,20-40,Medium,5,3,1,No,Anxious Earner,Maybe
+28-35,Female,Government Job,1L-2L,Tier3,40+,Low,2,4,2,No,Disciplined Planner,No
+36-45,Female,Freelancer,50k-1L,Tier1,0-10,High,3,3,4,Yes,Impulse Spender,Yes
+45+,Male,Government Job,2L+,Tier1,10-20,Medium,5,3,1,No,Anxious Earner,Maybe
+45+,Male,Private Job,25k-50k,Tier3,10-20,Medium,5,3,1,Yes,Anxious Earner,Yes
+36-45,Male,Business,25k-50k,Tier1,40+,Low,2,4,0,No,Disciplined Planner,Maybe
+36-45,Male,Student,50k-1L,Tier1,40+,Low,2,5,2,No,Disciplined Planner,Maybe
+45+,Female,Freelancer,25k-50k,Tier2,0-10,High,3,2,6,Yes,Impulse Spender,Yes
+36-45,Female,Government Job,1L-2L,Tier3,0-10,Low,4,2,4,Yes,Clueless Beginner,Maybe
+28-35,Female,Business,25k-50k,Tier1,10-20,Medium,5,2,1,No,Anxious Earner,Yes
+18-22,Female,Student,<25k,Tier3,0-10,Medium,2,2,2,Yes,Clueless Beginner,No
+18-22,Male,Government Job,50k-1L,Tier3,20-40,Low,2,4,1,No,Disciplined Planner,No
+18-22,Female,Government Job,50k-1L,Tier2,10-20,Medium,4,2,3,Yes,Anxious Earner,Maybe
+28-35,Female,Government Job,1L-2L,Tier3,10-20,High,3,2,3,Yes,Impulse Spender,Yes
+28-35,Female,Business,1L-2L,Tier3,10-20,Medium,5,3,3,No,Anxious Earner,Maybe
+23-27,Male,Freelancer,<25k,Tier2,20-40,Medium,4,3,1,Yes,Clueless Beginner,No
+45+,Male,Government Job,2L+,Tier3,10-20,Medium,2,2,5,Yes,Clueless Beginner,No
+45+,Female,Freelancer,50k-1L,Tier3,0-10,High,4,3,4,Yes,Impulse Spender,Maybe
+28-35,Female,Government Job,25k-50k,Tier3,40+,Low,2,4,1,No,Disciplined Planner,No
+23-27,Male,Government Job,50k-1L,Tier3,20-40,Low,1,5,1,No,Disciplined Planner,No
+36-45,Male,Private Job,25k-50k,Tier3,10-20,High,5,1,6,Yes,Impulse Spender,Yes
+23-27,Male,Student,<25k,Tier3,0-10,Low,4,2,2,Yes,Clueless Beginner,No
+36-45,Male,Student,25k-50k,Tier2,20-40,Low,2,4,2,No,Disciplined Planner,No
+28-35,Male,Private Job,50k-1L,Tier3,40+,Low,2,5,2,No,Disciplined Planner,No
+23-27,Female,Business,1L-2L,Tier3,0-10,High,3,3,5,Yes,Impulse Spender,Yes
+36-45,Female,Freelancer,25k-50k,Tier2,0-10,Medium,3,2,4,No,Clueless Beginner,Maybe
+23-27,Male,Student,<25k,Tier1,0-10,High,4,3,7,Yes,Impulse Spender,Yes
+23-27,Male,Freelancer,50k-1L,Tier2,10-20,Medium,2,3,4,No,Clueless Beginner,Yes
+23-27,Male,Private Job,2L+,Tier3,20-40,Medium,4,2,4,Yes,Anxious Earner,Yes
+36-45,Female,Freelancer,<25k,Tier3,0-10,Medium,3,3,1,No,Clueless Beginner,Yes
+45+,Male,Private Job,1L-2L,Tier2,10-20,Low,4,2,1,No,Clueless Beginner,Maybe
+28-35,Male,Private Job,1L-2L,Tier1,10-20,Medium,4,2,1,No,Anxious Earner,Yes
+18-22,Male,Student,50k-1L,Tier2,20-40,Low,2,5,0,No,Disciplined Planner,No
+45+,Male,Business,2L+,Tier1,10-20,Medium,4,3,4,Yes,Anxious Earner,Yes
+23-27,Male,Student,1L-2L,Tier3,0-10,High,3,2,6,Yes,Impulse Spender,Yes
+18-22,Female,Student,2L+,Tier3,10-20,High,3,1,5,Yes,Impulse Spender,Maybe
+18-22,Female,Business,2L+,Tier2,10-20,Medium,2,3,1,No,Clueless Beginner,Maybe
+45+,Male,Government Job,1L-2L,Tier1,20-40,Medium,4,3,2,Yes,Anxious Earner,Maybe
+45+,Male,Private Job,<25k,Tier1,40+,Low,2,4,2,No,Disciplined Planner,No
+36-45,Female,Government Job,1L-2L,Tier3,10-20,High,4,2,6,Yes,Impulse Spender,Yes
+23-27,Female,Government Job,1L-2L,Tier1,10-20,Medium,5,2,2,Yes,Anxious Earner,Yes
+45+,Male,Freelancer,1L-2L,Tier1,0-10,High,4,3,6,Yes,Impulse Spender,Yes
+36-45,Male,Business,1L-2L,Tier2,10-20,Medium,4,2,1,No,Anxious Earner,Yes
+45+,Male,Business,1L-2L,Tier2,40+,Low,2,5,1,No,Disciplined Planner,Maybe
+28-35,Male,Government Job,2L+,Tier1,0-10,High,4,2,5,Yes,Impulse Spender,Yes
+23-27,Female,Government Job,50k-1L,Tier1,20-40,Medium,4,3,1,No,Clueless Beginner,Maybe
+23-27,Female,Student,25k-50k,Tier2,0-10,High,5,3,7,Yes,Impulse Spender,Yes
+18-22,Male,Business,2L+,Tier1,20-40,Medium,4,3,1,No,Anxious Earner,Yes
+36-45,Male,Freelancer,50k-1L,Tier3,0-10,High,4,2,3,Yes,Impulse Spender,Yes
+45+,Male,Government Job,50k-1L,Tier3,10-20,Medium,5,3,2,No,Anxious Earner,Yes
+23-27,Female,Business,<25k,Tier2,0-10,Medium,4,3,1,No,Clueless Beginner,Yes
+23-27,Male,Business,<25k,Tier2,20-40,Low,4,2,3,No,Clueless Beginner,Maybe
+23-27,Male,Freelancer,1L-2L,Tier3,0-10,Medium,4,3,2,No,Clueless Beginner,No
+28-35,Male,Private Job,50k-1L,Tier1,0-10,High,3,3,3,Yes,Impulse Spender,Maybe
+28-35,Male,Freelancer,50k-1L,Tier3,40+,Low,2,4,1,No,Disciplined Planner,No
+23-27,Male,Private Job,50k-1L,Tier2,0-10,High,5,1,4,Yes,Impulse Spender,Yes
+23-27,Female,Government Job,<25k,Tier1,20-40,Medium,5,2,2,Yes,Anxious Earner,Maybe
+36-45,Female,Government Job,2L+,Tier2,10-20,Medium,4,2,1,No,Anxious Earner,Yes
+28-35,Female,Student,50k-1L,Tier2,10-20,Medium,5,2,4,Yes,Anxious Earner,Maybe
+18-22,Male,Student,1L-2L,Tier2,20-40,Low,2,5,2,No,Disciplined Planner,No
+23-27,Female,Private Job,50k-1L,Tier2,20-40,Medium,4,3,3,Yes,Anxious Earner,Maybe
+18-22,Female,Business,25k-50k,Tier1,0-10,Low,4,3,4,No,Clueless Beginner,No
+28-35,Female,Private Job,<25k,Tier3,0-10,High,3,3,6,Yes,Impulse Spender,Maybe
+18-22,Female,Student,1L-2L,Tier2,20-40,Medium,4,2,2,Yes,Anxious Earner,Yes
+23-27,Female,Student,1L-2L,Tier1,20-40,Low,2,5,2,No,Disciplined Planner,No
+36-45,Male,Business,50k-1L,Tier1,10-20,Low,4,3,1,Yes,Clueless Beginner,Yes
+18-22,Female,Freelancer,1L-2L,Tier1,20-40,Low,1,4,0,No,Disciplined Planner,No
+36-45,Female,Business,50k-1L,Tier3,20-40,Low,2,4,2,No,Disciplined Planner,Maybe
+45+,Male,Business,25k-50k,Tier2,20-40,Low,1,5,0,No,Disciplined Planner,Maybe
+23-27,Male,Freelancer,50k-1L,Tier2,20-40,Low,1,5,1,No,Disciplined Planner,Maybe
+45+,Female,Private Job,1L-2L,Tier3,10-20,Medium,5,3,3,Yes,Anxious Earner,Maybe
+23-27,Male,Student,50k-1L,Tier3,40+,Low,2,4,2,No,Disciplined Planner,No
+23-27,Male,Government Job,1L-2L,Tier2,0-10,Medium,4,3,3,No,Clueless Beginner,Yes
+18-22,Male,Government Job,25k-50k,Tier1,20-40,Low,2,5,0,No,Disciplined Planner,No
+18-22,Female,Government Job,50k-1L,Tier1,10-20,Medium,5,3,4,No,Anxious Earner,Yes
+28-35,Female,Student,25k-50k,Tier2,0-10,High,3,2,5,Yes,Impulse Spender,Maybe
+23-27,Female,Government Job,1L-2L,Tier3,10-20,Medium,4,3,3,No,Clueless Beginner,Maybe
+23-27,Female,Student,50k-1L,Tier3,20-40,Low,2,5,2,No,Disciplined Planner,No
+45+,Male,Business,50k-1L,Tier1,20-40,Medium,5,3,1,Yes,Anxious Earner,Yes
+23-27,Female,Government Job,2L+,Tier1,0-10,Medium,4,3,3,Yes,Clueless Beginner,Maybe
+45+,Female,Private Job,2L+,Tier2,20-40,Low,4,3,4,Yes,Clueless Beginner,Maybe
+45+,Male,Government Job,2L+,Tier1,40+,Low,2,4,0,No,Disciplined Planner,No
+18-22,Male,Student,2L+,Tier2,10-20,Medium,4,3,2,No,Anxious Earner,Yes
+18-22,Female,Government Job,2L+,Tier3,10-20,Medium,5,3,2,No,Anxious Earner,Yes
+23-27,Female,Freelancer,25k-50k,Tier1,40+,Low,1,5,0,No,Disciplined Planner,No
+23-27,Female,Business,50k-1L,Tier3,40+,Low,2,5,1,No,Disciplined Planner,No
+23-27,Male,Freelancer,50k-1L,Tier2,20-40,Medium,4,2,3,No,Anxious Earner,Maybe
+36-45,Male,Student,1L-2L,Tier1,20-40,Low,2,4,2,No,Disciplined Planner,Maybe
